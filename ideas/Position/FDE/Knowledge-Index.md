@@ -179,7 +179,7 @@
 | DEL-06 | [UAT](knowledge/DEL/DEL-06.md) | Draft（完整正文初稿，待集中独立审查） |
 | DEL-07 | [上线与回滚](knowledge/DEL/DEL-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | DEL-08 | [培训与移交](knowledge/DEL/DEL-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-09 | 运营与SLA | Planned |
+| DEL-09 | [运营与SLA](knowledge/DEL/DEL-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | DEL-10 | 复盘与产品反馈 | Planned |
 
 ## 面试知识库
