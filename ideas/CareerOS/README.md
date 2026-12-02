@@ -2,41 +2,30 @@
 
 > 当前交接入口：[HANDOFF.md](HANDOFF.md)。项目最新策略：**先完成全部 99 篇正文，再统一进行多角色独立审查，最后全库一致性检查与验收。** 正文阶段不新增逐篇角色审查或固定轮数辩论；历史有效审查保留，未经所有者明确批准不新增 Owner Accepted。
 
-## 当前进度（实时基线）
+## 当前进度（2026-12-02）
 
-- main HEAD：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`；执行分支：`careeros-v04-fulltext-20261202`。
-- FI-01～FI-03 已 Owner Accepted；99/99 篇正文均已完成并完成作者自检。FI-01～FI-03 为历史 Owner Accepted；批次 A 保留 9 篇 Role Reviewed、41 篇 Draft（正文补齐、自检完毕，待统一独立审查）；批次 B 46 篇正文自检完成。
-- PROCESS-01《P2P 采购到付款》、PROCESS-02《O2C 订单到收款》与 PROCESS-03《同公司库存调拨 STO》与 PROCESS-04《跨公司调拨 STO 与内部结算》已提交并从 GitHub 回读。二十七篇尚未进入统一独立审查，不计 Role Reviewed。
-- 当前正式清单 99 篇文章全部有正文并已完成作者自检。普通读者、资深配置顾问、ABAP 开发者三角色正在集中独立审查；审查结果尚未确认，不计入 Role Reviewed 或 Owner Accepted。
-- 历史收尾分支中 50 个 CareerOS 文件差异已安全整合到本执行分支；没有合并历史 PR 或删除旧分支。CareerOS 无其他开放 PR。
-- 固定 AI-Workflow SHA：`939ec44036d89cd91622ab96b938be9f02479026`。SAP 实机测试 0；未验证客户配置、权限、数据库、API 或生产数据。
+- 主分支基线：\x609a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb\x60；当前执行分支：\x60careeros-v04-fulltext-20261202\x60。该分支包含 99 篇正文、自检、审查修订与项目状态文件。
+- 全库正文：正式清单 99/99 篇均有完整教学正文并完成作者自检。统一策略为“先正文、后集中多角色独立审查、再一致性检查”；不新增逐篇多轮辩论。
+- 审查状态：普通读者、资深配置顾问、ABAP 开发者已完成 99 篇首轮全库独立阅读；审查发现已回写，包括 QM-04/05、PP-04/08、MM/FI/SD/PP/CO 导航、FI-06 子账教学、FI-08 结账流程、RAP 版本边界及历史状态/依赖冲突。三角色正在对修订点作定点复核，最终一致性审计待完成。
+- 历史验收保持原样：Owner Accepted 3/99（FI-01～FI-03）；历史 Role Reviewed 9 篇（FI-05、MM-01～MM-07、SD-01）。其余文章不因首轮审查自动改变旧 workflow 状态；未增加 Owner Accepted。
+- SAP 实机测试 0；未验证客户配置、权限、数据库、API 或生产数据。未合并历史 PR、未删除工作分支、未创建新 PR。
+- 固定 AI-Workflow SHA：\x60939ec44036d89cd91622ab96b938be9f02479026\x60。Candidate/正式版标记差异继续保留记录，本次不升级流程版本。
 
-| 状态 | 当前数量 | 说明 |
+| 状态 | 数量 | 说明 |
 | --- | ---: | --- |
 | Owner Accepted | 3/99 | FI-01～FI-03，历史明确验收 |
-| Role Reviewed | 9/50（批次 A） | FI-05、MM-01～MM-07、SD-01；保留原审查证据 |
-| Draft | 41/50（批次 A） | 正文与作者自检完成；等待统一独立审查 |
-| 正文完成并作者自检 | 99/99 | 3 Owner Accepted + 9 Role Reviewed + 41 Draft（自检）+ 46 批次 B（自检）；后两类尚未统一独立审查 |
+| 历史 Role Reviewed | 9/99 | FI-05、MM-01～MM-07、SD-01，保留原审查证据 |
+| 正文与作者自检完成 | 99/99 | 包括已接受、历史已审及待当前集中复核的文章 |
+| 当前集中审查 | 99 篇首轮完成 | 三种角色已逐篇阅读；修订后的最终复核与全库一致性检查尚在进行 |
 
-
-- S4HANA-01～09 已逐篇提交并回读，均为作者自检状态，不计 Role Reviewed 或 Owner Accepted。批次 B 的 46 篇正文均已提交并回读，新增 AI-Integration-01～08 与 COMMON-01，均仅完成作者自检，尚未进入统一独立审查。接下来逐篇核实批次 A 的 41 篇 Draft 正文完整性。\n\n## 历史进度日志（当时快照；以当前对账报告为准）
-
-- Workline 1：SD-01《销售业务与组织结构》已提交证据受限草稿及三角色审查记录；普通读者、配置顾问视角、开发者视角各 5 个原问题闭环，共 15/15 AI 问题—答复—修订—原角色复核。固定版组织配置和跨公司开票适用范围仍未闭合，文章保持 drafting，不计入 8/50 reviewed；批次 A 仍 0/50 owner accepted。下一篇 SD-02。详见 [SD-01 正文](knowledge/SD/01-foundations/organization.md)、[审查记录](reviews/work/2026-11-27-m4-sd01-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 1：SD-02《客户业务伙伴与物料主数据》已提交限缩草稿和三角色审查记录；普通读者、配置顾问视角、开发者视角各完成 5 个原问题闭环，共 15/15 AI 问题—答复—修订—原角色复核。BP grouping/编号、完整伙伴确定配置、物料销售视图/字段/API/权限仍未闭合，保持 drafting、不计入 8/50 reviewed；批次 A 仍为 0/50 owner accepted。下一篇 SD-03。详见 [SD-02 正文](knowledge/SD/01-foundations/customer-product-master.md)、[审查记录](reviews/work/2026-11-27-m4-sd02-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 1：SD-03《销售订单与交货机制》已提交受限 drafting 正文及三角色审查记录；reader_mm08、consultant_mm08、developer_mm08 三个 AI 角色视角各完成 5 个闭环，所有原问题均经原角色复核 PASS。FSD latest 当次记录为 S/4HANA 2021 SPS10 Version 11.0，动态来源和订单章节页码记录差异已披露；具体部分交货、订单/交货取消、PGI 冲销和权限仍未闭合，因此不计入 8/50 reviewed 或 owner accepted。未连接 SAP、未做系统测试。下一篇 SD-04。详见 [SD-03 正文](knowledge/SD/02-functions/sales-delivery.md)、[审查记录](reviews/work/2026-11-27-m4-sd03-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 1：SD-04《定价、开票与应收集成》已提交受限 drafting 正文及三角色审查记录；reader_mm08、consultant_mm08、developer_mm08 三个 AI 角色视角各完成 5 个闭环，原角色复核 15/15 PASS。FSD 来源限于动态 latest 当次记录的 S/4HANA 2021 SPS10 Version 11.0；读取日期、版本映射与动态链接边界已披露。条件定价、税、收入确认/FI 分录、实际 AR 关联、收款差异、银行资金和权限仍未闭合，因此不计入 8/50 reviewed 或 owner accepted；未连接 SAP、未测 API/权限。当时下一篇 SD-05，现已完成；当前下一项 MM-08。详见 [SD-04 正文](knowledge/SD/02-functions/pricing-billing-ar.md)、[审查记录](reviews/work/2026-11-27-m4-sd04-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 1：SD-05《SD 常用事务码导航》已提交证据受限正文与三角色审查记录；普通读者、配置顾问、开发者视角各完成 5 个首轮问题闭环，原角色复核 15/15 PASS。固定版证据只支持 GTS 合规状态与巴西账单页等限定场景，以及 Simplification List §49.8 的特定迁移说明；通用销售/交货/开票逐码用途、交货入口、GUI/Fiori、App ID、输入输出和权限仍未闭合，故保持 drafting，不计入 8/50 reviewed 或 owner accepted。未连接 SAP、未做系统/API/配置/权限测试。当时下一项 MM-08，现已完成当前 PR 候选复核；用户交接所述本地副本因执行环境不可用未读取，未当作已提交或已审核；当前下一项 MM-09。详见 [SD-05 正文](knowledge/SD/03-tcodes/transaction-index.md)、[审查记录](reviews/work/2026-11-27-m4-sd05-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 1：MM-08《MM 常用事务码导航》已将 PR 候选修订至提交 7eb37405554e293553985e434bd24cf0eb3449b9，并由原普通读者、资深配置顾问、普通开发人员视角各复核 5 个原问题，共 15/15 PASS；审查记录附录见 [MM-08 三角色审查记录](reviews/work/2026-11-27-m4-mm08-three-role-review.md)。新补入 2021 Best Practices《Administration Guide》§3.3.2 p.53 的嵌入式 EWM 范围定义，并如实标出 PDF 封面日期 2024-07-05。物料凭证显示入口、通用 MIGO 导航仍缺固定版直接证据，GUI/Fiori/App ID、输入输出与权限仍不完整，故保持 drafting、不计 8/50 reviewed 或 owner accepted。执行环境不可用，未读取用户交接所述未提交本地副本；本条只描述 PR 候选。未连接 SAP、未做实机/API/配置/权限测试。下一项 MM-09。详见 [MM-08 正文](knowledge/MM/03-tcodes/transaction-index.md) 与 [HANDOFF](HANDOFF.md)。
-- Workline 3：PP-07 已完成证据受限草稿与 15 个同一 Work 上下文内的角色模拟闭环（读者 5、配置顾问 5、开发者 5），仍为 drafting，不计入 8/50 reviewed。Routing、MRP、生产订单事务码的 S/4HANA 2021 On-Premise 直接来源和授权未闭合；下一篇为 PP-08。当前分支其他工作线进展见 [HANDOFF](HANDOFF.md)。
-
-## 项目主旨
+\n\n## 项目主旨
 利用工作日合规的碎片时间，建立**中文为主、保留英文术语**的 SAP 业务与技术知识网络，同时保留 24 个月职业成长课程。目标不只是记住 T-Code，而是理解企业为什么需要某个流程、完整业务/单据/物流/财务流、SAP 如何实现，以及跨模块关联；FI/CO 从零基础解释。长期发展方向是 SAP MM/QM + ABAP/S/4HANA 架构 + 企业 AI 集成。
 
 ## V0.3 已确认产品决策
 1. **模块知识库**：MM、SD、PP、QM、FI、CO，以及 ABAP/S4HANA/AI 技术专题。各模块分基础概念、功能知识、T-Code、配置、数据模型；配置独立建栏，并与 T-Code 索引互链。
 2. **统一业务流程库**：单模块与跨模块的完整端到端业务均集中管理；P2P、O2C、跨公司 STO、生产、质量、R2R 等；模块页通过链接引用，不重复维护全文。
 3. **系统学习课程**：沿用长期路线，提供推荐阅读和可选练习；不强制每天操作 SAP。
-4. **质量机制**：Work 负责写作、答辩和修订；普通用户、资深 SAP 配置顾问、普通 SAP 开发人员分别对每篇正式文章按需进行**5～10 个有效质询—答辩—修订—复核轮次**，三角色合计 15～30 轮，完整过程存入 GitHub。不得将同一模型的角色扮演冒充独立子代理。
+4. **质量机制（V0.4 当前策略优先）**：先完成 99 篇正文，再集中多角色独立审查，最后全库一致性检查。早期逐篇 5～10 轮的做法已被所有者明确替换；已存在的审查成果继续保留。
 
 ## 当前实际状态（2026-11-27）
 
