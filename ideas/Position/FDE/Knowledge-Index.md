@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～04 已新增完整正文并回读；累计22/140篇正文稿，其余118篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～05 已新增完整正文并回读；累计23/140篇正文稿，其余117篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -38,7 +38,7 @@
 | ENG-02 | [函数与模块](knowledge/ENG/ENG-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-03 | [集合与数据转换](knowledge/ENG/ENG-03.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-04 | [异常与日志](knowledge/ENG/ENG-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-05 | 类型注解与Pydantic | Planned |
+| ENG-05 | [类型注解与Pydantic](knowledge/ENG/ENG-05.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-06 | 虚拟环境与依赖 | Planned |
 | ENG-07 | HTTP与REST | Planned |
 | ENG-08 | FastAPI | Planned |
