@@ -119,7 +119,7 @@ Work 于 2026-11-26 重新打开并核对 SAP S/4HANA 2021 初始版（页面版
 ## S/4HANA 2021 版本来源
 
 1. [SAP Help｜Organization of an Enterprise in the SAP System，SAP S/4HANA On-Premise 2021.000（初始版）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/2b7eb65334e6b54ce10000000a174cb4.html?version=2021.000)：项目 M3 台账记录此前读取情况；Work 于 2026-11-26 在固定版页面复核（选择器显示 2021 (Oct 2021)）。该页支持本文的组织定义、Plant/公司代码/采购组织分配规则、采购组关系、集中/分散方式、参考采购组织及所述特定跨公司场景；不代表企业实际设计、权限或客户运行结果。
-2. [CareerOS M3 物流证据台账](../../plans/evidence-logistics-m3.md#mm-01) 与 [独立来源复核记录](../../../plans/review-evidence-mm-qm-m3.md#mm-01)：记录先前来源读取及复核边界。该计划级来源复核不代替本篇正式三角色文章审查。
+2. [CareerOS M3 物流证据台账](../../../plans/evidence-logistics-m3.md#mm-01) 与 [独立来源复核记录](../../../plans/review-evidence-mm-qm-m3.md#mm-01)：记录先前来源读取及复核边界。该计划级来源复核不代替本篇正式三角色文章审查。
 3. 采购物料视图、供应商 Business Partner 角色、货源选择、采购申请/订单审批、库存移动、GR/IR/自动科目、数据表/API、事务码及配置路径不属于本篇已证实范围；对应主题按后续文章和 M3 开放证据项分别核验。
 
 ## 关联文章
