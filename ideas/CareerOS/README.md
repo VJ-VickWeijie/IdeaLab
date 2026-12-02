@@ -5,9 +5,9 @@
 ## 当前进度（实时基线）
 
 - main HEAD：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`；执行分支：`careeros-v04-fulltext-20261202`。
-- FI-01～FI-03 已 Owner Accepted；批次 A 有 9 篇 Role Reviewed、41 篇 Draft；批次 B 现有 37 篇完成正文并自检，9 项仍缺正文。
+- FI-01～FI-03 已 Owner Accepted；批次 A 有 9 篇 Role Reviewed、41 篇 Draft；批次 B 现有 46 篇完成正文并自检，0 项仍缺正文。
 - PROCESS-01《P2P 采购到付款》、PROCESS-02《O2C 订单到收款》与 PROCESS-03《同公司库存调拨 STO》与 PROCESS-04《跨公司调拨 STO 与内部结算》已提交并从 GitHub 回读。二十七篇尚未进入统一独立审查，不计 Role Reviewed。
-- 当前共 90 个文章正文文件存在；文件存在不代表正文已完整，既有文章须按正式清单继续核实。
+- 当前共 99 个文章正文文件存在；文件存在不代表正文已完整，既有文章须按正式清单继续核实。
 - 历史收尾分支中 50 个 CareerOS 文件差异已安全整合到本执行分支；没有合并历史 PR 或删除旧分支。CareerOS 无其他开放 PR。
 - 固定 AI-Workflow SHA：`939ec44036d89cd91622ab96b938be9f02479026`。SAP 实机测试 0；未验证客户配置、权限、数据库、API 或生产数据。
 
@@ -16,10 +16,10 @@
 | Owner Accepted | 3/99 | FI-01～FI-03，历史明确验收 |
 | Role Reviewed | 9/50（批次 A） | FI-05、MM-01～MM-07、SD-01；保留原审查证据 |
 | Draft | 41/50（批次 A） | 等待正文完成及后续统一审查 |
-| 正文完成并作者自检 | 37/46（批次 B） | PROCESS-01～12、COURSE-01～07、ABAP-01～09、S4HANA-01～09；尚未独立审查 |
-| 尚无正文 | 9/46（批次 B） | 按正式 99 项清单继续建设 |
+| 正文完成并作者自检 | 46/46（批次 B） | PROCESS-01～12、COURSE-01～07、ABAP-01～09、S4HANA-01～09、AI-Integration-01～08、COMMON-01；尚未独立审查 |
+| 尚无正文 | 0/46（批次 B） | 批次 B 正文已完成 |
 
-- S4HANA-01～09 已逐篇提交并回读，均为作者自检状态，不计 Role Reviewed 或 Owner Accepted。当前批次 B 文章文件为 37 篇（PROCESS 12、COURSE 7、ABAP 9、S4HANA 9）；剩余 AI-Integration-01～08 与 COMMON-01 共 9 篇待写。\n\n## 历史进度日志（当时快照；以当前对账报告为准）
+- S4HANA-01～09 已逐篇提交并回读，均为作者自检状态，不计 Role Reviewed 或 Owner Accepted。批次 B 的 46 篇正文均已提交并回读，新增 AI-Integration-01～08 与 COMMON-01，均仅完成作者自检，尚未进入统一独立审查。接下来逐篇核实批次 A 的 41 篇 Draft 正文完整性。\n\n## 历史进度日志（当时快照；以当前对账报告为准）
 
 - Workline 1：SD-01《销售业务与组织结构》已提交证据受限草稿及三角色审查记录；普通读者、配置顾问视角、开发者视角各 5 个原问题闭环，共 15/15 AI 问题—答复—修订—原角色复核。固定版组织配置和跨公司开票适用范围仍未闭合，文章保持 drafting，不计入 8/50 reviewed；批次 A 仍 0/50 owner accepted。下一篇 SD-02。详见 [SD-01 正文](knowledge/SD/01-foundations/organization.md)、[审查记录](reviews/work/2026-11-27-m4-sd01-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
 - Workline 1：SD-02《客户业务伙伴与物料主数据》已提交限缩草稿和三角色审查记录；普通读者、配置顾问视角、开发者视角各完成 5 个原问题闭环，共 15/15 AI 问题—答复—修订—原角色复核。BP grouping/编号、完整伙伴确定配置、物料销售视图/字段/API/权限仍未闭合，保持 drafting、不计入 8/50 reviewed；批次 A 仍为 0/50 owner accepted。下一篇 SD-03。详见 [SD-02 正文](knowledge/SD/01-foundations/customer-product-master.md)、[审查记录](reviews/work/2026-11-27-m4-sd02-three-role-review.md) 与 [HANDOFF](HANDOFF.md)。
