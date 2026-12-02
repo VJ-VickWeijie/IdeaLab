@@ -250,11 +250,11 @@ for index, order in enumerate(orders):
 
 ```python
 orders = [
-    {"po": "PO-A", "status": "open", "overdue_days": 1, "remaining": 3},
-    {"po": "PO-B", "status": "closed", "overdue_days": 4, "remaining": 2},
+    {"po": "PO-A", "status": "open", "overdue_days": -1, "remaining": 3},
+    {"po": "PO-B", "status": "closed", "overdue_days": -4, "remaining": 2},
     {"po": "PO-C", "status": "open", "overdue_days": 0, "remaining": 5},
-    {"po": "PO-D", "status": "open", "overdue_days": 2, "remaining": 0},
-    {"po": "PO-E", "status": "", "overdue_days": 3, "remaining": 2},
+    {"po": "PO-D", "status": "open", "overdue_days": -2, "remaining": 0},
+    {"po": "PO-E", "status": "", "overdue_days": -3, "remaining": 2},
 ]
 
 review = []
@@ -267,7 +267,7 @@ for order in orders:
     if order["remaining"] <= 0:
         skipped += 1
         continue
-    if order["overdue_days"] > 0:
+    if order["overdue_days"] < 0:
         review.append(order["po"])
     else:
         skipped += 1
@@ -276,7 +276,7 @@ print(review)   # ['PO-A']
 print(skipped) # 4
 ```
 
-这里的示例约定 `overdue_days > 0` 表示已经逾期，而练习描述使用“小于零”；两种符号方向不能混用。为避免歧义，实际答案应先选定一个定义。若采用练习的 `overdue_days < 0` 约定，应把最后一个条件改为小于零，并调整样例数据。关键点是将符号语义写入数据契约，并为0、负数和正数分别准备测试案例。
+这里沿用练习约定：`overdue_days < 0` 表示已经逾期，0 表示到期日当天，正数表示尚未到期。真实系统可能采用完全不同的字段定义，必须由数据契约与业务负责人确认，并为三类边界分别准备测试案例。
 
 ## 11. 验收标准
 
