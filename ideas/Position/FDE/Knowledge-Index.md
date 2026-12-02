@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01 已新增完整正文并回读；累计34/140篇正文稿，其余106篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～02 已新增完整正文并回读；累计35/140篇正文稿，其余105篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -55,7 +55,7 @@
 | ID | 主题 | 状态 |
 |---|---|---|
 | LLM-01 | [Token与Tokenizer](knowledge/LLM/LLM-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-02 | Transformer与Attention | Planned |
+| LLM-02 | [Transformer与Attention](knowledge/LLM/LLM-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | LLM-03 | 训练推理与微调 | Planned |
 | LLM-04 | 上下文窗口 | Planned |
 | LLM-05 | 采样与输出稳定性 | Planned |
