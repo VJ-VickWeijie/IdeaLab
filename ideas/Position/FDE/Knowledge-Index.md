@@ -172,7 +172,7 @@
 | ID | 主题 | 状态 |
 |---|---|---|
 | DEL-01 | [项目章程](knowledge/DEL/DEL-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-02 | PoC设计 | Planned |
+| DEL-02 | [PoC设计](knowledge/DEL/DEL-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | DEL-03 | MVP范围 | Planned |
 | DEL-04 | 架构决策记录 | Planned |
 | DEL-05 | 风险登记 | Planned |
