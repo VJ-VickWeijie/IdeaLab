@@ -191,7 +191,7 @@
 | INT-03 | [Python面试](knowledge/INT/INT-03.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-04 | [HTTP与SQL面试](knowledge/INT/INT-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-05 | [LLM原理面试](knowledge/INT/INT-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-06 | RAG系统设计 | Planned |
+| INT-06 | [RAG系统设计](knowledge/INT/INT-06.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-07 | Agent系统设计 | Planned |
 | INT-08 | MCP面试 | Planned |
 | INT-09 | 安全面试 | Planned |
