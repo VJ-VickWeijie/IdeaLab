@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～11 已新增完整正文并回读；累计74/140篇正文稿，其余66篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～12 已新增完整正文并回读；累计75/140篇正文稿，其余65篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -110,7 +110,7 @@
 | AGT-09 | [MCP工具服务](knowledge/AGT/AGT-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-10 | [MCP资源与提示](knowledge/AGT/AGT-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-11 | [身份认证与信任边界](knowledge/AGT/AGT-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-12 | LangGraph | Planned |
+| AGT-12 | [LangGraph](knowledge/AGT/AGT-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-13 | 多Agent协作 | Planned |
 | AGT-14 | Agent评测 | Planned |
 | AGT-15 | 企业Agent综合项目 | Planned |
