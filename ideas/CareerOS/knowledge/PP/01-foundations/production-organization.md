@@ -1,10 +1,13 @@
 # PP-01｜生产业务与组织结构
 
+> **当前正文状态（2026-12-02）**：教学正文已补齐并完成作者自检。流程状态仍为 Draft，等待集中多角色独立审查；下文待核项指 S/4HANA 2021 具体配置、技术对象、API、权限或客户系统验证边界，不表示正文缺失。部分早期状态和依赖说明记录先前稿件/证据门禁；如与当前文件是否存在冲突，以本说明及当期 HANDOFF 为准。
+
+
 - 文章 ID：PP-01
 - 状态：drafting
 - 目标版本：SAP S/4HANA 2021 On-Premise
-- 当前稿件范围：记录固定版官方资料能够确认的制造范围标签，并列出生产组织、按库存/按订单及离散/流程制造的核心缺口。
-- 状态原因：现有固定版资料只支持特定制造 Scope Item 名称，不足以解释工厂的生产组织角色、按库存与按订单生产边界，以及离散和流程制造的业务差异。上述概念是本篇的核心学习目标，不能以动态 latest 页面、ECC 资料或常识补成 2021 产品事实。
+- 当前稿件范围：解释制造组织、供给策略和制造方式的基础业务概念；S/4HANA 2021 特定组织映射、配置与客户系统行为仍待固定版/目标系统核实。
+- 状态原因：教学正文已补齐并完成作者自检；现有固定版资料仍不足以确认 S/4HANA 2021 客户系统中的 Plant 组织映射、供给策略与制造类型配置，故具体系统断言保持待核。流程状态 Draft 表示等待集中独立审查，不表示概念教学缺失。
 - SAP 系统：未连接；没有实机测试。
 
 ## 1. 生产业务需要哪些边界
@@ -23,7 +26,7 @@
 
 ### 2.1 2021 年初始版中的命名范围
 
-SAP Help 的 SAP S/4HANA 2021（2021.000，Oct 2021）“CDS Views for Production Planning”页面把 BJ5、BJ8 和 J44 列为该生产计划 CDS 视图功能涉及的 Scope Items：
+SAP Help 固定版 SAP S/4HANA 2021.000（Oct 2021）“CDS Views for Production Planning”的 SAP 官方检索索引列出 BJ5、BJ8 和 J44；本轮 direct open 返回 0 行，未直接复读页面正文。以下仅按可见索引记录 Scope Item 名称，不据此构造制造流程或定义业务模式：
 
 - BJ5：Make-to-Stock Production - Discrete Manufacturing
 - BJ8：Make-to-Stock - Process Manufacturing Based on Production Order
@@ -33,9 +36,15 @@ SAP Help 的 SAP S/4HANA 2021（2021.000，Oct 2021）“CDS Views for Productio
 
 ### 2.2 2021 SPS04 文档中的制造场景名称
 
-SAP S/4HANA 2021 SPS04（2021.004）的 PI Sheet / work instruction HTML5 功能文档，在该功能适用范围中列出离散制造、若干流程制造、按订单流程制造等 Scope Item 名称。
+SAP《What's New in SAP S/4HANA 2021 SPS04》静态 PDF（Document Version 1.0，2023-05-17）§3.1.1 / 印刷页 13，在“HTML5 Support for Browser-Based Process Management Applications”适用范围中列出以下 Scope Item 名称：
 
-该清单证明的是这项 SPS04 文档功能所列的适用范围。它不是完整制造模式目录，也没有单独解释这些生产模式的组织、计划、库存或会计差异。
+- Make-to-Stock Production - Discrete Manufacturing
+- Make-to-Stock - Process Manufacturing Based on Process Order
+- Make-to-Stock - Process Manufacturing Based on Production Order
+- Make-to-Order Production - Process Manufacturing
+- Make-to-Stock with Co- and By-Products - Process Manufacturing
+
+该固定版直接来源仅证明这些名称出现在 PI Sheet / work instruction 浏览器功能的适用范围中。它不是完整制造模式目录，也未解释各模式的组织、计划、库存、需求或会计差异。 文档中“激活相应 enhancement”的要求针对该 HTML5 浏览器功能，不证明列出的 Scope Item 在任何客户系统中已获许可、部署或启用。
 
 ## 3. 尚不能作为 2021 事实写入的内容
 
@@ -64,18 +73,45 @@ M3 来源登记引用的 FSD 页面是动态 latest URL。此前复核只确认�
 
 ## 5. 当前可读的官方来源
 
-1. SAP Help Portal，“CDS Views for Production Planning”，SAP S/4HANA 2021（Oct 2021），version 2021.000。该页面列出 BJ5、BJ8、J44 为相关 Scope Items，并介绍该版本新增的 PP CDS views：  
+1. SAP Help Portal，“CDS Views for Production Planning”，SAP S/4HANA 2021（Oct 2021），version 2021.000。SAP 官方检索索引列出 BJ5、BJ8、J44 为相关 Scope Items，并描述新增 PP CDS views；本轮 direct open 返回 0 行，未直接复读页面正文。本文仅将可见索引作为范围名称的有限依据：  
    https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/b39ff179522b435584613620f5f4cdd5.html?locale=en-US&state=PRODUCTION&version=2021.000
-2. SAP Help Portal，“HTML5 Support for Browser-Based Process Management Applications”，SAP S/4HANA 2021 SPS04，version 2021.004。该页面列出此功能对应的多个离散/流程制造 Scope Items：  
-   https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/f8d355117a5f46dd91339076d2af47cc.html?version=2021.004
-3. M3 的 [逐篇范围、版本线索与依赖](../../plans/detail-logistics-v0.3.md)、[来源登记](../../plans/evidence-logistics-m3.md) 和 [SD/PP 来源贴合度复核](../../plans/sd-pp-source-fit-m3.md)记录了原计划范围和证据缺口。它们是规划/来源边界记录，不替代正式文章证据。
+2. SAP Help Portal，《What's New in SAP S/4HANA 2021 SPS04》，Document Version 1.0（2023-05-17），§3.1.1，印刷页 13。本文直接复读静态 PDF；其 Scope Item 清单只绑定 PI Sheet / work instruction 的 HTML5 浏览器功能：  
+   https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.004/en-US/WN_OP2021_SPS04_EN.pdf#page=13
+3. M3 的 [逐篇范围、版本线索与依赖](../../../plans/detail-logistics-v0.3.md)、[来源登记](../../../plans/evidence-logistics-m3.md) 和 [SD/PP 来源贴合度复核](../../../plans/sd-pp-source-fit-m3.md)记录了原计划范围和证据缺口。它们是规划/来源边界记录，不替代正式文章证据。
 4. SAP Help 的 FSD_OP2021_latest.pdf 为动态 URL；其标题虽然指向 SAP S/4HANA 2021，文件版本会变化。本文不把它当作固定版本 2021 证据：  
    https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf
 
 ## 6. 关联文章
 
-M3 计划把 PP-01 与 MM-01、PROCESS-05 关联。MM-01 已存在且为 Role Reviewed；PROCESS-05 属于尚未开始的批次 B，当前分支仍无该流程正文。生产流程依赖不据计划补写，PP-02 等批次 A 关联文章已存在但仍为 Draft，不能当作已审查依据。
+M3 计划把 PP-01 与 MM-01、PROCESS-05 关联。MM-01 已完成 Role Reviewed；PROCESS-05 正文现已存在并完成作者自检，但尚未独立审查。PP-02 等关联文章正文也已存在；审查状态依各文档记录分别核对，不能把“有正文”当作已审查依据。
 
 ## 7. 当前学习建议
 
 在获得固定版资料前，只把 BJ5、BJ8、J44 当作官方文档中的产品范围标签来识别。不要凭这些名称推演客户组织、生产流程或账务结果。学习者可先把自己的疑问填写到第 4 节记录表，暂不将其当成 2021 的已证事实。
+
+## 面向学习者的完整业务解释
+
+制造组织的目的，是把“在哪里生产、由谁计划、以什么供给策略交付”转成可追踪的业务责任。客户订单或预测形成需求；计划团队决定自制、外购或调拨；生产单位安排能力、组件和交付时间；仓储/质量团队处理在制品与成品状态。若组织边界不清，计划可能落在错误工厂、库存无法按责任范围解释，或成本与交付责任难以追踪。
+
+**概念对象图（用于学习，不替代目标系统配置图）：** 公司代码承载法定财务主体；Plant 是物流/生产的重要地点；Storage Location 区分工厂内库存范围；MRP Area（如目标系统启用）可能细化计划范围；生产计划员/工作中心等对象表达责任或能力。具体组织关联、可选组织层级及权限必须以 S/4HANA 2021 对应配置文档和目标系统为准。
+
+企业通常区分：
+- **Make-to-Stock（按库存生产）**：预测或计划需求先于具体客户订单，成品库存用于快速交付；风险是预测偏差造成积压或缺货。
+- **Make-to-Order（按订单生产）**：具体客户需求驱动生产，订单与库存/成本的关联方式依策略而异；风险是交期长、变更管理复杂。
+- **离散制造**：装配件/组件可按数量追踪，常见于设备、汽车零部件。
+- **流程制造**：配方、批次、连续/批量过程更突出，常见于化工、食品。SAP 中应先确认企业启用的产品能力与流程，不能由行业名称推导具体系统配置。
+
+T-Code 学习入口可从生产订单、计划订单、工厂/物料主数据显示入口开始，但具体事务码、Fiori App、显示/维护模式及授权都须按目标版逐项查证。本篇当前仅有产品范围资料，故不提供未经证实的通用事务码清单。只读学习者可以询问计划人员某个合成需求如何归属工厂、用纸面图画出“需求—供给—执行—库存—成本”链。
+
+**案例：** 虚构的东莞工厂生产电机。预测需求由成品物料的生产策略决定是否形成计划供给；客户专用电机则可能采用订单驱动策略。计划团队还要确认组件供应、工艺能力、质量要求和财务成本对象。若只在销售订单上看到产品却不确认工厂与供给策略，就无法解释可承诺日期。
+
+**练习与答案：**
+1. 预测高、客户订单少时，哪种供给策略可能更合适？答：按库存生产可能适合，但需评估预测精度、库存成本和保质期，不可仅凭销量决定。
+2. 客户定制订单是否一定就是 MTO？答：不一定。企业策略、物料主数据和配置会决定需求与供给关联，须在目标流程核实。
+3. Plant 等于公司代码吗？答：不是。它们表达不同组织职责，具体分配关系应查目标配置。
+4. 生产计划为何依赖 MM 与 QM？答：组件可用性影响开工；检验或质量状态可影响库存能否用于生产/交付。
+
+**面试问题：** Plant、Storage Location 与 Company Code 有何区别？答：前者侧重物流/生产地点，后者是法定会计主体，库存地点区分工厂内库存范围；组织关联和财务影响不能只凭名称推断。
+
+## 作者完整性自检补充
+已补上组织目的、供给策略、制造类型、跨模块影响、虚构案例、答案和版本边界。通用事务码、配置路径、表字段及 2021 系统行为仍需目标版证据，不作为已验证事实。本文目前为完整教学正文并完成作者自检，尚未进行本策略下的统一独立审查，也未获 Owner Accepted。

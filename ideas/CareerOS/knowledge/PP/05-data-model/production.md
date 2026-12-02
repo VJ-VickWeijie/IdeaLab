@@ -1,10 +1,13 @@
 # PP-09｜生产主数据与订单数据模型
 
+> **当前正文状态（2026-12-02）**：教学正文已补齐并完成作者自检。流程状态仍为 Draft，等待集中多角色独立审查；下文待核项指 S/4HANA 2021 具体配置、技术对象、API、权限或客户系统验证边界，不表示正文缺失。部分早期状态和依赖说明记录先前稿件/证据门禁；如与当前文件是否存在冲突，以本说明及当期 HANDOFF 为准。
+
+
 - 文章 ID：PP-09
 - 状态：drafting
 - 目标版本：SAP S/4HANA 2021 On-Premise；ECC 只作必要差异对比
 - 当前可写范围：生产版本在特定 sourcing 语境下如何关联 material BOM 与 routing；2021 简化资料中的少量订单/凭证对象名称；MM-IM 的 MATDOC 与 MKPF/MSEG 兼容访问边界；以及一项固定 SAP Cloud SDK 生成 VDM 实体键示例。
-- 状态原因：没有闭合生产订单、BOM、routing、确认、物料凭证等一般业务对象的完整主键、外键和关联基数；也没有目标系统发布 API、实际元数据和授权证据。PP-02、PP-03、PP-05 依赖文章目前均已在当前分支，但仍为 Draft，未能提供独立审查后的关系/字段证据。核心数据模型仍不完整。
+- 状态原因：正文已解释生产对象层次、数据粒度、Join 风险并完成作者自检；具体 2021 表键、关联基数、released API 与授权仍需官方/目标系统证据。PP-02、PP-03、PP-05 正文均已存在，但未完成本策略的集中独立审查；流程状态保持 Draft。
 - 系统验证：SAP 系统未连接；没有读取目标系统数据库字典、运行时 $metadata 或执行 SQL/API 请求。
 
 ## 1. 先分清三层“键”
@@ -44,7 +47,7 @@ SAP S/4HANA 2021 Simplification List 的 §27.35 “Simplified Sourcing” 将 i
 
 ## 4. 一项特定确认服务的 OData entity 键
 
-M3 的 [PP-09 固定版本 VDM 补查记录](../../plans/pp09-order-material-key-m3.md)保存了 SAP Cloud SDK 生成源包的版本、SHA-256 和逐字段读取记录。该记录将 SDK 3.59.0 定位为对应 SAP S/4HANA On-Premise 2021 VDM 的生成版本，并将 3.70.0 定位为 2021 FPS02；SAP Cloud SDK 官方发行说明也记载了 On-Premise 2021 的 VDM 更新。Work 本轮复读该项目记录和列出的字段表，没有重新下载源包。
+M3 的 [PP-09 固定版本 VDM 补查记录](../../../plans/pp09-order-material-key-m3.md)保存了 SAP Cloud SDK 生成源包的版本、SHA-256 和逐字段读取记录。该记录将 SDK 3.59.0 定位为对应 SAP S/4HANA On-Premise 2021 VDM 的生成版本，并将 3.70.0 定位为 2021 FPS02；SAP Cloud SDK 官方发行说明也记载了 On-Premise 2021 的 VDM 更新。Work 本轮复读该项目记录和列出的字段表，没有重新下载源包。
 
 记录中的特定 ProdnOrdConfMatlDocItmType entity（Production Order Confirmation V2 服务中的 “Material Movements for Confirmation”）有五项 @Key：
 
@@ -86,5 +89,31 @@ M3 控制矩阵当前没有独立的 PP-09 行；存在的 S4HANA-09 是相邻�
 2. 同一 SAP 2021 Simplification List，[§27.36 目录定位](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=623)与[§25.7 BOM, Routing, Production Version](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=521)。只用于版面定位；关键词或章节标题不单独证明表字段或主键。
 3. 同一来源，[EHS Substance Volume Tracking 选择条件](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=665)，document page 666。只用于表名和 AFKO-GSTRS 的特定上下文。
 4. 同一来源，[§24.5 MM-IM data model](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=478)，document pages 478–480. 只用于 MATDOC 与旧对象兼容读取说明。
-5. SAP Cloud SDK for Java v3, [official release notes](https://sap.github.io/cloud-sdk/docs/java/v3/release-notes)，version 3.59.0 (2021-12-02)，说明 On-Premise 2021 VDM 更新；PP-09 entity 逐字段证据和 artifact hashes 见本项目 [补查记录](../../plans/pp09-order-material-key-m3.md)。本 Work 未重新下载或解压该 source package。
-6. M3 的[准入分流](../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../plans/detail-logistics-v0.3.md)、[PP-09 数据模型补查](../../plans/pp09-data-model-evidence-m3.md)和[通用技术控制矩阵](../../plans/m3-item-control-matrix-v0.3.md)用于界定范围，不替代 SAP 产品证据。
+5. SAP Cloud SDK for Java v3, [official release notes](https://sap.github.io/cloud-sdk/docs/java/v3/release-notes)，version 3.59.0 (2021-12-02)，说明 On-Premise 2021 VDM 更新；PP-09 entity 逐字段证据和 artifact hashes 见本项目 [补查记录](../../../plans/pp09-order-material-key-m3.md)。本 Work 未重新下载或解压该 source package。
+6. M3 的[准入分流](../../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../../plans/detail-logistics-v0.3.md)、[PP-09 数据模型补查](../../../plans/pp09-data-model-evidence-m3.md)和[通用技术控制矩阵](../../../plans/m3-item-control-matrix-v0.3.md)用于界定范围，不替代 SAP 产品证据。
+
+## 业务对象、事件与数据粒度
+
+生产数据模型要先回答业务问题：哪种产品在哪个工厂生产、需要哪些组件、按哪些工序执行、实际发生了多少移动/确认、成本归属何处。对应数据可分为主数据（物料、BOM、Routing、工作中心、生产版本）、计划数据（需求/建议）、执行对象（生产订单及状态）、事件凭证（物料移动、确认）和财务/成本结果。不同记录有不同粒度，不能把“订单”当作所有数据的通用主键。
+
+SAP S/4HANA 2021 的具体表、字段、主键和 released API 应依官方数据字典及目标 FPS 核验。本篇已有证据只支持特定生产版本关系和部分对象范围，不能据此宣称完整技术关系图。常见名称如 AFKO/AFPO（生产订单相关经典表）、RESB（预留/组件需求）、AFVC（工序）仅作检索线索，本文不确认其目标系统语义、完整键或推荐新开发接口。
+
+### Join 粒度与 ABAP 设计
+
+生产订单可能有多个组件、多个工序、多个确认和多条物料凭证。订单头 Join 组件与确认会造成行数相乘和数量/金额重复。先定义目标报表粒度，例如订单+组件，订单+工序，或订单+期间；分别聚合事件后再用完整业务键关联。单位、批次、工厂、期间、冲销关系和状态必须保留。
+
+推荐开发流程：查官方 released CDS/API；在 ADT/SE11 只读核对键和数据元素；用一个合成订单核验数量/状态；小范围执行 SQL trace 测量；检查业务结果与授权。不要直接更新 SAP 表或根据 ECC 表图推断 S/4HANA 2021 的物理实现。
+
+### 案例与练习
+
+生产经理要求按订单对比组件耗用与完工数量。正确设计要先分别读取/汇总物料移动组件行和生产收货/确认事件，再按订单、物料、单位、期间口径对比；若直接将组件行 Join 多次确认，将每种组件数量重复。
+
+1. 为什么订单号单独可能不是完整关联键？答：可能需系统/客户端、工厂、年度、对象类别、项目或事件类型等维度，按正式接口定义确认。
+2. MATDOC 与生产订单数据能否按一个编号直接连接？答：不应先验假设；须用目标版业务引用字段和官方语义核实。
+3. 如何发现 Join 重复？答：比较 Join 前后行数和业务键唯一性，按小样本与源单据人工对账。
+4. 新程序能否 SELECT 经典表因为它存在？答：存在不代表 released、语义稳定或适合性能；先查官方 API/CDS 和兼容性约束。
+
+**面试问题：** 为什么数据模型文章要解释业务对象与事件凭证？答：主数据定义规则，业务对象承载生命周期，凭证记录事件；理解层次才能正确分析状态、数量与金额。
+
+## 作者完整性自检补充
+已补生产数据层次、事件粒度、Join 风险、ABAP访问策略、案例和参考答案，并将具体数据库对象明确降为待查线索。正文已完整并自检，未统一独立审查，未获 Owner Accepted。

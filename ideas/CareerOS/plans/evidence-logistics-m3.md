@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 17205)
+Total output lines: 203
+
 # CareerOS V0.3｜物流与业务 46 项公开来源核验（M3 进行中）
 
 核验日期 2026-11-25（UTC）。基于 PR #20 当前规划；本台账仅是逐篇资料准备与缺口清单，不是文章正文、三角色审核或 SAP 实机验证。每条列出至少一个**与主题部分直接相关**的可读原文；其中个别只涉及邻近子主题或特定产品场景，已明确标示为“直接证据未解决”，不能作为该文章已满足 M3 条件的依据。
@@ -27,18 +30,18 @@
 | SD-04 | [F：2021 SPS10；11.0，PDF 第 126 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=126)；§2.10.2.8 Sales Billing | 开票单据可传递 FI | 并非所有开票的收入确认、税和收款逻辑 |
 | SD-05 | [S：2021 初版/FPS01/FPS02；1.25，PDF 第 951 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=951)；DIMP 场景快速录入兼容变更 | 特定 DIMP 快速录入的变更段提到 VA03 | 不能据此推断所有系统 VA03 的授权及完整作用 |
 | SD-06 | [F：2021 SPS10；11.0，PDF 第 118 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=118)；§2.10.2.2 Price Management | 价格管理包含定价流程配置 | 准确 IMG 节点、业务分支和访问权限 |
-| SD-07 | [S：2021 初版/FPS01/FPS02；1.25，PDF 第 789 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=789)；SD data model simplifications | 特定转换场景涉及 VBUK/VBUP 的状态和追加字段迁移；不推断所有状态字段均同样迁移 | 完整单据流字段、主键、接口及关联基数 |
-| PP-01 | [F：2021 SPS10；11.0，PDF 第 70 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=70)；§2.8.3.1 Material Requirements Planning | 生产/客户需求与供应计划的范围 | 组织结构及所有制造模式的业务边界 |
+| SD-07 | [S：2021 初版/FPS01/FPS02；1.25，PDF §36.8 第 789–790 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=789)；[§36.9 第 791–793 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=791) | §36.8 支持特定转换场景下状态表整合和追加字段转换；§36.9 补充早期目标版本的 VBFA/STUFE 间接关系历史，不是 2021 通用字段/键/基数规则 | 完整单据流字段、主键、接口、关联基数和客户本地转换历史仍待核；新增资料仅作历史边界提醒，见本文件 SD-07 来源续核附录 |
+| PP-01 | [P1：SAP Help 2021.000 官方索引](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/b39ff179522b435584613620f5f4cdd5.html?locale=en-US&state=PRODUCTION&version=2021.000)；[P2：What's New 2021 SPS04 固定 PDF §3.1.1 p.13](https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.004/en-US/WN_OP2021_SPS04_EN.pdf#page=13)；[F：动态 FSD 11.0/SPS10 p.70](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=70) | P1 官方索引列 BJ5/BJ8/J44；P2 静态 PDF 直接列出 PI Sheet / work instruction HTML5 功能适用的制造 Scope Item 名称；F 仅为动态 SPS10 高层需求/供应计划范围 | Plant 生产组织职责、MTS/MTO 需求/库存边界、离散/流程制造业务差异、成本/权限仍缺固定版直接证据。P1 HTML direct open 0 行，P2 HTML direct open 0 行；P2 静态 PDF 可直接复读。详见 PP-01 来源续核附录 |
 | PP-02 | [F：2021 SPS10；11.0，PDF 第 67 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=67)；§2.8.2.1 Production BOM Management | 生产 BOM 是产品组件的结构化清单 | 有效期、替代项选择和具体表/字段 |
 | PP-03 | [F：2021 SPS10；11.0，PDF 第 68 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=68)；§2.8.2.2 Master Recipe/Routing Management | 工艺路线/配方作为生产过程主数据的总体作用 | 工作中心完整定义、工序选择和成本/产能参数 |
-| PP-04 | [F：2021 SPS10；11.0，PDF 第 70 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=70)；§2.8.3.1 Material Requirements Planning | MRP 覆盖需求，计划运行为补货产生提议 | 净需求计算、批量、参数及客户具体系统差异 |
-| PP-05 | [F：2021 SPS10；11.0，PDF 第 76 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=76)；§2.8.4.2 Production Execution | 生产执行涉及准备、领料和进度记录 | 各订单状态、下达、报工与回退条件 |
+| PP-04 | [F：2021 SPS10；11.0，PDF 第 70 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=70)；§2.8.3.1 Material Requirements Planning；[Monitor Material Coverage，2021.000/J44](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/0c7dcb460ef1472989aeea008bbf1bbb.html?locale=en-US&state=PRODUCTION&version=2021.000)；[Planned Order API，2021.000/BJ5/J44](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/61b00a5868a944f28c4f2d865f45442c.html?locale=de-DE&state=PRODUCTION&version=2021.000)；[Simplification List 2021 §3.24](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=150) | FSD 动态 URL 直接打开的 PDF 文档历史列出 v11.0/SPS10；SAP 官方搜索索引仍显示旧 v9.0/SPS08，未归档 PDF 哈希。FSD 只支持 MRP 高层覆盖/提议说明。固定 2021.000/J44 的供需监控摘要及 BJ5/J44 Planned Order API 的 CRUD/V4 建议均来自官方检索索引；规范 HTML direct open 均为 0 行，不能据此声称读过完整正文。固定 Simplification List §3.24 仅说明转换/升级范围内 MRP 主数据字段变化。另查的 Net Requirements Calculation、Material Requirements Planning Procedure、Calculating Procurement Quantity、Lot-Sizing Procedures 官方 Help 搜索结果显示 2025 FPS01（2026-02）；同名 2021.000 页面读取尝试不可访问，不用当前页面补写目标版算法。 | 净需求计算、库存/收货纳入、批量程序、参数组合、建议类型选择和客户系统差异仍未闭合。PP-04 保持 Draft；SAP 未连接，未做实机 MRP/API/权限验证。 |
+| PP-05 | [F：2021 SPS10 动态 FSD v11.0 §2.8.3.1，PDF 第 70–71 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=70)、§2.8.4.1 p.75、§2.8.4.2 pp.76–77；固定版 [OData API: Production Order Confirmation（2021.000/BJ5）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/b66174fc3f68458fb1dab04a09d5d95c.html?version=2021.000)、[Manage Production Orders（2021.000/BJ5）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/de8ebc2f3e0f40a484585f91d4380ee3.html?locale=en-US&state=PRODUCTION&version=2021.000)、[Production Order Object Page（2021.000/BJ5）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/1813394db23d45aca434092495c4feae.html?version=2021.000)、[Tightened Authorization Checks for Documents in Production Order Release（2021.000/BJ5）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/ca2d6c36965743a69e1871d3404718fb.html?version=2021.000) | 动态 FSD v11.0/SPS10 支持：离散制造厂内生产计划订单转换；TECO 与关闭的部分差异、若干 TECO 后果和结算接收对象示例；确认记录生产进度并可触发订单更新、反冲、收货、成本更新等示例；另说明确认可取消/部分取消，并分别列出货物移动重处理。该动态 `latest` URL 的较早 SAP 官方搜索索引曾显示 v9.0/SPS08；直接 PDF 为 v11.0/SPS10，未归档本地 PDF 哈希，因此文中按直接读取 v11 限定引用并披露差异。固定 2021.000 Help 官方检索索引摘要仅支持确认 API 的创建前提议数据类别、BJ5 应用增强、对象页记录货物移动/角色导航、自动附加文档时的特定授权检查；R2–R5 canonical HTML 直开均为 0 行，未声称通读全文。另查的 Entering Confirmations 与 Goods Movements for Confirmation 页面为 2025 FPS01，Cancel Confirmation API 检索结果为 2025 FPS02；通用 Canceling Confirmations 未标 fixed 2021 版；锁定 `version=2021.000` 的相应规则页不可读，均未用于 2021 确认/撤销规则 | 固定版全状态集及允许转换、一般 release 条件、确认类型/状态/撤销后果、每种触发器及条件/失败回退/物料凭证顺序、完整 API 合同/数据模型/键/基数/权限、客户设置和 FI/CO 金额/分录仍未闭合。PP-05 保持 Draft；未连接 SAP，未做实机、确认、库存、权限、API 测试。 |
 | PP-06 | [F：2021 SPS10；11.0，PDF 第 76 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=76)；§2.8.4.2 Production Execution | 生产执行包括领料与入库等活动 | 库存估价、成本和结算账务 |
 | PP-07 | [S：2021 初版/FPS01/FPS02；1.25，PDF 第 523 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=523)；生产版本相关 SAP Note 的关键词 | 列出 MD01/MD02/MD03、CS01/CS02 等关键词 | 关键词出现不证明事务权限、运行结果或完整导航；需对应 T-Code 直证 |
-| PP-08 | [S：2021 初版/FPS01/FPS02；1.25，PDF 第 623 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=623)；MRP 相关生产版本迁移 | 以 BOM/生产版本为对象讨论转换和配置要求 | 不能推出 IMG 实际查看路径、所有工厂和设置规则 |
-| PP-09 | [2021 生产模型补查](pp09-data-model-evidence-m3.md)：Simplification List 1.25 的生产版本、BOM/routing 和 MATDOC 简化，其中 material BOM 与 DDL source 两项限定已独立复核。 | 特定简化 sourcing 的 material BOM 与 MTO/MTP 例外；MATDOC 及 MKPF/MSEG 重定向说明，NSDM_DDL_MKPF、NSDM_DDL_MSEG 是所列 DDL source。 | [确认与物料凭证 SDK 实体](pp09-order-material-key-m3.md)的五项 OData 键已由源码及独立复核支持；物理表键、其他关联/基数、实际 `$metadata`、发布授权及系统仍未验证。 |
-| QM-01 | [F：2021 SPS10；11.0，PDF 第 93 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=93)；§2.8.5.2 Quality Inspection | 质量检验可出现在采购、生产或销售场景 | 质量组织、用户角色、设置和触发前提 |
-| QM-02 | [SAP S/4HANA 2021 收货建检验批直接资料](qm-gr-inspection-2021-m3.md)：固定版本选择器 2021 (Oct 2021)；独立复核覆盖自动建批条件页 | 采购收货建批受移动类型 QM 设置、物料检验类型及相关主数据等条件制约；01/05 为来源示例，不可泛化为所有收货 | 客户配置、供应商/质量信息记录差异、仓库/EWM和财务凭证需另核；收货并非一律进入检验库存 |
+| PP-08 | [S：2021 初版/FPS01/FPS02；1.25，PDF 第 623 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=623) 实为 Browser-based Process Instruction-Sheets/Electronic Work Instructions；[第 617 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=617) 为 Simplified Sourcing，二者均不支持一般 PP 配置。固定版窄范围资料另见 [第 152 页](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=152)、[2021 FPS01 What's New pp.146–147](https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.001/en-US/WN_OP2021_FPS01_EN.pdf)、[2021.000 Change Record Help 索引](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/50eafcd7add0463a86ae7616718c5eba.html?version=2021.000)；动态版另见 [Operations Guide v11.0／2021 SPS10 p.23](https://help.sap.com/doc/6c3b63ec437f421cbfd92d10131cd685/2021/en-US/OPS_OP2021.pdf#page=23)，PDF 历史日期 2026-07-22，SAP 说明入口提供最新指南 | 固定版资料分别支持 Scheduling Margin Key、一个 FPS01 功能专属动作处理器和 Change Record/Process Order 官方索引中列出的设置前提（canonical HTML 直开 0 行）；动态 Operations Guide v11.0／SPS10 仅支持该版 MRP Records 报表先决条件 | 订单类型、调度/确认、一般 MRP 参数与工厂配置的配置项→行为→受权只读路径仍未闭合；2021.000 官方搜索未找到通用配置指南的可读直接页面。FSD latest 的搜索索引/ PDF 版本有 v9.0/SPS08 与此前 v11.0/SPS10 差异；动态内容未用于填补固定版证据 |
+| PP-09 | [2021 生产模型补查](pp09-data-model-evidence-m3.md)：Simplification List 1.25 的生产版本、BOM/routing 和 MATDOC 简化，其中 material BOM 与 DDL source 两项限定已独立复核；2026-11-27 SAP Help 续查仅返回 2025 FPS01 API 变更页，未用作 2021 证据。 | 特定简化 sourcing 的 material BOM 与 MTO/MTP 例外；MATDOC 及 MKPF/MSEG 重定向说明，NSDM_DDL_MKPF、NSDM_DDL_MSEG 是所列 DDL source。 | [确认与物料凭证 SDK 实体](pp09-order-material-key-m3.md)的五项 OData 键已由源码及独立复核支持；一般物理表键、生产对象关系/基数、实际 `$metadata`、发布授权及系统行为仍未验证。 |
+| QM-01 | [Manage Inspection Lots（2021.000）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eec27eaaa6b6499687148df6e52c34ad.html?version=2021.000) 官方摘要；[Customizing Structure（2021.000）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eea29ed947a048aabc54ecfb5a092abc.html?version=2021.000) 官方摘要；[Business Events for Inspection Plans（2021.000）](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/07da1a573afa433d91b66a6bccf0e4dc.html?version=2021.000)；动态 FSD `latest` 搜索索引 v9.0（2025-07-23）、直开 v11.0（2026-07-22） | 固定版搜索摘要支持应用/QM-IM/scope items、worklist 结果/UD动作及 IMG 结构变化；计划事件只涉及 inspection plan CRUD，不证明检验批触发。三个固定 Help 页本轮 canonical HTML 直开均为 0 行；FSD latest 未作为固定版证据 | 质量组织/角色映射、检验批创建触发、设置/权限、客户系统实际激活及库存/财务后果仍未核验 |
+| QM-02 | [SAP S/4HANA 2021 收货检验来源记录](qm-gr-inspection-2021-m3.md)：M3 记录五个 SAP Help 页面版本选择器显示 2021 (Oct 2021)；自动收货建批条件页与库存过账时点页有独立复读。M4 复核重试四个 2021.000 canonical HTML 直开均不可访问；当前索引同名页面为动态 2025 FPS01/FPS02，未作 2021 证据。 | 保存记录支持来源 01/类型 01 标准示例、一个来源可分配多个类型、自动创建时确定类型、收货建批前提及 QIR 两项限定例；记录区分库存相关/非库存相关，并将自动过账设置示例限于检验目录类型 3。 | 保存记录未支持来源 05/类型 05 精确配对和手工建批类型选择，文章已标待核；完整跳检/不建批规则、一般 QIR、EWM/普通 IM、估价/FI、客户设置与权限仍未闭合 |
 | QM-03 | [F：2021 SPS10；11.0，PDF 第 93 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=93)；§2.8.5.1 Quality Planning | 检验规划含对象、方法、特性及规格 | 计划选择规则、抽样参数和具体字段 |
 | QM-04 | [F：2021 SPS10；11.0，PDF 第 94 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=94)；§2.8.5.2 Quality Inspection | 记录检验结果并执行使用决策 | UD 与自动/手工库存过账、撤销及业务条件 |
 | QM-05 | [F：2021 SPS10；11.0，PDF 第 189 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=189)；仓储 Quality Management 描述 | 特定 EWM 入库处理有检验批与部分使用决策场景 | 该段属于 EWM，不能替代通用 IM 质量库存和财务影响证据 |
@@ -52,39 +55,7 @@
 | PROCESS-05 | [F：2021 SPS10；11.0，PDF 第 76 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=76)；§2.8.4.2 Production Execution | 生产执行包括备料、领料及进度记录 | 计划→生产→成本结算的完整流程及价值分录 |
 | PROCESS-06 | [SAP S/4HANA 2021 库存过账直接资料](qm-gr-inspection-2021-m3.md)：固定版本选择器 2021 (Oct 2021)；独立复核覆盖库存过账页 | 库存相关检验批在有未过账数量时，可在使用决策前、期间或之后过账；后台自动过账与人工确认取决于设置，自动使用决策不等于自动过账 | 目标系统设置、EWM及移动类型/凭证字段、财务影响、异常和冲销情形仍待逐项核验 |
 | PROCESS-07 | [F：2021 SPS10；11.0，PDF 第 39 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=39)；§2.6.2.2 Financial Close 相关章节 | 财务结账功能及报表的总体范围 | 企业实际关账顺序、管理会计和分录 |
-| PROCESS-08 | [F：2021 SPS10；11.0，PDF 第 90 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=90)；§2.8.4.7.1 Basic Subcontracting：Subcontracting Cockpit | 特定生产委外协作可管理采购订单、组件及交货 | 所有委外采购变体的货权/库存/会计和付款 |
-| PROCESS-09 | [SAP Consignment，S/4HANA 2021 初始版](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/4c13b953495bb44ce10000000a174cb4.html?version=2021.000)；协调者及独立开发者均读取 `2021 (Oct 2021)` | 直接说明该标准寄售业务的库存、提取、估价和周期结算概念 | 具体合同货权、税、公司会计分录及所有变体仍须单独核实；该来源不替代法律或业务合同；该来源有限描述经独立复核 |
-| PROCESS-10 | [F：2021 SPS10；11.0，PDF 第 169 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=169)；§2.13.1.1 Goods Movement | 存在供应商退货及货物移动功能 | 退货与收货冲销、后续已开票时的凭证与资金 |
-| PROCESS-11 | [F：2021 SPS10；11.0，PDF 第 164 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=164)；§2.12.5.1 Invoice Processing | 发票校验涉及内容、价格及会计 | 差异容差、自动冻结与付款释放各触发条件 |
-| PROCESS-12 | [F：2021 SPS10；11.0，PDF 第 129 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=129)；§2.10.2.12 Claims, Returns, and Refund Management | 该特定客户退货流程可经检查并贷项或替代交付 | 退货、退款、抵扣和税务的所有变体及必要前提 |
-
-## 留存与未解决
-
-- 以上 F 的哈希只标识曾读取的字节；没有保存/发布原 PDF，不代表用户能经 latest 重现相同字节。后续应寻 SAP 官方固定版本或在许可范围内保留可复核快照及出处；若重读版本不同，重新定位正文、核验全部相关主张。
-- **MM-09、SD-01、QM-07、QM-08** 已补充部分直接来源；其未覆盖的核心场景仍缺；MM-01、MM-07、PROCESS-04、PROCESS-09 的初版直接资料已独立复核有限描述，但各自未覆盖的场景仍缺。本表不以相关但范围不足的概述冒充完整文章依据。其余条目也尚有大量具体场景、字段、配置、权限和账务内容未验证，不能由部分取证推断整篇通过。
-- 对 SPS10 之后目标系统补丁是否一致、用户环境权限以及所有实机运行行为没有验证；版本有差异时要另行核对。所有 46 项正文和三角色正式有效审核轮次均为 0。
-
-## 独立开发者复核与修订（2026-11-25）
-
-独立开发者向协调者报告：46 个 ID、FSD 哈希及七项抽查基本正确；发现 PROCESS-03/04 将 §2.13.2.1 标为 “Delivery Processing”，应为 “Delivery Management”。作者重新打开当次 SPS10 原文确认并修正。用量恢复后，原开发者读取 PR #20 `0730c3fc66292c1ae22ff95a0d9b89847b930d70` 并再次复核：PROCESS-03 标题与 PDF 一致；PROCESS-04 已换成 2021 初版跨公司资料，不再引用原错误标题。该标题缺陷的复核关闭。开发者也分别读取 MM-01、MM-07、PROCESS-04、PROCESS-09 四个 2021 初版页面，确认本表有限描述和边界；仍不能推断文章全文、配置或系统测试通过。
-剩余门禁：latest 文档未固定版本且未留存原始文件；核心主题取证不足及逐项 FPS、权限、配置、分录、接口和实机行为均继续待查。计划级资料复核不能计入正式文章的有效审核轮次。
-
-
-## 追加物流与质量来源（研究记录）
-
-[四项专题补查](evidence-gap-four-m3.md) 新增 MM-09 在特定材料账迁移场景的 OBYC 依据，以及 QM-07/QM-08 在 2021 FPS01 的单项配置和 CDS 示例；SD-01 的销售组织和销售区域 API 2021 初版正文已由独立配置顾问直接读取。各来源的适用版本与未覆盖事项以补查记录为准，不代表任何文章证据完整。
-
-[P2P 收货与发票估价补查](p2p-valuation-direct-2021.md) 收录实际读取的 2021 初版部分数量、估价与顺序示例；该范围不等于完整 P2P 或系统实测。
-
-
-## MM / QM 逐项来源复核
-
-`/root/consultant_m3_review` 对 [MM 与 QM 18 项来源](review-evidence-mm-qm-m3.md)进行复核，指出 QM-05 当前 SPS10 的引用应为 PDF 物理页 189 而非 188。Work 已修正上述台账链接与页码；原审查者已复读提交 `b46182890f73990f019b2db391ed0c0022ca9ae4` 与 SAP 第 189 页，页码问题限此关闭。FSD latest 未固定版本，MM-01/MM-07 本轮审查者未能独立重开动态正文，不可冒称本轮独立读取。以上为资料计划复核，不代表文章通过或 SAP 实测。
-
-
-## SD / PP 与流程章节定位复核
-
-`/root/consultant_plan` 逐项核查 SD/PP 来源，指出 SD-06 对应 SPS10 PDF 的配置功能位于第118页而不是117页，并提示 SD-07 只涉及特定转换字段；`/root/developer_m3_review` 指出 PROCESS-08 的委外小节应为 §2.8.4.7.1。Work 已修正这三处；`/root/consultant_plan` 已在 `d6049bc` 复核 SD-06/SD-07，`/root/developer_m3_review` 已在该提交复核 PROCESS-08，限上述定位与限定问题关闭。详见 [SD/PP 来源贴合度](sd-pp-source-fit-m3.md) 和 [流程来源贴合度](process-source-fit-m3.md)。上述文献是局部支持，不能代替完整流程、权限或目标系统实测。
+| PROCESS-08 | [F：2021 SPS10；11.0，PDF 第 90 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pd…1205 tokens truncated…tant_plan` 逐项核查 SD/PP 来源，指出 SD-06 对应 SPS10 PDF 的配置功能位于第118页而不是117页，并提示 SD-07 只涉及特定转换字段；`/root/developer_m3_review` 指出 PROCESS-08 的委外小节应为 §2.8.4.7.1。Work 已修正这三处；`/root/consultant_plan` 已在 `d6049bc` 复核 SD-06/SD-07，`/root/developer_m3_review` 已在该提交复核 PROCESS-08，限上述定位与限定问题关闭。详见 [SD/PP 来源贴合度](sd-pp-source-fit-m3.md) 和 [流程来源贴合度](process-source-fit-m3.md)。上述文献是局部支持，不能代替完整流程、权限或目标系统实测。
 
 
 ## M4 固定版来源重新核对（2026-11-26）
@@ -94,3 +65,115 @@
 ### MM-06 补充：采购订单协作范围
 
 Work 于 2026-11-26 从 SAP 官方 S/4HANA 2021 动态 FSD 直接定位 §2.12.4.4 Purchase Order Collaboration（文档版本 11.0，2021 SPS10，PDF 正文页 161）。该节说明，业务网络或外部系统集成且支持相应功能时，可以向供应商发送已收货物信息，并说明部分或全部交付已收。此证据仅支持条件化的供应商协作通知能力，不说明 GR 具体过账、PO 项目开放数量、容差、最终交货状态或库存/会计更新规则。动态 latest URL 未保存本次独立文件哈希；既有 SHA-256 仍只对应 2026-11-25 快照。
+
+
+## 2026-11-27 来源续核附录｜SD-03（未关闭 M3 缺口）
+
+- SAP 官方 SAP Help 搜索结果出现固定版 `What's New in SAP S/4HANA 2021` 条目 **Change Outbound Delivery - Special Exceptions 3rd Party Warehouse**，选择器为 `2021 (Oct 2021)`、Scope Item `4RQ (Decentralized EWM - Ad Hoc Goods Issue)`、Valid As Of SAP S/4HANA 2021。搜索摘录将其限定为连接第三方物流服务商或分布式仓库的特殊例外：须先用专用 Reverse Goods Movement app 取消 goods issue，再使用专用 app 更改交货；摘录提示变更不会自动同步到外部连接系统，可能造成 S/4HANA 与外部库存数据不一致。
+- **访问限制**：官方固定版链接 `https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/19b977e649f14e32830563367b2429ab.html?version=2021.000` 在本轮直接打开返回零行；上述内容只从 SAP 官方搜索索引摘录观察到，未能直接复读全文。本条仅登记为目标版窄场景候选，不作为普通 sell-from-stock 的 PGI reversal 规则、客户权限证明或已核实操作指引，不提升准入/审查状态。
+- 同轮搜索还找到 `Fixing Quantities and Dates in Sales Documents` 的 2025.001 页面与 `Goods Issue Reversal` 的 2025 FPS02 页面；它们不是固定 S/4HANA 2021 证据，未用于 SD-03 的结论。
+- M3 对 SD-03 的开放项仍包括一般部分交货、销售/交货取消或拒绝、普通 PGI 冲销规则及客户权限。除非取得可直接读取的适用版来源，否则文章维持 Draft；该搜索附录不改变原 M3 限缩准入。
+
+
+## 2026-11-27 FSD 精确定位补充｜SD-03 出库交货来源
+
+再次直接定位 SAP 官方 `FSD_OP2021_latest.pdf` §2.13.2.1 *Delivery Management*（本轮已识别文档 Version 11.0，2026-07-22，S/4HANA 2021 SPS10）：PDF 正文对 Outbound Deliveries 列出 sell-from-stock、returns 和 stock transfer 场景；同节 Key Features 又明确出库交货可以“with reference to a sales order”、“with reference to a stock transport order”或“without any reference”（SAP Help PDF 提取行 4337–4340、4375；打印页约 177–179）。因此，SD-03 正文中把 sell-from-stock 作为受限示意、同时明确交货可从其他场景产生并非所有 delivery 都源自销售订单的来源归因，能由该动态 SPS10 文件对应章节支持；无需为此更改文章。
+
+此补充只解决上述有限来源定位，不将动态 FSD 升格为不可变的 S/4HANA 2021 初始版依据；正文仍需保留 SPS10 边界。一般部分交货、订单/交货取消或拒绝、普通 PGI 冲销及客户权限仍未闭合。此前登记的固定 2021 4RQ 特殊 3PL 索引候选仍不可用于这些一般规则。
+
+
+## 2026-11-27 目标版来源续核｜SD-04 定价、开票与应收
+
+- 重新审读批次 A 当前 SD-04 正文 blob `7d349641c104cffa49f375ec2b5107a5a9f5dda6`、M3 准入（“部分 / 限缩可写”）、逐篇范围与现有 15 项审查记录。正文已有 FSD 高层开票/应收边界，明确将定价条件、税、收入确认/FI 分录、客户系统实际 AR 关联、收款差异、银行资金及权限留空。
+- SAP 官方搜索返回固定 `2021.000` 页面标题 **CDS Views for Preliminary Billing Documents, Billing Document Requests, and Billing Due List Items**。本轮直接打开该帮助页得到零条可读正文，因此只确认有该题名的固定版资料入口，不用搜索摘录推断 CDS 字段、发布状态、文档关系或定价/AR 行为。
+- “Pricing in Sales Documents”搜索结果来自未标定版本的通用 SAP Help 页；页面未能直接打开，也不能证明其适用于 S/4HANA 2021 On-Premise，未作为目标版依据。此次搜索命中的税务、Billing Processing、Condition Technique 等内容标记为 2025 FPS01 或其他较新版本，明确排除。
+- 对 `FSD_OP2021_latest.pdf` 的搜索索引出现较早的 Version 9.0 / 2025 摘录，与 M3 已直接打开并记录的 Version 11.0（2026-07-22，S/4HANA 2021 SPS10）不是同一动态响应。本轮继续以此前直接读取的版本记录为本篇现有高层证据，不将较旧搜索摘录混入，也不宣称固定初版。
+- **结论与下一步**：没有获得可直接复读的 2021 固定版资料，足以支撑通用条件定价、币种/税、收入确认与具体 FI 借贷、付款/银行资金关系。后续应逐项寻找 SAP 官方 2021.000/明确 FPS 的直接正文或可复核归档，逐项限定业务条件；在此之前 SD-04 保持 Draft。SD-03、FI-06 虽在分支存在但均 Draft；M3 依赖 PROCESS-02 当前不在批次 A 分支，不能用其替代证据。未连接 SAP、未执行系统/API/配置/权限测试。
+
+
+## 2026-11-27 逐篇来源复核｜SD-05 常用事务码导航
+
+- 批次 A 当前正文 blob 5604d5f31b6b2b78e40cd5304b87eb172e8fb6db、M3 “未核验／暂缓核心”行、逐篇范围和三角色审查记录已重新逐项读取。正文正确地把目标版缺口明列为通用订单/交货/开票入口、用途及读写边界、逐入口输入/输出、GUI/Fiori 与 App ID 映射、授权。
+- SAP 官方固定版本 2021.000 的 [GTS 销售单据合规检查](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/fcb3125da2904febade3759c5c4dfbb7.html?version=2021.000)搜索摘录明确写出：完成集成并激活 GTS 后，VA01/VA02/VA03 等 app 可查看状态，且限于该功能与其 Scope Items。直接 open 返回零行；本轮把官方索引中可见的原文片段仅用于核对这些逐项名词，不扩大成通用标准导航、输入/输出或权限证据。
+- SAP 官方固定版本 2021.000 的 [Brazil Tab in Billing Transactions](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/86a74f326eab4891a61977005007753d.html?version=2021.000)搜索摘录逐列 VF01、VF02、VF03、VF03_ITEM、VF07，并说明该国别页签在输入巴西公司代码时可见，Scope Item BD9。直接 open 也返回零行；只使用可见摘录中的名称及条件，不推断完整通用国家目录、权限或税务行为。
+- SAP 官方静态 [Simplification List for SAP S/4HANA 2021 v1.25](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=951)本轮可直接打开，封面范围为 Initial Shipment、FPS01、FPS02。§49.8（印刷页 951）仅支持旧版本转换到 S/4HANA 1610 或更高版时，特征值 Fast data entry 与 Configuration 页签合并、VA01/VA02/VA03 等为示例及 DIMP_SDUD/实际使用条件；不支持通用代码用途、屏幕输入输出或授权。正文当前边界与该原文相符。
+- 搜索所得无版本 EWM/ERP 事务列表及 S/4HANA Cloud 2608 导航页不作为固定 S/4HANA 2021 On-Premise 证据；这些页面即使出现 VL03N 等入口，也不能补本篇目标版通用交货入口。
+- **准入决定**：固定版证据只闭合三个局部情境中的入口名；M3 核心仍要求通用销售、交货、开票导航，以及用途/输入输出/类别/权限逐入口核验。SD-05 继续 Draft，不将局部证据升格为目录完整。后续需找到可直接复读的 2021 On-Premise Help/本地文档，并对照用户获准的目标系统核验应用类别/权限；在取得证据前不列通用交货代码。
+- 未连接 SAP；未执行事务码、系统配置、API、权限或实机测试。
+
+
+## 2026-11-27 逐篇来源复核｜SD-06 销售配置查看
+
+- 当前批次 A 正文 blob 48293fd49ac07ad4ee42ad3ed9b4f48e59a3b1a8、M3 逐篇准入、详细范围、SD/PP 来源贴合度与原角色视角记录已重新核对。M3 准入表允许“限缩可写”，要求补查准确 IMG 节点、业务分支和访问权限；详细范围还要求定价/单据类型/交货/开票/科目决定、组织/主数据前提与授权只读查看路径。M3 控制矩阵没有 SD-01 至 SD-07 的独立行，不能用它补充 SD-06 的具体准入内容；本篇按 triage/detail-logistics 原行继续处理，未改写已验收的 M3 资料。
+- SAP Help 官方固定版 [Condition Purposes in Business Documents](https://help.sap.com/docs/PRODUCT_ID/e296651f454c4284ade361292c633d69/8575c2f80df64d53b32340dfaab856b8.html?version=2021.000) 搜索摘录标明 What's New 2021 (Oct)、Available As Of 2021，并显示 Condition Purpose 可分配给 condition type 或 pricing procedure + condition type，路径为 Sales and Distribution > Basic Functions > Pricing > Condition Purposes in Pricing。直接 open 不可读；只按 SAP 官方索引可见文本核对该有限例子，不从它推出通用定价规则、配置授权或客户实际路径。
+- SAP Help 官方固定版 [Approval Workflows for Debit Memo Requests](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/975ea2cdf26140c7a012209a7eab443e.html?version=2021.000)搜索摘录标为 What's New 2021 (Oct)、Scope Item 1F1。仅在该工作流场景中，相关借项凭证申请类型不得设置 billing block；若设置须按来源所列路径处理。页面直接 open 不可读；不推广成其他单据/场景规则或生产修改指引。
+- SAP 官方静态 [What's New in SAP S/4HANA 2021 FPS01](https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.001/en-US/WN_OP2021_FPS01_EN.pdf#page=96)本轮直接打开并核对 §3.5.2.1：PSFX 固定价格只用于订阅订单的一次性价格处理（S/4HANA 2021 FPS01）；PDF p.96–97 列出该专项条件类型与定价程序活动。正文对此限定准确，不推广到初始版或普通销售订单。
+- 对动态 FSD_OP2021_latest.pdf 本轮再次直接打开，Document Version 11.0（2026-07-22），文件记录 SPS10。先前 SD-06 角色记录曾记录同一 latest URL 的旧读取为 Version 9.0（2025-07-23，SPS08）；这反映动态响应随时间更新，不作为固定版主张证据。正文已排除此来源。
+- **门禁结论**：固定证据只支持以上三个示例。通用销售配置树、其对应行为/业务分支、交货/开票与科目决定、只读访问路径/授权仍未闭合；SD-06 继续 Draft。下一步是逐项获取固定版 2021 的直接配置活动及适用前提，并取得已授权的目标系统只读访问说明；不得补写未证节点或做生产修改。未连接 SAP，未进行 IMG、事务码、权限或业务单据测试。
+
+
+## SD-07 2026-11-27 固定版来源续核
+
+- 官方 SAP《Simplification List for SAP S/4HANA 2021》Document Version 1.25（2022-05-25）封面明确覆盖 Initial Shipment、FPS 1、FPS 2。本轮直接打开该静态 PDF 并复读 §36.8–36.9：§36.8 印刷页 789–790 说明 VBUK/VBUP 状态字段迁入列明的单据表、VBFA 简化、VBTYP/VBTYPL 变化及特定追加字段转换前提；不构成完整 DDIC/API 数据字典。
+- §36.9（印刷页 791–793）分开列出特定历史条件：转换目标为 1511 SP00–SP03 或 1610 SP00–SP01；或新安装系统的起始/曾经版本为 1511 SP00–SP03 或 1610 SP00–SP01。它记录早期版本中 STUFE/间接关系的变化及 1709 SP00、1610 SP02、1511 SP04 起恢复存储的历史。明确列出的重建场景为：转换至 1610 SP00/SP01 或 1511 SP00–SP03；新安装于 1610 SP00/SP01/SP02 或 1511 SP00–SP04。该段提醒检查直接读取 VBFA 的客户代码，但不是 S/4HANA 2021 通用行为/键合同，也不表示一般 2021 系统缺少间接关系或需要重建；客户系统具体转换历史仍未核。正文据此更正了条件和重建范围。
+- 固定版 SAP Help “OData API: Sales Order - Simulate (A2X)” 官方检索索引摘录显示 2021-10、Available As Of SAP S/4HANA 2021、Scope Item BD9，以及 API_SALES_ORDER_SIMULATION_SRV 的头/项目级扩展属性；本轮页面 direct open 返回 0 行，未直接复读正文。本项只作为官方索引可见的窄范围模拟 API 线索，不称完整发布接口目录/字段合同、目标系统可用性或授权证明。
+- 官方动态 FSD PDF direct open 显示 Version 11.0（2026-07-22），封面为 SAP S/4HANA 2021；本来源只支持正文标明的 SPS10 高层开票范围，不能代表固定 2021.000 初始版。
+- **门禁结论**：M3 “限缩可写”仍要求单据流字段、主键、接口及关联基数。§36.9 是历史分支，不闭合这些目标；SD-03/04、FI-11 仍为 Draft。SD-07 继续 Draft，未执行 SE16、数据库、ABAP、API 或权限测试。
+
+## PP-01 2026-11-27 来源续核
+
+- **P1｜SAP S/4HANA 2021.000 Help 索引**：“CDS Views for Production Planning”，页面 URL 锁定 2021.000。SAP 官方搜索索引标明 What's New in SAP S/4HANA 2021（Oct 2021）、并将 BJ5（Make-to-Stock Production - Discrete Manufacturing）、BJ8（Make-to-Stock - Process Manufacturing Based on Production Order）和 J44（Material Requirements Planning）列为相关 Scope Items。本轮固定版 HTML direct open 返回 0 行；只可确认官方索引可见文本，不能声称直接复读页面完整正文。该项只支持产品范围标签与页面报告的 CDS 视图变更，不定义工厂组织、MTS/MTO 业务规则或制造差异。
+- **P2｜SAP S/4HANA 2021 SPS04 固定版静态 PDF**：《What's New in SAP S/4HANA 2021 SPS04》，Document Version 1.0（2023-05-17），§3.1.1“HTML5 Support for Browser-Based Process Management Applications”，印刷页 13。直接打开并复读静态 PDF 后确认，该功能范围列出：Make-to-Stock Production - Discrete Manufacturing、Make-to-Stock - Process Manufacturing Based on Process Order、Make-to-Stock - Process Manufacturing Based on Production Order、Make-to-Order Production - Process Manufacturing、Make-to-Stock with Co- and By-Products - Process Manufacturing。它们是该 PI Sheet / work instruction HTML5 浏览器功能范围标签，不是完整生产模式目录、业务定义或普遍流程证明。相应 SAP Help HTML 页面 2021.004 direct open 返回 0 行；不以 HTML 页面直接正文作为证据。
+- 另查 SAP 官方 Plant、Corporate Structure、MRP Area 与 Make-to-Order Production 资料。可见 Plant/Corporate Structure 页面为 2025 版；Make-to-Order 与 MRP Area 页面未锁定 S/4HANA 2021 On-Premise 版本。另见 SAP S/4HANA Cloud 2021 的 BJE（Make-to-Order Production - Finished Goods Sales and Final Assembly）应用范围，部署版与本文目标不同。上述来源均不进入本文目标版事实证据；不以其填补核心定义。
+- 动态 FSD_OP2021_latest.pdf 本次打开显示 Document Version 11.0（2026-07-22），对应 SAP S/4HANA 2021 SPS10；即使 §2.8.3.1 有高层 MRP/需求供应描述，也不代表固定 2021 Initial Shipment/FPS 文档，更不支持完整 Plant/MTS/MTO/离散流程定义。
+- **门禁与 M3 记录**：M3 triage 将 PP-01 标为“暂缓核心”，detail-logistics 要求组织/工厂角色及 MTS/MTO、离散/流程制造边界。复读已验收 M3 控制矩阵，未发现 PP-01 或 PP-01～PP-09 单独行；不能将它归述为 PP-01 专属矩阵条款。具体要求来自逐篇 triage/detail-logistics 与 evidence-logistics 条目。本轮不改已验收矩阵。当前固定版证据仍只支持有限范围标签，不足以支持本篇核心学习目标，PP-01 保持 Draft。未连接 SAP，未做系统/权限测试。
+- **P2 激活范围补充**：同一固定 SPS04 PDF 的 Effects on Customizing 说明，需在 Customizing 激活对应 enhancement 才启用该 HTML5 支持；此条件针对 PI Sheet / work instruction 浏览器功能，不证明任何客户系统对清单中的制造 Scope Item 已获许可、已部署或已启用。SAP 官方固定 PDF：https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.004/en-US/WN_OP2021_SPS04_EN.pdf#page=13。
+- **最终正文与独立复核**：PP-01 最终正文 blob `2c8d036bcedc137e5a0cc13ee1846719d2006bd9` 已由三个独立 AI reviewer-context（读者、配置顾问、开发者）各完成 5 项“质询—作者答复/修订判断—复核”，15/15 均 PASS，仅确认当前证据边界安全。M3 核心学习目标仍未被证明，文章保持 Draft，不计 Role Reviewed；复核过程见 [PP-01 审查记录](../reviews/work/2026-11-27-m4-pp01-three-role-review.md)。未连接 SAP，未做系统、配置或权限测试。
+
+## PP-02 2026-11-27 固定版来源访问续核
+
+- **M3 范围**：逐篇分流将 PP-02 标为“限缩可写”，后续需补查 BOM 有效期、替代项选择及具体表/字段；detail-logistics 将 BOM 结构、替代、用量、有效日期、版本与组件缺失都列为目标，并要求虚构产品与组件的数量练习和有条件选择说明。已验收 M3 控制矩阵无 PP-02 单独行，具体文章门槛来自 triage/detail-logistics/evidence 记录。
+- **P1｜New App: Manage Multilevel Bill of Material**：固定 SAP S/4HANA 2021.000 官方检索索引显示层级树、BOM header 与嵌套 components/assemblies/material；索引同时显示应用支持 display and maintain，权限与 BOM Engineer business role template 对应。版本化 Help HTML 本轮 direct open 返回 0 行，未直接复读完整正文；不把索引摘录写成完整应用文档或通用 BOM 规则。
+- **P2｜Configuration to Define Versioning of Bill of Material**：固定 2021.000 官方索引显示可经 “Define Additional Control Data” 启用 BOM versioning。版本化 Help HTML direct open 返回 0 行，未直接复读正文；不据此推断完整 IMG 路径、默认值或客户系统设置。
+- **P3｜Configuration to Maintain Manual or Automatic Versioning for BOM Usage**：固定 2021.000 官方索引显示，version-controlled BOM 的特定 BOM usage 可配置 manual/automatic versioning。带 `locale` 参数的首次打开请求返回工具访问错误；移除 `locale`、保留 `version=2021.000` 后重开，页面仍为 0 可读行。未直接复读正文；仅按官方索引摘录记录有限能力，不据此推断全部 usage、编号算法或默认行为。
+- **P4｜Confirm Repetitive Manufacturing**：固定 2021.000 官方索引显示，仅在 make-to-stock repetitive manufacturing 确认场景中，可用 BOM explosion date 确定创建确认时有效的 BOM version。版本化 Help HTML direct open 返回 0 行，未直接复读正文；不外推至一般生产订单、其他制造模式或通用选版规则。
+- **补证搜索及排除**：对 BOM item/base quantity、alternate BOM/validity、缺失组件和通用选择规则的 SAP 官方搜索，出现的可读通用资料分别标记为 2025 FPS01/其他动态版或 SAP ERP EHP8；未用于 2021 On-Premise 主张。Maintenance Bill of Material 2021 API 只针对设备/功能位置 BOM，不替代 PP 物料 BOM 数据模型。未找到足以闭合 PP-02 用量/单位、有效期、替代项优先、组件缺失及表/字段/API 核心目标的固定版直接正文。
+- **文章处理**：正文已限定为可见的官方检索索引摘录，明确 P1–P4 的页面正文无法直接复读；核心缺口保持在文章与 review 记录中。PP-02 保持 Draft，不计 Role Reviewed；SAP 未连接，未执行系统、配置、数据库、API 或权限测试。
+- **独立角色复核与状态**：PP-02 最终正文 blob `c87f31763c7137af445cc8c0f1267280b08dfb6c` 由读者、配置顾问、开发者三个独立 AI reviewer-context 各完成 5 项质询—作者答复/修订判断—最终正文复核。读者发现 ASM-110 位置措辞歧义，作者修正后原角色复验；最终 15/15 PASS 仅表示边界清楚、未外推索引证据。用量/单位、一般选版、组件异常及数据模型等学习目标未闭合，文章保持 Draft，不增加 Role Reviewed；详见 [PP-02 审查记录](../reviews/work/2026-11-27-m4-pp02-three-role-review.md)。SAP 未连接，未做系统、配置、数据库、API 或权限测试。
+
+
+## PP-03｜2026-11-27 M4 动态来源核对与独立审查补记
+
+- 最终正文：ideas/CareerOS/knowledge/PP/01-foundations/work-center-routing.md；blob `a84cbe704635ee67f58ce5d55c1db75b06086bc0`。逐篇审查见 [PP-03 三角色工作记录](../reviews/work/2026-11-27-m4-pp03-three-role-review.md)。
+- 动态 SAP 官方来源：[S/4HANA 2021 Feature Scope Description](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf)。本轮直接打开并核对到 Document Version 11.0（2026-07-22）；文档历史将其标为 SAP S/4HANA 2021 SPS10。§2.8.2.2，PDF pp.68–69，支持高层说明：离散制造 work center 与流程工业 resource 的术语区分；Work Center 的机器/生产线/员工/员工组示例及排程、成本、产能计划用途；Routing 的工序/步骤与顺序、执行工作中心信息和所需 BOM 组件；生产版本为材料指定生产所用 BOM 与 Routing。
+- 该 FSD URL 含动态 latest。本窗口早先一次官方抓取返回 Document Version 9.0（2025-07-23，SPS08），后续对同一路径的官方搜索索引及直接打开返回 v11.0/SPS10。没有本地 PDF 或固定哈希可锁定 v9 快照；文章仅采用可直接核对的 v11.0/SPS10 文本，并在正文披露版本差异与可复现性限制。不得把任何 latest 结果称为固定 2021.000 初始版。
+- 固定 SAP Help：
+  - [Manage Routings](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/9a63a564ff1c4194843dec4c37dfb033.html?locale=en-US&version=2021.000)：官方索引显示 2021.000、Scope Item BJ5（离散制造 MTS），搜索 Routing 并导航至创建/更改应用；本轮直接打开 HTML 为 0 可读行。不支持通用 Route 字段、选择规则、客户权限或只读承诺。
+  - [OData API: Work Center](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/f7e7144c65a647c3a68d84db06bc54c4.html?locale=en-US&version=2021.000)：官方索引显示 2021.000、Scope Item BJ8（基于流程订单的按库存流程制造），OData V4 create/read/update 与 header/description/cost center allocation/pooled capacity/capacity 等实体类别；本轮直接打开 HTML 为 0 可读行。API 含写能力，不是只读权限证明，也不是所有离散制造 Route 的字段合同。
+  - [Manage Shop Floor Routings](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/7cb8c2893d224d0bbe47c4102d136a12.html?locale=en-US&state=PRODUCTION&version=2021.000) 与 2021 PEO-ERP Implementation Guide 仅作 PEO 专用路线边界材料，不推广为普通 PP Routing 规则。
+- 支持和缺口：SPS10 FSD 只补齐概念层关系，不给 Routing operation 详细字段/选择，工厂适用性，替代/有效期/数量选择，Work Center 完整字段与工序指派，standard values/formula/capacity requirements/成本估算，BOM-component-to-operation 精确关系，生产版本冲突处理，客户配置/授权。FSD 中 same-line/alternate work center 分组只用于汇总产能评估，不支持路线、operation 或订单自动切换结论。
+- 独立审查：普通读者、资深 SAP 配置顾问、普通 SAP 开发者三个独立 AI reviewer-context 各对最终正文 blob 完成 5 个问题和原角色复核，共 15/15 PASS（仅来源范围与措辞边界）。三者建议文章保持 Draft；M3 核心未闭合，因此不计 Role Reviewed。原有 15 项同 Work 角色模拟作为历史，不计独立审查。
+- 未连接 SAP；未执行实机、配置、数据库、API、权限或客户设置测试。
+
+## PP-06｜2026-11-27 目标版成本/估价补查
+
+- **准入目标**：M3 triage 仍为“限缩可写”；detail-logistics 要求核对组件领退料、完工入库、成本归集/差异/结算；逐篇证据登记要求补库存估价、成本和结算账务。M3 控制矩阵没有 PP-06 专属行；此项不构成豁免。
+- **动态 S/4HANA 2021 SPS10 来源直接重读**：[FSD 文档](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf)：当前直接打开版本 11.0（2026-07-22），文档历史将其对应为 SPS10；该 `latest` URL 非固定 2021.000。§2.13.1.1（PDF pp.168–169）支持 goods issue 减库存、goods receipt 增库存及相应 material document 的高层描述；§2.8.4.1（p.75）概述生产完工、TECO/关闭差异及结算接收方；§2.8.4.2（pp.76–77）列出生产执行任务、生产确认可能更新成本及若干示例动作；§2.6.1.1.2（pp.28–29）区分按订单成本和重复制造期间成本对象；§2.8.4.4（pp.84–85）给出 Kanban/重复制造限定场景，不能外推到一般离散订单。动态版本差异和未归档当前 PDF 哈希的限制见对应文章及 PP-06 审查记录。
+- **固定版 2021.000 的窄范围补证**：[Order Split with Component Transfer (No By-Product)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/b17fc052b1a3456cad0bf29ee6d14021.html?version=2021.000)，BJ5。SAP 官方版本条目的搜索摘要说明，该拆单功能会把父订单组件 goods issue 以 262 冲回、再以 261 对子订单发料，并重新过账实际组件成本；另列订单拆分设置和 BAdI 依赖。本轮规范 HTML direct open 返回 0 行，因此仅作标注受限的官方索引证据；它不是一般退料、冲销、移动类型、估价或 FI/CO 规则。
+- **检索到但排除的成本资料**：SAP Help “Production Cost Posting in Financial Accounting”“Goods Receipts in Cost Object Controlling”“Settlement in Product Cost by Order or Period”“Variance Calculation”“Goods Issue for the Manufacturing Order”“Goods Receipt for the Manufacturing Order” 的当前搜索片段含估价、订单成本、FI 过账或方差/结算信息，但这些页面本轮没有可核验的固定 2021.000 版本标签；尝试给其中三篇成本会计页面追加 `version=2021.000` 后，读取工具返回不可访问。故未以这些当前/无版本页面补写 S/4HANA 2021 通用金额、FI 科目或结算规则。
+- **仍未闭合**：普通订单及不同价格控制/库存覆盖条件下的实际估价金额；发料/退料和收货的标准或移动平均价影响；成本归集与活动/间接费的适用前提；WIP/差异的计算基础、周期/累计分支；默认结算规则、接收方与金额分配；FI/CO 科目和会计凭证明细；通用字段/API/授权。固定 2021 拆单示例只关闭一项特定功能描述，不能证明上述核心目标。
+- **依赖与边界**：PP-02、PP-05、CO-04 文件均已在当前收尾分支，但仍为 Draft；不作为已 Role Reviewed 的证据。PROCESS-05 不在批次 A 收尾分支。未连接 SAP，未执行库存过账、订单结算、数据库、API、权限或会计分录测试。PP-06 继续 Draft。
+
+## PP-07｜2026-11-27 事务码导航来源续核
+
+- **准入与当前正文**：M3 triage 将 PP-07 标为“暂缓核心”；detail-logistics 要求为 BOM、Routing、MRP、生产订单入口逐项核对对象、输入/输出、权限与 2021 证据。已验收控制矩阵没有 PP-07 独立行；逐篇门禁继续按 triage、detail-logistics 和 evidence-logistics 执行。最终正文 `ideas/CareerOS/knowledge/PP/03-tcodes/transaction-index.md` 的 blob 为 `5695c3b0c499707e877474a2c5a2842998b0da40`。
+- **固定版直接资料**：SAP Help《Displaying a Material BOM》请求 URL 锁定 `version=2021.000`，页面版本标签为 2021 (Oct 2021)，且位于 SAP S/4HANA Retail / Fashion and Vertical Business。可见官方检索索引摘要支持 CS03 的 BOM 显示措辞、物料/工厂/BOM 用途及可选替代 BOM/有效期输入、Item Overview 和可能默认值；canonical HTML direct open 为 0 可读行。文章据此仅列一个 Retail 范围的有限例子，不推广为全部 On-Premise 部署、授权或用户权限事实。
+- **有限 KBA 线索**：SAP Support KBA 3580904 的产品列表含 S/4HANA 2021，问题摘要把 CA03 与 Fiori 技术名 `ProductionRouting-display` 联系起来；KBA 3325837 提及 CA03 中显示 Routing operation，但产品标签为 all versions。KBA 3381909 的产品列表含 S/4HANA 2021，只涉及 MD04 Intra-Plant View 默认值；KBA 2818062 将 MD04 称为 Stock/Requirements List，但标为 all versions。KBA 3219397 的产品列表含 S/4HANA 2021，摘要在特定 OA219 文档链接问题中称 `App ID CO03 Display Production Order`。这些均是 SAP Support KBA 预览，只有有限名称、应用关联或版本适用性线索，不提供完整选择屏幕、一般输入/输出、操作步骤、读写边界或角色权限；all-versions KBA 不冒充固定版 2021 Help。
+- **排除及依赖**：2021 Simplification List 第 523 页只用于定位 MD01/MD02/MD03、CS01/CS02 等关键词，不赋予其职责。Routing Help 的 2021 请求页 canonical open 不可读，索引同时出现 Display 标题和“CA03 to create”措辞，文章不据此定性；未锁定版本的 Routing Display、Cloud MD04、当前版 Production Order 页面均未作为目标版一般事务说明。PP-02～PP-06、PP-08 在合并 main/当前收尾分支均存在，但状态仍 Draft，未作为已审查依赖。
+- **独立复核与状态**：reader、consultant、developer 三个独立 AI reviewer-context 对最终 blob 各完成 5 项质询—证据核对—作者答复/修订判断—原角色复核，15/15 PASS。配置顾问在首轮指出 CS03“逐步说明”归因强于官方索引证据；作者修订为明确索引摘要和不可读正文，三角色对新 hash 复验关闭。复核通过只确认表述边界，不是真人专家意见，也不满足 M3 核心准入。
+- **当前判断**：虽补得上述有限线索，M3 核心要求的完整固定版 On-Premise 逐码任务指南、输入/结果、Routing/MRP/生产订单导航及逐项授权仍未闭合。PP-07 保持 Draft，不计 Role Reviewed；既有 15 项同 Work 模拟不计独立复核。最终审查详见 `reviews/work/2026-11-27-m4-workline-3-pp07-review.md`。未连接 SAP，未执行事务码、配置、API、数据库或权限测试。
+
+
+### M4 QM-02 证据边界补记（2026-11-27）
+
+M3 记录中的五页 SAP Help 版本选择和两页独立复读沿用既有研究；当前 M4 搜索/打开尝试无法访问固定版正文，搜索结果中出现的 2025 FPS01/FPS02 动态页面已排除。因来源记录并未保存来源 05/类型 05 精确配对或手工建批选择细则，QM-02 正文只保留可追溯到保存记录的 01/01 示例、一个来源可配置多个类型及自动建批的类型确定事实，并把其余列为待核。检验目录类型 3 的自动过账例也已明确限于其来源语境。

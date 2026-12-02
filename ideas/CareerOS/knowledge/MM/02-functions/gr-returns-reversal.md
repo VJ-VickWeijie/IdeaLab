@@ -110,9 +110,9 @@ FSD 的采购订单协作功能说明，在业务网络或外部系统集成且�
 
 - [MM-04｜采购申请与采购订单](requisition-po.md)：采购订单提供采购需求/供应商指令上下文；不能由订单本身推断收货数量或状态。
 - [MM-05｜库存类型与货物移动](stock-movement.md)：区分库存数量、状态、权属/用途及价值影响。
-- **MM-09｜采购与库存配置查看**（计划路径 `../04-configuration/purchasing-inventory.md`）：自动科目、移动类型和配置查看仍需逐项证据；该目标文件尚待建设。
-- **PROCESS-01｜采购到付款（P2P）**（计划路径 `../../../business-processes/P2P/purchase-to-pay.md`）：端到端流程；完整逐事件会计、退货与发票关联仍有证据边界，该目标文件尚待建设。
-- **PROCESS-10｜采购退货与冲销**（计划路径 `../../../business-processes/Special-Scenarios/purchase-return-reversal.md`）：该流程主文将单独处理收货纠错、供应商退货及已开票后的流程边界；本篇不代替端到端流程说明。该目标文件尚待建设。
+- **MM-09｜采购与库存配置查看**（计划路径 `../04-configuration/purchasing-inventory.md`）：自动科目、移动类型和配置查看仍需逐项证据；目标文件已存在；MM-09 已完成正文与作者自检，等待统一独立审查。
+- **PROCESS-01｜采购到付款（P2P）**（计划路径 `../../../business-processes/P2P/purchase-to-pay.md`）：端到端流程；正文已存在并完成作者自检，仍待统一独立审查；完整逐事件会计、退货与发票关联保留证据边界。
+- **PROCESS-10｜采购退货与冲销**（计划路径 `../../../business-processes/Special-Scenarios/purchase-return-reversal.md`）：该流程主文现已存在并完成作者自检，仍待统一独立审查；将单独处理收货纠错、供应商退货及已开票后的流程边界，本篇不代替端到端说明。
 
 ## 目标版本来源与限制
 
