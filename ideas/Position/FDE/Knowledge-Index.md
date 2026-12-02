@@ -187,7 +187,7 @@
 | ID | 主题 | 状态 |
 |---|---|---|
 | INT-01 | [自我介绍与转型故事](knowledge/INT/INT-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-02 | 行为面试STAR | Planned |
+| INT-02 | [行为面试STAR](knowledge/INT/INT-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-03 | Python面试 | Planned |
 | INT-04 | HTTP与SQL面试 | Planned |
 | INT-05 | LLM原理面试 | Planned |
