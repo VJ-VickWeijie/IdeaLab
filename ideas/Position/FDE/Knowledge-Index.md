@@ -194,7 +194,7 @@
 | INT-06 | [RAG系统设计](knowledge/INT/INT-06.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-07 | [Agent系统设计](knowledge/INT/INT-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-08 | [MCP面试](knowledge/INT/INT-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-09 | 安全面试 | Planned |
+| INT-09 | [安全面试](knowledge/INT/INT-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-10 | 评测面试 | Planned |
 | INT-11 | 部署面试 | Planned |
 | INT-12 | SAP集成面试 | Planned |
