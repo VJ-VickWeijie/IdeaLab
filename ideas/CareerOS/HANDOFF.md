@@ -15,7 +15,7 @@ Total output lines: 533
 - 最新执行策略：先完成全部 99 篇知识正文，再统一多角色独立审查，最后全库一致性检查与验收。正文阶段不新增逐篇角色审查或固定轮次辩论；有效历史审查保留，不推定新的 Owner Accepted。
 - 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 无其他开放 PR。
 - 历史批次 A 收尾分支 `careeros-v04-m4-batch-a-closeout-20261127` 相对 main 有 96 个提交、缺少的 8 个 main 提交均属 FDE。已将该分支 50 个 CareerOS 文件差异（49 修改、1 新增）整合到当前分支，保留 main 的 FDE 更新和历史分支。整合提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。旧批次 A 分支已落后 main 9 个提交，不另行合并。
-- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 6 篇完成正文及作者自检（PROCESS-01～PROCESS-06），40 项仍无正文。目录共有 59 个正文文件；正文文件存在不自动等于内容完整。
+- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 10 篇完成正文及作者自检（PROCESS-01～PROCESS-10），36 项仍无正文。目录共有 63 个正文文件；正文文件存在不自动等于内容完整。
 - PROCESS-01：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`，已回读。PROCESS-02：[O2C 订单到收款](business-processes/O2C/order-to-cash.md)，提交 `f712e58474bb288469bcd2fcb2fc2498c6156908`，已回读。两篇均未进行独立审查，不计 Role Reviewed 或 Owner Accepted。
 
 - PROCESS-03：[同公司库存调拨 STO](business-processes/STO-Intercompany/intracompany-sto.md)，文章提交 `850780ccd81780de90ba0e128dd6990afcd969b5`，已从 GitHub 回读确认；覆盖 STO 业务原因、无/有交货路径、在途与收货、同公司代码 FI 边界、数据粒度与 ABAP、T-Code、配置主题和案例。未进行独立审查，不计 Role Reviewed。
@@ -25,6 +25,11 @@ Total output lines: 533
 - PROCESS-05：[计划到生产 Plan-to-Produce](business-processes/Plan-to-Produce/plan-to-produce.md)，文章提交 `4c69901aafc0f78d72707732d7be83f3a1104285`，已回读确认。正文覆盖需求/MRP、计划订单、生产订单下达、发料/确认/收货、质量与成本、跨模块和开发视角；SAP 2021 FSD 来源将部分场景明确限定。未进行独立审查。
 
 - PROCESS-06：[来料检验到放行 Quality-to-Release](business-processes/Quality-to-Release/incoming-inspection.md)，文章提交 `d5c2309b848ca14823d2aa078f0059320e6b4afd`，已回读确认。覆盖来料收货、检验批、结果/缺陷、UD、库存状态、退货及采购/财务关系，并把未锁定为 2021 的帮助页明确降为待核线索。未进行独立审查。
+
+- PROCESS-07：[记录到报告 R2R](business-processes/R2R/record-to-report.md)，文章提交 `4e2952b11c58afa137f192f17052b2189c20bba9`，已回读。覆盖业务过账、期间核对与结账、ACDOCA/BKPF/BSEG 粒度、只读观察及跨模块案例。未独立审查。
+- PROCESS-08：[委外采购](business-processes/Special-Scenarios/subcontracting.md)，文章提交 `fb315c43190a44e2444157d1535aa4be4b39f9df`，已回读。覆盖采购方组件、供应商特殊库存、收货消耗、质量与估价边界。未独立审查。
+- PROCESS-09：[供应商寄售](business-processes/Special-Scenarios/supplier-consignment.md)，文章提交 `fc299373e6668087795de9e39ed9a236edcf998c`，已回读。覆盖权属时点、特殊库存、提取及结算对账。未独立审查。
+- PROCESS-10：[采购退货与冲销](business-processes/Special-Scenarios/purchase-return-reversal.md)，文章提交 `f57c8e92a82be84c2179a45d3592520576dc04ab`，已回读。区分真实退货与错误过账更正，跟踪质量、采购历史、发票/贷项和库存影响。未独立审查。
 - 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、门禁、审批、交接规范；沿用锁定 SHA。README 的候选/正式标签差异已记录，不自行升级。
 - SAP 未连接；未做实机、配置、数据库、API、权限或客户数据测试。目标系统事实按官方资料可证范围表述。
 
