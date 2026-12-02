@@ -151,7 +151,7 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| SAP-01 | SAP业务对象 | Planned |
+| SAP-01 | [SAP业务对象](knowledge/SAP/SAP-01.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-02 | ECC与S4集成差异 | Planned |
 | SAP-03 | RFC与BAPI | Planned |
 | SAP-04 | OData与Gateway | Planned |
