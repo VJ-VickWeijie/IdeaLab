@@ -74,5 +74,5 @@
 
 1. SAP Help Portal, [Units of Measure in Inventory Management](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/f962bd534f22b44ce10000000a174cb4.html)。
 2. SAP Help Portal, [Units of Measure](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/a07cbd534f22b44ce10000000a174cb4.html)。
-3. SAP Help Portal, [Inventory Management: Basic Principles](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9905622a5c1f49ba84e9076fc83a9c2c/269bc7535fe6e2a4be10000000a174cb4.html)。
+3. SAP Help Portal, [Inventory Management: Basic Principles](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/9905622a5c1f49ba84e9076fc83a9c2c/269bc7535e8e2a4be10000000a174cb4.html)。
 4. SAP Help Portal, [Document Concept](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c9b5e9de6e674fb99fff88d72c352291/1363bd534f22b44ce10000000a174cb4.html)。
