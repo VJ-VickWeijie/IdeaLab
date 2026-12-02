@@ -200,4 +200,4 @@
 | INT-12 | [SAP集成面试](knowledge/INT/INT-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-13 | [业务咨询案例](knowledge/INT/INT-13.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-14 | [现场交付案例](knowledge/INT/INT-14.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-15 | 作品集答辩 | Planned |
+| INT-15 | [作品集答辩](knowledge/INT/INT-15.md) | Draft（完整正文初稿，待集中独立审查） |
