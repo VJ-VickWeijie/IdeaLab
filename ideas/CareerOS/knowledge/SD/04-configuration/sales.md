@@ -91,3 +91,21 @@ M3 计划将 SD-06 与 SD-01、SD-03、SD-04 关联：分别用于理解销售�
 2. SAP Help Portal, “Approval Workflows for Debit Memo Requests,” SAP S/4HANA 2021 (Oct 2021), version 2021.000: https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/975ea2cdf26140c7a012209a7eab443e.html?locale=en-US&version=2021.000
 3. SAP Help Portal, “What's New in SAP S/4HANA 2021 FPS01,” document 2021.001, pages 96–97: https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.001/en-US/WN_OP2021_FPS01_EN.pdf
 4. SAP Help Portal, “SAP S/4HANA - Feature Scope Description,” product documentation for SAP S/4HANA 2021, dynamic URL: https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf. This URL is mutable and excluded as fixed-version claim evidence; see the review record for observed snapshot discrepancy.
+
+## 销售配置连接业务规则
+
+销售配置决定业务文件如何分类、项目如何处理、伙伴和定价如何确定、交货/开票是否可继续，以及输出哪些财务结果。企业需先定义销售策略、客户承诺、税务和信用风险，再由顾问设计配置。一个配置项可能影响多个销售组织和单据类型，必须看影响范围和运输依赖。
+
+本篇已有材料包含固定版有限示例（条件用途、特定审批开票阻止、FPS01 订阅价格等），应作为带边界的案例，而不是普遍规则。常见配置领域如销售单据类型、项目类别、伙伴确定、定价程序、交货/开票控制、拷贝控制和税务分类，具体路径/字段需查目标版 IMG 和企业配置；不可在无证据时给出确定菜单路径。
+
+### 只读分析和案例
+
+遇到订单无法开票，先记录销售单据类型、项目类别、冻结状态、定价/税、交货状态及错误消息，再由 SD 顾问确认相关配置。若开票阻止是为了审批，解除配置可能造成未批准收入确认；不可由开发者直接绕过。
+
+1. 配置错误与主数据错误如何区分？答：比较同类业务在相同组织/单据类型下的表现，再看主数据差异和有效配置，保留复现单据。
+2. 配置运输后应测什么？答：正常/边界/拒绝流程、交货、开票、FI 结果、权限及回退。
+3. 条件用途示例是否能推导完整定价程序？答：不能，只支持原文明确范围。
+4. ABAP 如何避免硬编码销售配置？答：用受支持业务服务/配置读取机制，处理生效日期和组织范围，并把关键参数纳入测试。
+
+## 作者完整性自检补充
+已补销售配置业务目的、影响范围、只读排查、案例和答案；固定资料支持的示例保持窄范围，IMG 路径和完整配置关系继续待目标版核实。正文完整并自检，历史审查继续保留。
