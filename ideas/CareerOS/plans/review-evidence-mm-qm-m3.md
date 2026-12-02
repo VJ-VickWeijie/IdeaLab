@@ -28,7 +28,7 @@
 
 | ID | 本次核对的原文及能够支持的有限事实 | 未通过／待办 |
 | --- | --- | --- |
-| QM-01 | [F PDF 93 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=93)：11.0/SPS10 开始介绍采购、生产和销售场景的质量检验。 | 不证明企业角色/组织分配、初始补丁、工厂启用等。 |
+| QM-01 | [Manage Inspection Lots（2021.000）官方检索摘要](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eec27eaaa6b6499687148df6e52c34ad.html?version=2021.000)：QM-IM、四个 scope item、worklist 结果/UD；[Customizing Structure（2021.000）摘要](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eea29ed947a048aabc54ecfb5a092abc.html?version=2021.000)：Reference IMG 结构调整；[Business Events for Inspection Plans（2021.000）摘要](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/07da1a573afa433d91b66a6bccf0e4dc.html?version=2021.000)：仅计划 create/update/delete events。 | 核心未通过/待办：质量组织/岗位映射、检验批创建触发、客户系统激活与授权。三个固定 Help 页面本轮直接打开均返回 0 行；正文只能标为搜索摘要及既有项目记录支持。M3 的 FSD `latest` 搜索索引出现 v9.0（2025-07-23），直开同 URL 为 v11.0（2026-07-22），存在版本漂移，不作固定版/初版证据。 |
 | QM-02 | [F PDF 94 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=94)：11.0/SPS10 解释检验批代表检验请求。 | 检验类型、检验来源、创建条件及激活/跳批规则待查。 |
 | QM-03 | [F PDF 93 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=93) §2.8.5.1：实读质量规划与检验特性/规格概述。 | 检验计划选择、抽样、有效期及各字段需专门资料。 |
 | QM-04 | [F PDF 94 页](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf#page=94)：11.0/SPS10 描述结果记录及使用决策。 | 不足以证明 UD 的库存过账是自动还是手动、冲销或所有系统的条件。 |
@@ -47,3 +47,30 @@
 ## 页码修订复核
 
 `/root/consultant_m3_review` 读取提交 `b46182890f73990f019b2db391ed0c0022ca9ae4` 的 QM-05 行并重新阅读 SAP PDF 第 189 页，确认页码、EWM 限定及版本风险；页码问题关闭，其他事实、FPS、权限和系统测试不因此通过。
+
+## M4 QM-01 目标版续核（2026-11-27）
+
+1. SAP Help 官方检索摘要将 `Manage Inspection Lots` 固定到 2021 (Oct 2021)/version 2021.000，支持 QM-IM Application Component、1FM/1MP/1E1/1MR scope item 名称，以及 worklist 记录结果、作使用决策。摘要不支持企业岗位/组织、批次创建触发、客户启用或权限；canonical HTML 本轮直接打开为 0 行，未将本轮描述写作直接重读页面正文。
+2. `Customizing Structure for Quality Inspections` 固定 2021.000 摘要仅描述 Reference IMG 质量检验结构的拆分/合并/重命名。它不证明岗位、组织映射、触发、具体客户配置或授权；canonical HTML 直开 0 行。
+3. `Business Events for Inspection Plans` 固定 2021.000 摘要讨论检验计划 create/update/delete 时的业务事件。对象是 inspection plan，不是 inspection lot；不得将计划事件推作检验批创建触发。canonical HTML 直开 0 行。
+4. 同一 SAP Help FSD `latest` URL 本轮官方搜索索引提供 v9.0（2025-07-23）摘录，直接打开 URL 则为 v11.0（2026-07-22）。这是动态 URL 的版本漂移；两种快照都未用于填补固定版 QM-01 门槛。此前 M3 台账所述 v11.0/SPS10 属特定直接打开快照，不等于冻结的 2021.000。
+5. SAP Help 官方站点针对 quality planner、quality engineer、质量组织和 inspection lot trigger 的 2021.000 查询未找到可直接支撑 QM-01 核心学习目标的固定资料。未连接 SAP，没有进行数据库、API、配置或权限测试。QM-01 继续 Draft，下一步仍是寻找固定版质量组织/角色、检验批创建条件与只读授权证据；找不到时保留缺口。
+
+## M4 QM-02 目标版来源访问与范围复核（2026-11-27）
+
+M3 留存的 QM-02 来源研究称五个 SAP Help 页面的版本选择器均为 2021 (Oct 2021)，并记录自动收货建批条件页及库存过账时点页曾被独立复读。本轮网页工具重试打开四个固定 2021.000 canonical HTML 均不可访问；搜索结果中的同名 2025 FPS01/FPS02 页面不作为 2021 证据。保存的来源记录可以支持 01/01 收货标准示例、一个来源可分配多个检验类型及自动建批的类型确定，也支持收货前提、有限 QIR 例外、库存相关边界和目录类型 3 过账例。它没有保存 05/05 配对或手工建批多类型选择规则，Work 已从 QM-02 的固定 2021 肯定事实中移除，并在正文标为待核。完整跳检/不建批、通用供应商/QIR、EWM、财务凭证、客户配置与权限仍是缺口；无 SAP 实机/API/数据库/权限测试。
+
+## M4 QM-03 目标版来源复核（2026-11-27）
+
+- **E1**：本轮直接打开 SAP 官方《What's New in SAP S/4HANA 2021 FPS01》PDF，复读 §4.3.1、PDF 印刷页 121。该处明确写工作清单可按材料筛选，并标注 scope items 1E1、1FM、1MP、1MR、BNQ、组件 QM-PT-IP 与适用版本 FPS01；没有计划选择算法或客户系统状态。
+- **E2**：SAP 官方搜索结果直接链接 version=2021.000《Business Events for Inspection Plans》，显示版本 2021 (Oct 2021) 及计划 create/update/delete 的事件范围；本轮直接打开固定 HTML 为 0 行。正文已把事实归因到搜索结果，不称重读页面正文，也不推出 API 字段、键、发布状态、订阅、授权或选择规则。
+- 本轮搜索到的未锁版本 Manage Inspection Plans/Processing of Inspection Characteristics 页面含较完整的计划对象、操作、特性、Sampling 和角色说明；因不能固定到 S/4HANA 2021 目标版本，未用作本篇正面证据。M3 的动态 FSD latest 为 SPS10 11.0（2026-07-22），仅作版本边界记录，不用于固定版规则。
+- M3 核心缺口仍在：计划/工序/特性结构、计划选择与工厂/有效期/批量规则、特性字段、抽样参数/公式、无匹配计划行为。新增的塑料外壳裂纹例子是明示虚构的概念练习，不代表 SAP 数据字段或计算。未连接 SAP、未核客户系统，也未做 API/权限测试。
+
+## M4 QM-04 来源访问复核记录（2026-11-27；作者侧，不计独立来源复读）
+
+- 搜索了并尝试直开三个固定 SAP Help 链接：Manage Inspection Lots、Usage Decision for Inspection Lot、Stock Postings，均使用 `version=2021.000`。Manage Inspection Lots 链接返回 0 行；后两者不可访问。
+- 有版本参数的官方 Manage Inspection Lots 搜索摘要显示 S/4HANA 2021 (Oct 2021) 并列出结果记录与 UD 工作清单动作。仅按索引摘要记录；不把它记作页面正文直接读取。
+- Usage Decision 未锁版本检索结果没有显示足以确认 2021.000 的版本标签；Stock Postings 当前可读检索结果标为 2025 FPS01。两者均未用作 2021 肯定证据。
+- 既有 M3 记录中关于多个页面选择器和局部复读的说明已保留；此次失败访问不推翻历史记录，但无法复现的细节在 QM-04 正文中不作为本轮确认规则。
+- 本段是作者侧来源读取记录，不是独立角色审查，也不是独立 SAP 专家签核或系统测试。
