@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～03 已新增完整正文并回读；累计81/140篇正文稿，其余59篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～04 已新增完整正文并回读；累计82/140篇正文稿，其余58篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -122,7 +122,7 @@
 | OPS-01 | [Linux基础](knowledge/OPS/OPS-01.md) | Draft（完整正文初稿，待集中独立审查） |
 | OPS-02 | [Docker镜像](knowledge/OPS/OPS-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | OPS-03 | [Compose](knowledge/OPS/OPS-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-04 | 配置与密钥 | Planned |
+| OPS-04 | [配置与密钥](knowledge/OPS/OPS-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | OPS-05 | 反向代理与TLS | Planned |
 | OPS-06 | 身份认证 | Planned |
 | OPS-07 | CI/CD | Planned |
