@@ -1,0 +1,203 @@
+# FDE 知识库 V1.0｜文章索引
+
+目标140篇；状态以实际存在的正文与审查记录为准。初批 FDE-01～06 为本轮编写目标，其余为计划，不是已完成文章。中文正文，保留英文术语。
+
+## 职业认知
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| FDE-01 | [角色与责任](knowledge/FDE/FDE-01.md) | 初批待核验 |
+| FDE-02 | [交付生命周期](knowledge/FDE/FDE-02.md) | 初批待核验 |
+| FDE-03 | [岗位类型与JD解读](knowledge/FDE/FDE-03.md) | 初批待核验 |
+| FDE-04 | [客户现场协作](knowledge/FDE/FDE-04.md) | 初批待核验 |
+| FDE-05 | [技术顾问伦理与边界](knowledge/FDE/FDE-05.md) | 初批待核验 |
+| FDE-06 | [职业迁移与能力证据](knowledge/FDE/FDE-06.md) | 初批待核验 |
+
+## 企业业务与咨询
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| BIZ-01 | 业务访谈 | Planned |
+| BIZ-02 | As-Is与To-Be | Planned |
+| BIZ-03 | 业务流程建模 | Planned |
+| BIZ-04 | 场景识别与筛选 | Planned |
+| BIZ-05 | 业务规则与例外 | Planned |
+| BIZ-06 | 数据可用性评估 | Planned |
+| BIZ-07 | 利益相关者管理 | Planned |
+| BIZ-08 | 需求与验收条件 | Planned |
+| BIZ-09 | ROI与TCO | Planned |
+| BIZ-10 | 变革与用户采纳 | Planned |
+| BIZ-11 | 管理层沟通 | Planned |
+| BIZ-12 | 咨询案例综合 | Planned |
+
+## Python与软件工程
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| ENG-01 | Python类型与控制流 | Planned |
+| ENG-02 | 函数与模块 | Planned |
+| ENG-03 | 集合与数据转换 | Planned |
+| ENG-04 | 异常与日志 | Planned |
+| ENG-05 | 类型注解与Pydantic | Planned |
+| ENG-06 | 虚拟环境与依赖 | Planned |
+| ENG-07 | HTTP与REST | Planned |
+| ENG-08 | FastAPI | Planned |
+| ENG-09 | SQL与事务 | Planned |
+| ENG-10 | PostgreSQL | Planned |
+| ENG-11 | 异步与并发 | Planned |
+| ENG-12 | Git协作 | Planned |
+| ENG-13 | 单元及集成测试 | Planned |
+| ENG-14 | TypeScript与前端接口 | Planned |
+| ENG-15 | 软件架构与重构 | Planned |
+
+## 大模型基础
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| LLM-01 | Token与Tokenizer | Planned |
+| LLM-02 | Transformer与Attention | Planned |
+| LLM-03 | 训练推理与微调 | Planned |
+| LLM-04 | 上下文窗口 | Planned |
+| LLM-05 | 采样与输出稳定性 | Planned |
+| LLM-06 | 模型选型 | Planned |
+| LLM-07 | 结构化输出 | Planned |
+| LLM-08 | 多模态 | Planned |
+| LLM-09 | 成本与延迟 | Planned |
+| LLM-10 | 模型API集成 | Planned |
+
+## Prompt与Context
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| CTX-01 | 指令与消息角色 | Planned |
+| CTX-02 | Few-shot与示例 | Planned |
+| CTX-03 | 任务拆解 | Planned |
+| CTX-04 | 上下文组装 | Planned |
+| CTX-05 | 记忆与摘要 | Planned |
+| CTX-06 | 输出约束 | Planned |
+| CTX-07 | 提示注入防御 | Planned |
+| CTX-08 | Prompt版本与实验 | Planned |
+
+## RAG知识库
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| RAG-01 | RAG架构 | Planned |
+| RAG-02 | 文档解析 | Planned |
+| RAG-03 | Chunking | Planned |
+| RAG-04 | Embedding | Planned |
+| RAG-05 | 向量检索 | Planned |
+| RAG-06 | 关键词与混合检索 | Planned |
+| RAG-07 | Reranking | Planned |
+| RAG-08 | 元数据与权限 | Planned |
+| RAG-09 | 引用与拒答 | Planned |
+| RAG-10 | 增量更新 | Planned |
+| RAG-11 | RAG评测 | Planned |
+| RAG-12 | 知识库综合项目 | Planned |
+
+## Agent与MCP
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| AGT-01 | Agent与Workflow | Planned |
+| AGT-02 | Tool Calling | Planned |
+| AGT-03 | 工具契约 | Planned |
+| AGT-04 | 状态机 | Planned |
+| AGT-05 | 循环与停止 | Planned |
+| AGT-06 | 人工审批 | Planned |
+| AGT-07 | 幂等与重试 | Planned |
+| AGT-08 | MCP架构 | Planned |
+| AGT-09 | MCP工具服务 | Planned |
+| AGT-10 | MCP资源与提示 | Planned |
+| AGT-11 | 身份认证与信任边界 | Planned |
+| AGT-12 | LangGraph | Planned |
+| AGT-13 | 多Agent协作 | Planned |
+| AGT-14 | Agent评测 | Planned |
+| AGT-15 | 企业Agent综合项目 | Planned |
+
+## 企业部署与运维
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| OPS-01 | Linux基础 | Planned |
+| OPS-02 | Docker镜像 | Planned |
+| OPS-03 | Compose | Planned |
+| OPS-04 | 配置与密钥 | Planned |
+| OPS-05 | 反向代理与TLS | Planned |
+| OPS-06 | 身份认证 | Planned |
+| OPS-07 | CI/CD | Planned |
+| OPS-08 | 日志与追踪 | Planned |
+| OPS-09 | 容量与限流 | Planned |
+| OPS-10 | 监控与告警 | Planned |
+| OPS-11 | 备份与恢复 | Planned |
+| OPS-12 | Kubernetes与部署选型 | Planned |
+
+## AI安全及效果评估
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| SEC-01 | 威胁建模 | Planned |
+| SEC-02 | 数据分类与脱敏 | Planned |
+| SEC-03 | 最小权限 | Planned |
+| SEC-04 | 提示注入与工具滥用 | Planned |
+| SEC-05 | 输出校验 | Planned |
+| SEC-06 | 评测数据集 | Planned |
+| SEC-07 | 指标与统计 | Planned |
+| SEC-08 | 人工评审 | Planned |
+| SEC-09 | 红队与回归 | Planned |
+| SEC-10 | 成本质量联合验收 | Planned |
+
+## SAP与AI
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| SAP-01 | SAP业务对象 | Planned |
+| SAP-02 | ECC与S4集成差异 | Planned |
+| SAP-03 | RFC与BAPI | Planned |
+| SAP-04 | OData与Gateway | Planned |
+| SAP-05 | IDoc与异步集成 | Planned |
+| SAP-06 | ABAP接口适配 | Planned |
+| SAP-07 | 采购订单分析 | Planned |
+| SAP-08 | 库存与单位 | Planned |
+| SAP-09 | MRP缺料逻辑 | Planned |
+| SAP-10 | BOM与生产 | Planned |
+| SAP-11 | QM异常闭环 | Planned |
+| SAP-12 | 财务数据边界 | Planned |
+| SAP-13 | SAP权限与审计 | Planned |
+| SAP-14 | SAP Agent只读架构 | Planned |
+| SAP-15 | SAP综合演练 | Planned |
+
+## 项目管理与交付
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| DEL-01 | 项目章程 | Planned |
+| DEL-02 | PoC设计 | Planned |
+| DEL-03 | MVP范围 | Planned |
+| DEL-04 | 架构决策记录 | Planned |
+| DEL-05 | 风险登记 | Planned |
+| DEL-06 | UAT | Planned |
+| DEL-07 | 上线与回滚 | Planned |
+| DEL-08 | 培训与移交 | Planned |
+| DEL-09 | 运营与SLA | Planned |
+| DEL-10 | 复盘与产品反馈 | Planned |
+
+## 面试知识库
+
+| ID | 主题 | 状态 |
+|---|---|---|
+| INT-01 | 自我介绍与转型故事 | Planned |
+| INT-02 | 行为面试STAR | Planned |
+| INT-03 | Python面试 | Planned |
+| INT-04 | HTTP与SQL面试 | Planned |
+| INT-05 | LLM原理面试 | Planned |
+| INT-06 | RAG系统设计 | Planned |
+| INT-07 | Agent系统设计 | Planned |
+| INT-08 | MCP面试 | Planned |
+| INT-09 | 安全面试 | Planned |
+| INT-10 | 评测面试 | Planned |
+| INT-11 | 部署面试 | Planned |
+| INT-12 | SAP集成面试 | Planned |
+| INT-13 | 业务咨询案例 | Planned |
+| INT-14 | 现场交付案例 | Planned |
+| INT-15 | 作品集答辩 | Planned |
