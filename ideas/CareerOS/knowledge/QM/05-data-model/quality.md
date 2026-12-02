@@ -72,8 +72,8 @@ FPS01 新比较符配置条目
 ## 来源与版本限制
 
 1. [SAP｜What's New in SAP S/4HANA 2021 FPS01，§4.3.8，印刷页 126–127](https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.001/en-US/WN_OP2021_FPS01_EN.pdf)：支持 FPS01 新比较符、既有数据兼容语义、对应 Customizing 前提，以及这些比较符在结果记录应用和 `I_INSPECTIONRESULTATTRIBUTE` 中可用。该段未给出该 CDS 的首次发布时点、released API 状态、字段/键/关系或用户权限。
-2. [M3 专题来源补查](../../../../plans/evidence-gap-four-m3.md)：记录同一 FPS01 示例、后续 2022 API 线索及各自版本边界；不把研究计划中的线索当作目标版直证。
-3. [M3 物流来源台账](../../../../plans/evidence-logistics-m3.md)：记录 QM-08 的初始版适用性、数据表键/关系、CDS 发布与权限缺口。
+2. [M3 专题来源补查](../../../plans/evidence-gap-four-m3.md)：记录同一 FPS01 示例、后续 2022 API 线索及各自版本边界；不把研究计划中的线索当作目标版直证。
+3. [M3 物流来源台账](../../../plans/evidence-logistics-m3.md)：记录 QM-08 的初始版适用性、数据表键/关系、CDS 发布与权限缺口。
 
 ## 质量对象与事件数据粒度
 
