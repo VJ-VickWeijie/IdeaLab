@@ -1,17 +1,17 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。初批 FDE-01～06 为本轮编写目标，其余为计划，不是已完成文章。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06 已提交正文初稿并回读检查；其余134篇为计划。中文正文，保留英文术语。
 
 ## 职业认知
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| FDE-01 | [角色与责任](knowledge/FDE/FDE-01.md) | 初批待核验 |
-| FDE-02 | [交付生命周期](knowledge/FDE/FDE-02.md) | 初批待核验 |
-| FDE-03 | [岗位类型与JD解读](knowledge/FDE/FDE-03.md) | 初批待核验 |
-| FDE-04 | [客户现场协作](knowledge/FDE/FDE-04.md) | 初批待核验 |
-| FDE-05 | [技术顾问伦理与边界](knowledge/FDE/FDE-05.md) | 初批待核验 |
-| FDE-06 | [职业迁移与能力证据](knowledge/FDE/FDE-06.md) | 初批待核验 |
+| FDE-01 | [角色与责任](knowledge/FDE/FDE-01.md) | Draft（待独立审查） |
+| FDE-02 | [交付生命周期](knowledge/FDE/FDE-02.md) | Draft（待独立审查） |
+| FDE-03 | [岗位类型与JD解读](knowledge/FDE/FDE-03.md) | Draft（待独立审查） |
+| FDE-04 | [客户现场协作](knowledge/FDE/FDE-04.md) | Draft（待独立审查） |
+| FDE-05 | [技术顾问伦理与边界](knowledge/FDE/FDE-05.md) | Draft（待独立审查） |
+| FDE-06 | [职业迁移与能力证据](knowledge/FDE/FDE-06.md) | Draft（待独立审查） |
 
 ## 企业业务与咨询
 
