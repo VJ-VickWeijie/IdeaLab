@@ -6,6 +6,8 @@
 
 ## 项目索引
 
+- [FDE 职业学习计划](ideas/Position/FDE/README.md) · 企业 AI 前沿部署工程师（M0 资料归档）
+
 - [Marble](ideas/Marble/README.md) · 灵感记录
 - [CareerOS](ideas/CareerOS/README.md) · 个人职业竞争力与 SAP × AI 长期成长计划（M0）
 - [OpenMausBot](ideas/OpenMausBot/README.md) · 灵感，待试用
