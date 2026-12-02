@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～10 已新增完整正文并回读；累计28/140篇正文稿，其余112篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～11 已新增完整正文并回读；累计29/140篇正文稿，其余111篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -44,7 +44,7 @@
 | ENG-08 | [FastAPI](knowledge/ENG/ENG-08.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-09 | [SQL与事务](knowledge/ENG/ENG-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-10 | [PostgreSQL](knowledge/ENG/ENG-10.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-11 | 异步与并发 | Planned |
+| ENG-11 | [异步与并发](knowledge/ENG/ENG-11.md) | Draft（完整正文初稿，待集中独立审查） |
 | ENG-12 | Git协作 | Planned |
 | ENG-13 | 单元及集成测试 | Planned |
 | ENG-14 | TypeScript与前端接口 | Planned |
