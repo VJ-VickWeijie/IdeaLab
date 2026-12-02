@@ -91,5 +91,5 @@ MCP 提供协议互操作，不自动完成业务安全：
 ## 参考资料
 
 - Model Context Protocol 官方文档，Architecture：https://modelcontextprotocol.io/docs/learn/architecture
-- MCP 官方规范，Architecture：https://modelcontextprotocol.io/specification/2025-11-25/architecture
+- MCP 官方规范，Architecture：https://modelcontextprotocol.io/specification/2026-07-28/architecture
 - MCP 官方规范版本和方法会演进；以部署采用的版本及其官方 SDK 当前文档为准。上线 Server 前应做来源审查、最小权限设计和威胁评估。
