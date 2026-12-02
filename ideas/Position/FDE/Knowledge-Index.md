@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～03 已新增完整正文并回读；累计54/140篇正文稿，其余86篇待建设。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 共18篇为待补强初稿；ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～04 已新增完整正文并回读；累计55/140篇正文稿，其余85篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -85,7 +85,7 @@
 | RAG-01 | [RAG架构](knowledge/RAG/RAG-01.md) | Draft（完整正文初稿，待集中独立审查） |
 | RAG-02 | [文档解析](knowledge/RAG/RAG-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | RAG-03 | [Chunking](knowledge/RAG/RAG-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-04 | Embedding | Planned |
+| RAG-04 | [Embedding](knowledge/RAG/RAG-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | RAG-05 | 向量检索 | Planned |
 | RAG-06 | 关键词与混合检索 | Planned |
 | RAG-07 | Reranking | Planned |
