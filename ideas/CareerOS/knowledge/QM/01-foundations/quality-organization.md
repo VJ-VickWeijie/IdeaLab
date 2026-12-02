@@ -56,7 +56,7 @@ SAP Help《Manage Inspection Lots》固定为 SAP S/4HANA 2021（Oct 2021，vers
 
 1. SAP Help Portal, [Manage Inspection Lots](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eec27eaaa6b6499687148df6e52c34ad.html?version=2021.000), SAP S/4HANA 2021 (Oct 2021), version 2021.000. 页面说明 QM-IM 应用可在 inspection lot worklist 记录结果并作使用决策，并列出 1MP/1MR/1E1/1FM scope items。本文只使用这些明确内容。
 2. SAP Help Portal, [Customizing Structure for Quality Inspections](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/eea29ed947a048aabc54ecfb5a092abc.html?version=2021.000), SAP S/4HANA 2021 (Oct 2021), version 2021.000。此页面记录固定版质量检验 Customizing 结构变化；未用于证明本篇的用户角色、触发或工厂设置。
-3. CareerOS [QM-01 逐篇准入分流](../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../plans/detail-logistics-v0.3.md)、[QM-01 证据台账](../../plans/evidence-logistics-m3.md)和[MM/QM M3 来源复核记录](../../plans/review-evidence-mm-qm-m3.md)作为范围/限制记录，不替代 SAP 产品证据。
+3. CareerOS [QM-01 逐篇准入分流](../../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../../plans/detail-logistics-v0.3.md)、[QM-01 证据台账](../../../plans/evidence-logistics-m3.md)和[MM/QM M3 来源复核记录](../../../plans/review-evidence-mm-qm-m3.md)作为范围/限制记录，不替代 SAP 产品证据。
 4. [MM-01 组织结构文章](../../MM/01-foundations/organization-objects.md)、[PP-01 生产组织文章](../../PP/01-foundations/production-organization.md)是依赖阅读材料；PROCESS-06 当前未建设。它们不作为质量角色或检验触发的证据。
 
 ## 7. 2026-11-27 目标版本来源续核
