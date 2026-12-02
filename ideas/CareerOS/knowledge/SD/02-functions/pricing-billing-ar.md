@@ -63,7 +63,7 @@ M3 对以下主题没有足够的 S/4HANA 2021 直接证据，本文只把它们
 
 1. SAP 官方 [SAP S/4HANA 2021 Feature Scope Description（FSD）](https://help.sap.com/doc/e2048712f0ab45e791e6d15ba5e20c68/2021/en-US/FSD_OP2021_latest.pdf)：§2.10.2.8 *Sales Billing* 支持 billing due list 项目、billing document、过账向 Accounts Receivable 传递、冻结及释放到会计等高层功能；§2.6.2.1.6 *Accounts Receivable* 支持客户未清项、收款分配及手工/自动清账的高层说明。本轮直接打开的 PDF 将 Sales Billing 定位为正文页 125–126、Accounts Receivable 为页 38；这只支持表中限定概述，不支持本文列出的定价/税/收入确认和客户系统技术关系。
 2. 本轮打开的该动态 latest PDF 的 Document History 列出 Version 11.0（2026-07-22），对应 SAP S/4HANA 2021 SPS10；结论限于所确认的 SPS10 文档范围，不反推 2021 初始版或其他 FPS/SPS。此次浏览器打开未下载 PDF 字节或重算哈希；M3 台账中的哈希只对应此前保存的快照。URL 含 latest，不是不可变文件，复用时应重新确认文档历史。详见 [M3 准入行](../../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围](../../../plans/detail-logistics-v0.3.md)、[物流证据台账](../../../plans/evidence-logistics-m3.md) 和 [PROCESS-02 来源补查](../../../plans/o2c-direct-2021-m3.md)。
-3. 未闭合：定价条件/程序、税、收入确认和 FI 分录、客户系统中的实际应收关联、收款/清账差异、银行资金证据与权限。本文未连接 SAP 系统，未测试单据、API、配置或权限；因此状态保持 drafting。
+3. 未闭合：定价条件/程序、税、收入确认和 FI 分录、客户系统中的实际应收关联、收款/清账差异、银行资金证据与权限。本文未连接 SAP 系统，未测试单据、API、配置或权限；因此流程状态为 Draft，表示等待集中独立审查；未闭合的版本/配置细节是明确的证据边界，不表示教学正文缺失。。
 ## 定价、开票与应收的业务层次
 
 销售价格由客户协议、物料、数量、有效期、币种、税务和条件等因素共同决定；定价过程把这些条件计算到销售业务单据。开票凭证记录向客户计费的业务，可能将收入和应收传递给 FI；收款、差异处理和清账则用于处理客户实际支付。三者时间和职责不同。实际定价条件、税码、收入确认与会计分录依版本、配置、合同和法规变化，不能用简化流程代替具体核算。
