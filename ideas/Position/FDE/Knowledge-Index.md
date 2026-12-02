@@ -155,7 +155,7 @@
 | SAP-02 | [ECC与S4集成差异](knowledge/SAP/SAP-02.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-03 | [RFC与BAPI](knowledge/SAP/SAP-03.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-04 | [OData与Gateway](knowledge/SAP/SAP-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-05 | IDoc与异步集成 | Planned |
+| SAP-05 | [IDoc与异步集成](knowledge/SAP/SAP-05.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-06 | ABAP接口适配 | Planned |
 | SAP-07 | 采购订单分析 | Planned |
 | SAP-08 | 库存与单位 | Planned |
