@@ -12,15 +12,13 @@ Total output lines: 533
 
 ## 当前接管快照｜2026-12-02（优先于下方历史快照）
 
-- 最新执行策略：**先完成全部 99 篇知识正文，再统一进行多角色独立审查，最后全库一致性检查与验收。** 不在正文阶段新增逐篇角色审查或固定轮次辩论；历史有效审查继续保留，不推定任何新的 Owner Accepted。
-- 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。当前执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 当前没有其他开放 PR。
-- 历史分支 `careeros-v04-m4-batch-a-closeout-20261127` HEAD `f03ea3d59ae43530a609c5ab3faace45866510b1` 相对 main 多 96 个提交、少 8 个提交；main 独有的 8 个提交均为 FDE 项目内容。已将其 50 个 CareerOS 文件差异（49 修改、1 新增）与本工作分支合并，保留 FDE main 更新、旧分支、原始审查证据和本轮新内容。合并提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。
-- 历史批次 A 分支 `careeros-v04-m4-batch1-20261126` 已落后当前 main 9 个提交；不另行合并。未合并或删除任何 PR/分支。
-- 99 项清单基线：Owner Accepted 3 篇（FI-01～FI-03）；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 原有 46 篇无正文。新写 PROCESS-01 后，目录中 54 个正文文件存在、45 项仍无正文。PROCESS-01 已作者自检，尚无独立审查，不计 Role Reviewed。
-- 当前文件存在不等于正文完整；批次 A 的 41 篇 Draft 仍需逐篇补齐正文与作者自检。本轮会结合正式 99 项 manifest 对所有条目建立明确状态，而不把“文件已存在”当成“正文完整”。
-- PROCESS-01 正文：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，正文提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`；回读成功。进度记录另见下方 2026-12-02 追记。
-- 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、质量门禁、审批和交接规范。SHA 保持不变；候选/正式标签差异继续记录，不阻止按项目新策略完成获授权正文。
-- SAP 未连接。未执行 SAP 实机、配置、数据库、API 或权限测试。具体目标系统事实只能在官方资料可证范围内表述，无法核实之处须限制范围或标为待核。
+- 最新执行策略：先完成全部 99 篇知识正文，再统一多角色独立审查，最后全库一致性检查与验收。正文阶段不新增逐篇角色审查或固定轮次辩论；有效历史审查保留，不推定新的 Owner Accepted。
+- 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 无其他开放 PR。
+- 历史批次 A 收尾分支 `careeros-v04-m4-batch-a-closeout-20261127` 相对 main 有 96 个提交、缺少的 8 个 main 提交均属 FDE。已将该分支 50 个 CareerOS 文件差异（49 修改、1 新增）整合到当前分支，保留 main 的 FDE 更新和历史分支。整合提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。旧批次 A 分支已落后 main 9 个提交，不另行合并。
+- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 2 篇完成正文及作者自检（PROCESS-01、PROCESS-02），44 项仍无正文。目录共有 55 个正文文件；正文文件存在不自动等于内容完整。
+- PROCESS-01：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`，已回读。PROCESS-02：[O2C 订单到收款](business-processes/O2C/order-to-cash.md)，提交 `f712e58474bb288469bcd2fcb2fc2498c6156908`，已回读。两篇均未进行独立审查，不计 Role Reviewed 或 Owner Accepted。
+- 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、门禁、审批、交接规范；沿用锁定 SHA。README 的候选/正式标签差异已记录，不自行升级。
+- SAP 未连接；未做实机、配置、数据库、API、权限或客户数据测试。目标系统事实按官方资料可证范围表述。
 
 ## 当前仓库、分支与 PR
 
