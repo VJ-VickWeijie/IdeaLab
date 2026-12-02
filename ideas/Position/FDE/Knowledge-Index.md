@@ -160,7 +160,7 @@
 | SAP-07 | [采购订单分析](knowledge/SAP/SAP-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-08 | [库存与单位](knowledge/SAP/SAP-08.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-09 | [MRP缺料逻辑](knowledge/SAP/SAP-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-10 | BOM与生产 | Planned |
+| SAP-10 | [BOM与生产](knowledge/SAP/SAP-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-11 | QM异常闭环 | Planned |
 | SAP-12 | 财务数据边界 | Planned |
 | SAP-13 | SAP权限与审计 | Planned |
