@@ -4,7 +4,7 @@
 
 
 - 文章 ID：PP-08
-- 状态：drafting
+- 正文状态：生产计划配置学习地图、只读观察、案例和作者自检已完成。流程状态：Draft，等待集中独立审查。
 - 目标版本：SAP S/4HANA 2021 On-Premise；仅在必要处提及 ECC 差异
 - 当前可写范围：三个固定版来源支持的局部示例——MRP Scheduling Margin Key、2021 FPS01 的组件装配动作处理器设置、2021 Change Record 与 Process Order 的官方索引摘录；另将一项动态更新到 S/4HANA 2021 SPS10（v11.0）的 Operations Guide 报表前提单独标注。
 - 状态原因：业务配置目的、依赖和只读学习方法已在正文解释并完成作者自检；目标版订单类型、排程/确认、MRP 参数、IMG 路径及客户系统查看权限仍待直接证据，故保持 Draft 等待统一独立审查。
@@ -60,7 +60,7 @@ SAP Help Portal 当前提供的《Operations Guide for SAP S/4HANA 2021》PDF �
 | MRP Records 报表（动态 Operations Guide v11.0／2021 SPS10） | 该版指南列出的报表先决条件：相关物料、维护 MRP views、合适的 MRP type | S/4HANA 2021 初版的同一规则、MRP 全部字段、MRP 净需求计算、工厂组织结构或执行权限 |
 | 只读查看与授权 | 本轮来源未建立目标系统里的受权只读事务/应用入口 | 不能把 Customizing 路径、事务码名称或文档可读性当成用户已获授权 |
 
-## 4. 尚未闭合的核心范围
+## 4. 目标版本配置路径与字段仍待核实
 
 以下内容没有取得足以支撑通用教学的 S/4HANA 2021 On-Premise 固定版直接证据，保持待核：
 
@@ -71,7 +71,7 @@ SAP Help Portal 当前提供的《Operations Guide for SAP S/4HANA 2021》PDF �
 - 上述设置在目标 SAP 系统中的只读查看入口，以及用户角色、授权对象、字段级限制。
 - 对客户配置是否实际生效、功能是否启用、作业是否运行的确认。
 
-PP-01 目前也是 Draft，且其核心组织关系和生产模式证据未闭合；不能把它当成 PP-08 的已审核依据。PP-04、PP-05、PP-06 文件均存在，但仍为 Draft，不能借未审查文章补足配置行为。
+PP-01、PP-04、PP-05、PP-06 正文均已存在并完成作者自检，等待集中独立审查；可以帮助理解业务依赖，但未审查内容不作为 S/4HANA 2021 配置路径、字段或系统行为的证据。
 
 本轮还按官方 SAP 域名检索了 `version=2021.000` 的 production order type、production scheduling profile、confirmation parameters 与 MRP group/configuration 相关页面。没有找到可直接复读、能串联一般配置项、行为和适用条件的固定版 2021 On-Premise 页面。命中项中有当前 2025/2026 文档、旧 SAP ERP 文档、未锁定版本页面或单一功能索引摘录；均未被用作通用 2021 规则。SAP `FSD_OP2021_latest.pdf` 的搜索索引与 PDF 版本记录还出现 v9.0/SPS08 与此前直接读取的 v11.0/SPS10 差异，进一步说明该 `latest` URL 会变化；本篇不以它填补固定版配置缺口。
 
@@ -79,7 +79,7 @@ PP-01 目前也是 Draft，且其核心组织关系和生产模式证据未闭�
 
 M3 的 PP-08 来源行将 SAP《Simplification List for SAP S/4HANA 2021》PDF 第 623 页描述为“MRP 相关生产版本迁移”。本轮直接检查 PDF 目录后，第 623 页列为“S4TWL - Browser-based Process Instruction-Sheets/Electronic Work Instructions”；该页码本身不能支持该描述。相邻的第 617 页为“S4TWL - Simplified Sourcing”，也不支持一般 PP 配置规则。故本篇不将上述旧行用作证据。
 
-本轮已在共享来源台账与来源贴合度记录中更正 PDF 第 623 页的主题描述，并保留 M3 原有“未核验 / 暂缓核心”准入结论；没有修改 M3 控制矩阵或放宽门槛。PP-08 的产品事实按下列来源分别标注固定版直接资料、官方索引摘录或动态 SPS10 指南，不将它们混为一类。
+本轮已在共享来源台账与来源贴合度记录中更正 PDF 第 623 页的主题描述，并保留 M3 原有“未核验 / 暂缓核心”准入结论；没有修改 M3 控制矩阵或放宽门槛。PP-08 的产品事实按下列来源分别标注固定版直接资料、官方索引摘录或动态 SPS10 指南，不将它们混为一类。配置学习地图已给出概念覆盖；具体 IMG 路径、字段和目标客户配置仍待核实。
 
 ## 6. 离线学习方式
 
