@@ -89,6 +89,6 @@ CDS/API/表名应以目标版本和正式支持的数据模型为准；本文不
 
 ## 参考资料
 
-1. SAP Help Portal, [APIs for Purchase Order (按目标产品版本核对 API 文档)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE)。
+1. SAP Help Portal, [Purchase Order (OData V4)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/f5d3e1005efd4e86acf9a65abf428082/c89eec80ec2043d980cb7b8c89e0a00a.html)。
 2. SAP Help Portal, [Business Partner and Customer/Supplier Integration](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/88888e7ec620464aa9531333c40ae71a.html)。
-3. SAP Help Portal, [Purchase Order Processing (SAP S/4HANA)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE)。
+3. SAP Help Portal, [Procurement in SAP S/4HANA](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af9ef57f504840d2b81be8667206d485/287eb65334e6b54ce10000000a174cb4.html)。
