@@ -93,7 +93,7 @@ M3 的 PP-08 来源行将 SAP《Simplification List for SAP S/4HANA 2021》PDF �
 2. SAP, [What's New in SAP S/4HANA 2021 FPS01](https://help.sap.com/doc/b870b6ebcd2e4b5890f16f4b06827064/2021.001/en-US/WN_OP2021_FPS01_EN.pdf), “Manage Action Settings”, PDF page 146（功能介绍）及 PDF page 147（Effects on Customizing），Valid as Of SAP S/4HANA 2021 FPS01。只用于该动作处理器的专属前提。
 3. SAP Help Portal, [Integration with SAP S/4HANA Change Record](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e296651f454c4284ade361292c633d69/50eafcd7add0463a86ae7616718c5eba.html?version=2021.000), SAP S/4HANA 2021 (Oct 2021), version 2021.000；官方搜索索引摘录列出 BJ8/1NF 与该功能的 Required Approval 配置前提；canonical HTML 本轮直开 0 行，未声称通读全文。
 4. SAP, [Operations Guide for SAP S/4HANA 2021](https://help.sap.com/doc/6c3b63ec437f421cbfd92d10131cd685/2021/en-US/OPS_OP2021.pdf), “Report for Processing MRP Records”, PDF p.23；所读 PDF 为动态 v11.0（2026-07-22），文档历史对应 S/4HANA 2021 SPS10，入口提供最新指南。只用于该动态版本的报表前提，不作为冻结初版资料。
-5. CareerOS M3 的[逐篇准入分流](../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围、版本线索与依赖](../../plans/detail-logistics-v0.3.md)、[PP-08 来源台账](../../plans/evidence-logistics-m3.md)和[SD/PP 来源贴合度记录](../../plans/sd-pp-source-fit-m3.md)作为范围与待核记录，不替代 SAP 产品证据。
+5. CareerOS M3 的[逐篇准入分流](../../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围、版本线索与依赖](../../../plans/detail-logistics-v0.3.md)、[PP-08 来源台账](../../../plans/evidence-logistics-m3.md)和[SD/PP 来源贴合度记录](../../../plans/sd-pp-source-fit-m3.md)作为范围与待核记录，不替代 SAP 产品证据。
 
 ## 配置如何改变生产业务
 
