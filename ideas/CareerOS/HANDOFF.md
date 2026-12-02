@@ -15,7 +15,7 @@ Total output lines: 533
 - 最新执行策略：先完成全部 99 篇知识正文，再统一多角色独立审查，最后全库一致性检查与验收。正文阶段不新增逐篇角色审查或固定轮次辩论；有效历史审查保留，不推定新的 Owner Accepted。
 - 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 无其他开放 PR。
 - 历史批次 A 收尾分支 `careeros-v04-m4-batch-a-closeout-20261127` 相对 main 有 96 个提交、缺少的 8 个 main 提交均属 FDE。已将该分支 50 个 CareerOS 文件差异（49 修改、1 新增）整合到当前分支，保留 main 的 FDE 更新和历史分支。整合提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。旧批次 A 分支已落后 main 9 个提交，不另行合并。
-- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 12 篇完成正文及作者自检（PROCESS-01～PROCESS-12），34 项仍无正文。目录共有 65 个正文文件；正文文件存在不自动等于内容完整。
+- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 19 篇完成正文及作者自检（PROCESS-01～12、COURSE-01～07），27 项仍无正文。目录共有 72 个正文文件；正文文件存在不自动等于内容完整。
 - PROCESS-01：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`，已回读。PROCESS-02：[O2C 订单到收款](business-processes/O2C/order-to-cash.md)，提交 `f712e58474bb288469bcd2fcb2fc2498c6156908`，已回读。两篇均未进行独立审查，不计 Role Reviewed 或 Owner Accepted。
 
 - PROCESS-03：[同公司库存调拨 STO](business-processes/STO-Intercompany/intracompany-sto.md)，文章提交 `850780ccd81780de90ba0e128dd6990afcd969b5`，已从 GitHub 回读确认；覆盖 STO 业务原因、无/有交货路径、在途与收货、同公司代码 FI 边界、数据粒度与 ABAP、T-Code、配置主题和案例。未进行独立审查，不计 Role Reviewed。
@@ -33,6 +33,8 @@ Total output lines: 533
 
 - PROCESS-11：[发票数量价格差异与付款冻结](business-processes/Special-Scenarios/invoice-variance-block.md)，文章提交 `6321fc8adcf358741f0fa1447f8126c31b10e016`，已回读。区分发票入账、付款冻结、容差和释放流程，未审查。
 - PROCESS-12：[销售退货与贷项](business-processes/Special-Scenarios/sales-returns-credit.md)，文章提交 `9f576e7f168da638714ef4ef4177330da2d622c4`，已回读。覆盖退货授权、收货检查、库存处置、贷项/换货和客户清账，未审查。
+
+- COURSE-01～COURSE-07 的课程正文已分别提交并回读：24 个月路线（`78938b3ed070db41c24120c98183ede9ca32b0eb`）、一笔采购（`38f9bafdd94d34e3ab3ade7c1c2dacb867a61ce3`）、FI/CO 从零（`95db63640682712c1617be6a777857810fb41f37`）、MM/QM 深化（`90733071f8de73f7276f620116fd5d7521b03462`）、跨模块流程（`f88f98c9659d37c47ef7d6b20dfd3f4dd793f5dd`）、ABAP/S/4HANA 技术架构（`25e2697486b679952a17750893502a62790f9b0e`）、SAP+AI 与职业验证（`efcd7bd7c9dca24ce5ca50cac8691f84e5909a56`）。均完成作者自检，未进行独立角色审查。
 - 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、门禁、审批、交接规范；沿用锁定 SHA。README 的候选/正式标签差异已记录，不自行升级。
 - SAP 未连接；未做实机、配置、数据库、API、权限或客户数据测试。目标系统事实按官方资料可证范围表述。
 
