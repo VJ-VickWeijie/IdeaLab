@@ -153,7 +153,7 @@
 |---|---|---|
 | SAP-01 | [SAP业务对象](knowledge/SAP/SAP-01.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-02 | [ECC与S4集成差异](knowledge/SAP/SAP-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-03 | RFC与BAPI | Planned |
+| SAP-03 | [RFC与BAPI](knowledge/SAP/SAP-03.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-04 | OData与Gateway | Planned |
 | SAP-05 | IDoc与异步集成 | Planned |
 | SAP-06 | ABAP接口适配 | Planned |
