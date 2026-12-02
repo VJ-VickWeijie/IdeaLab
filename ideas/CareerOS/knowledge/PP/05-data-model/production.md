@@ -47,7 +47,7 @@ SAP S/4HANA 2021 Simplification List 的 §27.35 “Simplified Sourcing” 将 i
 
 ## 4. 一项特定确认服务的 OData entity 键
 
-M3 的 [PP-09 固定版本 VDM 补查记录](../../plans/pp09-order-material-key-m3.md)保存了 SAP Cloud SDK 生成源包的版本、SHA-256 和逐字段读取记录。该记录将 SDK 3.59.0 定位为对应 SAP S/4HANA On-Premise 2021 VDM 的生成版本，并将 3.70.0 定位为 2021 FPS02；SAP Cloud SDK 官方发行说明也记载了 On-Premise 2021 的 VDM 更新。Work 本轮复读该项目记录和列出的字段表，没有重新下载源包。
+M3 的 [PP-09 固定版本 VDM 补查记录](../../../plans/pp09-order-material-key-m3.md)保存了 SAP Cloud SDK 生成源包的版本、SHA-256 和逐字段读取记录。该记录将 SDK 3.59.0 定位为对应 SAP S/4HANA On-Premise 2021 VDM 的生成版本，并将 3.70.0 定位为 2021 FPS02；SAP Cloud SDK 官方发行说明也记载了 On-Premise 2021 的 VDM 更新。Work 本轮复读该项目记录和列出的字段表，没有重新下载源包。
 
 记录中的特定 ProdnOrdConfMatlDocItmType entity（Production Order Confirmation V2 服务中的 “Material Movements for Confirmation”）有五项 @Key：
 
@@ -89,8 +89,8 @@ M3 控制矩阵当前没有独立的 PP-09 行；存在的 S4HANA-09 是相邻�
 2. 同一 SAP 2021 Simplification List，[§27.36 目录定位](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=623)与[§25.7 BOM, Routing, Production Version](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=521)。只用于版面定位；关键词或章节标题不单独证明表字段或主键。
 3. 同一来源，[EHS Substance Volume Tracking 选择条件](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=665)，document page 666。只用于表名和 AFKO-GSTRS 的特定上下文。
 4. 同一来源，[§24.5 MM-IM data model](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf#page=478)，document pages 478–480. 只用于 MATDOC 与旧对象兼容读取说明。
-5. SAP Cloud SDK for Java v3, [official release notes](https://sap.github.io/cloud-sdk/docs/java/v3/release-notes)，version 3.59.0 (2021-12-02)，说明 On-Premise 2021 VDM 更新；PP-09 entity 逐字段证据和 artifact hashes 见本项目 [补查记录](../../plans/pp09-order-material-key-m3.md)。本 Work 未重新下载或解压该 source package。
-6. M3 的[准入分流](../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../plans/detail-logistics-v0.3.md)、[PP-09 数据模型补查](../../plans/pp09-data-model-evidence-m3.md)和[通用技术控制矩阵](../../plans/m3-item-control-matrix-v0.3.md)用于界定范围，不替代 SAP 产品证据。
+5. SAP Cloud SDK for Java v3, [official release notes](https://sap.github.io/cloud-sdk/docs/java/v3/release-notes)，version 3.59.0 (2021-12-02)，说明 On-Premise 2021 VDM 更新；PP-09 entity 逐字段证据和 artifact hashes 见本项目 [补查记录](../../../plans/pp09-order-material-key-m3.md)。本 Work 未重新下载或解压该 source package。
+6. M3 的[准入分流](../../../plans/m3-item-readiness-triage-v0.3.md)、[逐篇范围与依赖](../../../plans/detail-logistics-v0.3.md)、[PP-09 数据模型补查](../../../plans/pp09-data-model-evidence-m3.md)和[通用技术控制矩阵](../../../plans/m3-item-control-matrix-v0.3.md)用于界定范围，不替代 SAP 产品证据。
 
 ## 业务对象、事件与数据粒度
 
