@@ -7,7 +7,7 @@
 - main HEAD：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`；执行分支：`careeros-v04-fulltext-20261202`。
 - FI-01～FI-03 已 Owner Accepted；99/99 篇正文均已完成并完成作者自检。FI-01～FI-03 为历史 Owner Accepted；批次 A 保留 9 篇 Role Reviewed、41 篇 Draft（正文补齐、自检完毕，待统一独立审查）；批次 B 46 篇正文自检完成。
 - PROCESS-01《P2P 采购到付款》、PROCESS-02《O2C 订单到收款》与 PROCESS-03《同公司库存调拨 STO》与 PROCESS-04《跨公司调拨 STO 与内部结算》已提交并从 GitHub 回读。二十七篇尚未进入统一独立审查，不计 Role Reviewed。
-- 当前正式清单 99 篇文章全部有正文并已完成作者自检；所有新补正文仍待统一独立审查，不计 Role Reviewed 或 Owner Accepted。
+- 当前正式清单 99 篇文章全部有正文并已完成作者自检。普通读者、资深配置顾问、ABAP 开发者三角色正在集中独立审查；审查结果尚未确认，不计入 Role Reviewed 或 Owner Accepted。
 - 历史收尾分支中 50 个 CareerOS 文件差异已安全整合到本执行分支；没有合并历史 PR 或删除旧分支。CareerOS 无其他开放 PR。
 - 固定 AI-Workflow SHA：`939ec44036d89cd91622ab96b938be9f02479026`。SAP 实机测试 0；未验证客户配置、权限、数据库、API 或生产数据。
 
