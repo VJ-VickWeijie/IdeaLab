@@ -197,7 +197,7 @@
 | INT-09 | [安全面试](knowledge/INT/INT-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-10 | [评测面试](knowledge/INT/INT-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-11 | [部署面试](knowledge/INT/INT-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-12 | SAP集成面试 | Planned |
+| INT-12 | [SAP集成面试](knowledge/INT/INT-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | INT-13 | 业务咨询案例 | Planned |
 | INT-14 | 现场交付案例 | Planned |
 | INT-15 | 作品集答辩 | Planned |
