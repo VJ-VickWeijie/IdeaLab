@@ -55,7 +55,7 @@ M3 将 QM-05 标为“暂缓核心”，要求补查一般 IM 质量库存与财
 - [QM-02《检验类型与检验批》](inspection-type-lot.md)为 Draft；其有限收货建批材料不能补足一般 IM 库存、估价或财务门槛。
 - [QM-04《检验结果与使用决策》](results-usage-decision.md)为 Draft；它目前不能充当已审核的过账规则来源。
 - [MM-05《库存类型与货物移动》](../../MM/02-functions/stock-movement.md)为 Role Reviewed，但自身仍有限定的来源和开放估价/财务边界，不能替代 QM 的直接证据。
-- PROCESS-06 是 M3 计划中的流程主文，批次 B 尚未开始；当前批次 A 收尾分支没有该文章正文。计划项不等于已审核依赖。
+- PROCESS-06 是 M3 计划中的流程主文，正文现已存在并完成作者自检，尚未独立审查。计划项不等于已审核依赖。
 - 三个固定版 SAP Help 页面的本次访问、旧正文主张和 M3 范围限制，见 [QM-05 来源复核补记](../../../plans/qm-gr-inspection-2021-m3.md)、[逐篇准入分流](../../../plans/m3-item-readiness-triage-v0.3.md)、[控制矩阵](../../../plans/m3-item-control-matrix-v0.3.md)及[物流证据台账](../../../plans/evidence-logistics-m3.md)。
 
 **下一步**：继续寻找可复核的 SAP S/4HANA 2021 固定版一般 IM 质量库存、收货与使用决策库存过账、估价/FI 影响和冲销资料。逐条保存版本信息与关键原文；若核心门槛仍无法支持，维持 Draft，并如实列出具体来源和缺口。
