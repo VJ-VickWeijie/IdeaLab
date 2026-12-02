@@ -157,7 +157,7 @@
 | SAP-04 | [OData与Gateway](knowledge/SAP/SAP-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-05 | [IDoc与异步集成](knowledge/SAP/SAP-05.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-06 | [ABAP接口适配](knowledge/SAP/SAP-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-07 | 采购订单分析 | Planned |
+| SAP-07 | [采购订单分析](knowledge/SAP/SAP-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-08 | 库存与单位 | Planned |
 | SAP-09 | MRP缺料逻辑 | Planned |
 | SAP-10 | BOM与生产 | Planned |
