@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06 已提交正文初稿并回读检查；其余134篇为计划。中文正文，保留英文术语。
+目标140篇；状态以实际存在的正文与审查记录为准。FDE-01～06、BIZ-01～12 已提交正文初稿并回读检查；其余122篇为计划。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -17,18 +17,18 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| BIZ-01 | 业务访谈 | Planned |
-| BIZ-02 | As-Is与To-Be | Planned |
-| BIZ-03 | 业务流程建模 | Planned |
-| BIZ-04 | 场景识别与筛选 | Planned |
-| BIZ-05 | 业务规则与例外 | Planned |
-| BIZ-06 | 数据可用性评估 | Planned |
-| BIZ-07 | 利益相关者管理 | Planned |
-| BIZ-08 | 需求与验收条件 | Planned |
-| BIZ-09 | ROI与TCO | Planned |
-| BIZ-10 | 变革与用户采纳 | Planned |
-| BIZ-11 | 管理层沟通 | Planned |
-| BIZ-12 | 咨询案例综合 | Planned |
+| BIZ-01 | [业务访谈](knowledge/BIZ/BIZ-01.md) | Draft（待独立审查） |
+| BIZ-02 | [As-Is与To-Be](knowledge/BIZ/BIZ-02.md) | Draft（待独立审查） |
+| BIZ-03 | [业务流程建模](knowledge/BIZ/BIZ-03.md) | Draft（待独立审查） |
+| BIZ-04 | [场景识别与筛选](knowledge/BIZ/BIZ-04.md) | Draft（待独立审查） |
+| BIZ-05 | [业务规则与例外](knowledge/BIZ/BIZ-05.md) | Draft（待独立审查） |
+| BIZ-06 | [数据可用性评估](knowledge/BIZ/BIZ-06.md) | Draft（待独立审查） |
+| BIZ-07 | [利益相关者管理](knowledge/BIZ/BIZ-07.md) | Draft（待独立审查） |
+| BIZ-08 | [需求与验收条件](knowledge/BIZ/BIZ-08.md) | Draft（待独立审查） |
+| BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（待独立审查） |
+| BIZ-10 | [变革与用户采纳](knowledge/BIZ/BIZ-10.md) | Draft（待独立审查） |
+| BIZ-11 | [管理层沟通](knowledge/BIZ/BIZ-11.md) | Draft（待独立审查） |
+| BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（待独立审查） |
 
 ## Python与软件工程
 
