@@ -12,31 +12,14 @@ Total output lines: 533
 
 ## 当前接管快照｜2026-12-02（优先于下方历史快照）
 
-- 最新执行策略：先完成全部 99 篇知识正文，再统一多角色独立审查，最后全库一致性检查与验收。正文阶段不新增逐篇角色审查或固定轮次辩论；有效历史审查保留，不推定新的 Owner Accepted。
-- 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 无其他开放 PR。
-- 历史批次 A 收尾分支 `careeros-v04-m4-batch-a-closeout-20261127` 相对 main 有 96 个提交、缺少的 8 个 main 提交均属 FDE。已将该分支 50 个 CareerOS 文件差异（49 修改、1 新增）整合到当前分支，保留 main 的 FDE 更新和历史分支。整合提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。旧批次 A 分支已落后 main 9 个提交，不另行合并。
-- 99 项清单状态：FI-01～FI-03 Owner Accepted；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 有 37 篇完成正文及作者自检（PROCESS-01～12、COURSE-01～07、ABAP-01～09、S4HANA-01～09），9 项仍无正文（AI-Integration-01～08、COMMON-01）。目录共有 90 个正文文件；正文文件存在不自动等于内容完整。
-- PROCESS-01：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`，已回读。PROCESS-02：[O2C 订单到收款](business-processes/O2C/order-to-cash.md)，提交 `f712e58474bb288469bcd2fcb2fc2498c6156908`，已回读。两篇均未进行独立审查，不计 Role Reviewed 或 Owner Accepted。
-
-- PROCESS-03：[同公司库存调拨 STO](business-processes/STO-Intercompany/intracompany-sto.md)，文章提交 `850780ccd81780de90ba0e128dd6990afcd969b5`，已从 GitHub 回读确认；覆盖 STO 业务原因、无/有交货路径、在途与收货、同公司代码 FI 边界、数据粒度与 ABAP、T-Code、配置主题和案例。未进行独立审查，不计 Role Reviewed。
-
-- PROCESS-04：[跨公司调拨 STO 与内部结算](business-processes/STO-Intercompany/intercompany-sto.md)，文章提交 `4b6eee4bbeda27ed44a90ec56863c9ec8ff8641f`，已从 GitHub 回读确认；覆盖双公司物流/结算、GI/billing/GR/supplier invoice、FI/税务边界、数据模型、只读核查与对账。未进行独立审查。
-
-- PROCESS-05：[计划到生产 Plan-to-Produce](business-processes/Plan-to-Produce/plan-to-produce.md)，文章提交 `4c69901aafc0f78d72707732d7be83f3a1104285`，已回读确认。正文覆盖需求/MRP、计划订单、生产订单下达、发料/确认/收货、质量与成本、跨模块和开发视角；SAP 2021 FSD 来源将部分场景明确限定。未进行独立审查。
-
-- PROCESS-06：[来料检验到放行 Quality-to-Release](business-processes/Quality-to-Release/incoming-inspection.md)，文章提交 `d5c2309b848ca14823d2aa078f0059320e6b4afd`，已回读确认。覆盖来料收货、检验批、结果/缺陷、UD、库存状态、退货及采购/财务关系，并把未锁定为 2021 的帮助页明确降为待核线索。未进行独立审查。
-
-- PROCESS-07：[记录到报告 R2R](business-processes/R2R/record-to-report.md)，文章提交 `4e2952b11c58afa137f192f17052b2189c20bba9`，已回读。覆盖业务过账、期间核对与结账、ACDOCA/BKPF/BSEG 粒度、只读观察及跨模块案例。未独立审查。
-- PROCESS-08：[委外采购](business-processes/Special-Scenarios/subcontracting.md)，文章提交 `fb315c43190a44e2444157d1535aa4be4b39f9df`，已回读。覆盖采购方组件、供应商特殊库存、收货消耗、质量与估价边界。未独立审查。
-- PROCESS-09：[供应商寄售](business-processes/Special-Scenarios/supplier-consignment.md)，文章提交 `fc299373e6668087795de9e39ed9a236edcf998c`，已回读。覆盖权属时点、特殊库存、提取及结算对账。未独立审查。
-- PROCESS-10：[采购退货与冲销](business-processes/Special-Scenarios/purchase-return-reversal.md)，文章提交 `f57c8e92a82be84c2179a45d3592520576dc04ab`，已回读。区分真实退货与错误过账更正，跟踪质量、采购历史、发票/贷项和库存影响。未独立审查。
-
-- PROCESS-11：[发票数量价格差异与付款冻结](business-processes/Special-Scenarios/invoice-variance-block.md)，文章提交 `6321fc8adcf358741f0fa1447f8126c31b10e016`，已回读。区分发票入账、付款冻结、容差和释放流程，未审查。
-- PROCESS-12：[销售退货与贷项](business-processes/Special-Scenarios/sales-returns-credit.md)，文章提交 `9f576e7f168da638714ef4ef4177330da2d622c4`，已回读。覆盖退货授权、收货检查、库存处置、贷项/换货和客户清账，未审查。
-
-- ABAP-07《ABAP 常用事务码导航》、ABAP-08《开发与增强相关配置查看》、ABAP-09《ABAP 数据模型与字典》分别提交 `569a68f1c372d4c26a70c4c1046afabc4570f07a`、`72624bdc6de09e72aa44c3914a9618a3efb4a4d2`、`51432aa8f12b113ab02d8d8d587c6d770f69049c`；均回读、自检，未独立审查。\n- ABAP-04《BAPI、LUW 与事务提交》提交 `200eab47c4035734d65db4db0838dfdd23833374`，ABAP-05《增强技术与可扩展性》提交 `69626c4dc17ceef5d616acb8d0137f3ab11a6a11`；均回读、自检，未独立审查。\n- AI-Integration-01～08（SAP-AI 边界、RAG、工具调用、权限/隐私/审计、评估与人工复核、运维入口、集成配置、证据数据模型）及 COMMON-01 术语表已逐篇提交并回读；均仅作者自检，尚未独立审查。\n- 批次 A 剩余 Draft 正文补全：MM-08～MM-10、SD-02～SD-07、PP-01～PP-09、QM-01～QM-08、FI-04、FI-06～FI-11、CO-01～CO-08，共 41 篇。逐篇增加业务原理、跨模块联系、合成案例、练习答案/面试解释、只读学习方式和作者完整性自检；技术路径/字段/状态未获目标版证据的继续明确标注待核。原 Draft 状态保留，未误标独立审查。全部文章正文现已达到 99/99。\n- S4HANA-01～03（架构、HANA 性能、CDS 与权限）、S4HANA-04～06（OData、RAP、Clean Core）、S4HANA-07～09（平台工具、服务授权、Universal Journal/物料凭证）已逐篇提交并回读，分别提交 `41d799e5ee164069ab550185a3b58337d6473278`、`71e7fcf0e3db66de34dd134a6c3331d459a65da8`、`bb3e1ba7c34dd816936ce65341b014f08ef289be`、`d2ac8965d4c49f1c75110174b548605f95064ed3`、`8a61b48aee29357d26db95ae640e3d4c95cb984d`、`463c1d1400dbf811a10b87880f7597a002acec19`、`a682096a94f7615b176770f2d8c02b62b3e15cb4`、`0e1b69cdd1222ead4de941ee893f630de331620b`、`0ac6d92e1ee13ae32097fc887a6844278b073cfb`；均为作者自检状态，未独立审查。\n- ABAP-02《内表、SQL 与海量数据内存》提交 `b769de93ecf507dd1234c958df30bc353f78c5b8`，ABAP-03《标准流程调试与运行分析》提交 `633239ae5a9547a5b6b44518cce806ba776bd252`；均回读且作者自检，未独立审查。\n- ABAP-01《ABAP 与业务对象基础》已提交（`72d03cc8ed02d87402e12b69a738b6397b9f6986`）并回读，覆盖对象生命周期、表/对象边界、事务、只读观察和查询粒度；未独立审查。\n- COURSE-01～COURSE-07 的课程正文已分别提交并回读：24 个月路线（`78938b3ed070db41c24120c98183ede9ca32b0eb`）、一笔采购（`38f9bafdd94d34e3ab3ade7c1c2dacb867a61ce3`）、FI/CO 从零（`95db63640682712c1617be6a777857810fb41f37`）、MM/QM 深化（`90733071f8de73f7276f620116fd5d7521b03462`）、跨模块流程（`f88f98c9659d37c47ef7d6b20dfd3f4dd793f5dd`）、ABAP/S/4HANA 技术架构（`25e2697486b679952a17750893502a62790f9b0e`）、SAP+AI 与职业验证（`efcd7bd7c9dca24ce5ca50cac8691f84e5909a56`）。均完成作者自检，未进行独立角色审查。
-- 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、门禁、审批、交接规范；沿用锁定 SHA。README 的候选/正式标签差异已记录，不自行升级。
-- SAP 未连接；未做实机、配置、数据库、API、权限或客户数据测试。目标系统事实按官方资料可证范围表述。
+- 最新策略：先完成 99 篇正文，再集中多角色独立审查，最后全库一致性检查。文章建设阶段不再逐篇启动固定轮数辩论。
+- 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。当前执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；此接手分支尚未创建新 PR。
+- 历史 11 月收尾分支中 50 个 CareerOS 文件差异已安全整合；保留 main 的 FDE 更新，也没有合并其他历史 PR 或删除工作分支。整合提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。
+- 正式清单核对为 99 篇：当前分支 99/99 均有完整教学正文并完成作者自检。旧批次 A 41 篇不再仅是“加 banner 的草稿”；审查新发现的正文缺口已针对性补充。
+- 集中审查：普通读者、资深配置顾问、ABAP 开发者均已完成 99 篇首轮全库独立阅读。当前已回写的修订包含 QM-04/05、PP-04/08、五模块事务码导航、FI-06 子账教学、FI-08 结账业务闭环、FI-04 公司代码证据边界、RAP 7.56 版本矩阵及过期依赖/状态文字。三角色在做修订点定点复核；终审与全库一致性审计尚未关闭。
+- 状态严格区分：FI-01～FI-03 Owner Accepted（3/99）；FI-05、MM-01～MM-07、SD-01 历史 Role Reviewed（9 篇）；其余文章的旧流程状态不因集中审查自动重写。没有新增 Owner Accepted。
+- SAP 实机测试 0；未验证客户配置、权限、数据库、API 或生产数据。已完成文章中的版本细节按 SAP 官方资料注明边界；需客户系统验证的事项没有冒充实机结论。
+- 固定 AI-Workflow SHA：`939ec44036d89cd91622ab96b938be9f02479026`。不升级流程版本；正式/候选标签不一致继续留作已记录事项。
 
 ## 当前仓库、分支与 PR
 
