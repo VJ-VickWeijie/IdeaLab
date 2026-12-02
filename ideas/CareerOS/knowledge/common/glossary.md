@@ -92,7 +92,9 @@
 | Document Flow（单据流） | 按业务引用追踪前序与后续单据 | 销售订单→交货→开票→应收 |
 | Reversal（冲销） | 用反向业务凭证纠正错误过账或撤销事件 | 与真实退货业务不同，二者不能混淆 |
 | Intercompany（公司间） | 不同公司代码之间的业务与结算关系 | 跨公司 STO、内部开票、应付应收 |
-| SAP LUW（SAP 逻辑工作单元） | 由 SAP 应用层业务步骤组成的逻辑事务范围 | 可包含多个数据库 LUW/更新处理；提交责任要结合 ABAP 事务模型理解 |\n| Database LUW（数据库逻辑工作单元） | 数据库层原子工作单元 | 单次数据库提交/回滚的一致性边界，不等同 SAP LUW |\n| COMMIT WORK / BAPI_TRANSACTION_COMMIT | ABAP/SAP 事务提交语义及 BAPI 常用提交接口 | 结束/提交 SAP 应用事务并触发相应更新处理；是否由调用方提交、何时提交须遵守具体 API 契约 |
+| SAP LUW（SAP 逻辑工作单元） | 由 SAP 应用层业务步骤组成的逻辑事务范围 | 可包含多个数据库 LUW/更新处理；提交责任要结合 ABAP 事务模型理解 |
+| Database LUW（数据库逻辑工作单元） | 数据库层原子工作单元 | 单次数据库提交/回滚的一致性边界，不等同 SAP LUW |
+| COMMIT WORK / BAPI_TRANSACTION_COMMIT | ABAP/SAP 事务提交语义及 BAPI 常用提交接口 | 结束/提交 SAP 应用事务并触发相应更新处理；是否由调用方提交、何时提交须遵守具体 API 契约 |
 | Idempotency（幂等性） | 同一请求重复执行不产生多重副作用 | 外部 API 重试创建 SAP 单据时的重要控制 |
 | Released API（已发布 API） | 有明确 SAP 支持契约和适用边界的接口 | 与“技术上可调用的内部对象”不同 |
 | Clean Core（清洁核心） | 通过稳定契约与治理减少对 SAP 标准核心的脆弱耦合 | 不是零定制，也不是单一开关 |
