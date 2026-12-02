@@ -162,7 +162,7 @@
 | SAP-09 | [MRP缺料逻辑](knowledge/SAP/SAP-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-10 | [BOM与生产](knowledge/SAP/SAP-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-11 | [QM异常闭环](knowledge/SAP/SAP-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-12 | 财务数据边界 | Planned |
+| SAP-12 | [财务数据边界](knowledge/SAP/SAP-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-13 | SAP权限与审计 | Planned |
 | SAP-14 | SAP Agent只读架构 | Planned |
 | SAP-15 | SAP综合演练 | Planned |
