@@ -1,16 +1,33 @@
+Warning: truncated output (original token count: 21332)
+Total output lines: 533
+
 # CareerOS V0.4｜跨 Work 窗口统一交接入口
 
 更新时间：2026-11-27（Asia/Shanghai）  
-**当前实时快照（本次修改前）**：PR #21 开放、未合并；批次 A 50 篇均有文章文件，正式 Role Reviewed 8/50（FI-05、MM-01～MM-07），Draft 42/50，Owner Accepted 0/50；全库 3/99 Owner Accepted（FI-01～FI-03），批次 B 0/46 未启动。五条工作线分别 8、8、8、9、9 篇，全部仍 Draft，逐篇证据和评审模式见[42 篇实时对账审计](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。批次 B 必须等批次 A 完成并由所有者明确批准后再启动。此处本次审计修改前的分支 HEAD 为 `41131a194e332c50d98183a092caf41f98105a74`；本次更新提交后应以 PR 实时 HEAD 为准。  
-**独立性与状态**：同一 Work 上下文的角色模拟不计 Role Reviewed；已有 review 记录即使为 15/15 也不自动通过证据门禁。42 篇均保留 Draft；没有推定所有者接受。未连接 SAP，未执行实机、配置、数据库、API 或权限测试。  
+**当前实时快照**：`main` 起始基线 `c026b3862c9a083c95cffb096f93e141276cfba5`；PR #21 已合并并关闭，不再追加。收尾分支 `careeros-v04-m4-batch-a-closeout-20261127` 已顺序推进至 QM-04；最终正文 blob `3227bc617f569998a528b9bf7f7efc5abcff3d33` 经普通读者、资深 SAP 配置顾问和普通 SAP 开发人员三个独立 AI reviewer-context 各完成 5 项复核并对精确正文复验通过（15/15）。固定版可核对范围仅为带 `version=2021.000` 链接的 Manage Inspection Lots 官方搜索摘要；本轮固定 HTML 直开为 0 行/不可访问，未锁版或 2025 FPS01 搜索内容排除。QM-04 仍因结果/缺陷、UD 条件/自动化、库存过账/撤销、财务和权限证据不足而 Draft。新 PR 尚未创建。全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46 未开始。工作线游标：W1、W2 已完成；W3 QM-05；W4 QM-06；W5 FI-11。
+**独立性与状态**：同一 Work 上下文角色模拟不计 Role Reviewed；15/15 PASS 不自动通过证据门禁。SD-01 经精确正文独立 AI 角色复核后计入 Role Reviewed；SD-02、SD-07、PP-01、PP-07、PP-08、PP-09、QM-01～QM-04 的独立 AI 复核通过当前文案/证据边界检查，但各自仍有 M3 核心证据缺口，保持 Draft。QM-04 三个 reviewer-context 对最终 blob 各完成 5 项复核，保守删除未在固定版正文中复读的 UD/库存肯定规则；PROCESS-06 正文在批次 B 开始前仍未建设。没有推定所有者接受。未连接 SAP，未执行实机、配置、数据库、API 或权限测试。
 **流程版本**：固定 SHA `939ec44036d89cd91622ab96b938be9f02479026` 未更换；IdeaLab 接入文档称 V1.1 正式版，而该固定提交 README 仍称“候选版本”，矛盾已记录于审计报告，待所有者决定是否升级。
+
+
+
+## 当前接管快照｜2026-12-02（优先于下方历史快照）
+
+- 最新执行策略：**先完成全部 99 篇知识正文，再统一进行多角色独立审查，最后全库一致性检查与验收。** 不在正文阶段新增逐篇角色审查或固定轮次辩论；历史有效审查继续保留，不推定任何新的 Owner Accepted。
+- 实时 main 基线：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。当前执行分支：`careeros-v04-fulltext-20261202`。PR #21 已合并；CareerOS 当前没有其他开放 PR。
+- 历史分支 `careeros-v04-m4-batch-a-closeout-20261127` HEAD `f03ea3d59ae43530a609c5ab3faace45866510b1` 相对 main 多 96 个提交、少 8 个提交；main 独有的 8 个提交均为 FDE 项目内容。已将其 50 个 CareerOS 文件差异（49 修改、1 新增）与本工作分支合并，保留 FDE main 更新、旧分支、原始审查证据和本轮新内容。合并提交：`24d0c51a8830cd4e1871db49bfe54311e56c9b21`。
+- 历史批次 A 分支 `careeros-v04-m4-batch1-20261126` 已落后当前 main 9 个提交；不另行合并。未合并或删除任何 PR/分支。
+- 99 项清单基线：Owner Accepted 3 篇（FI-01～FI-03）；批次 A 9 篇 Role Reviewed（FI-05、MM-01～MM-07、SD-01），41 篇 Draft；批次 B 原有 46 篇无正文。新写 PROCESS-01 后，目录中 54 个正文文件存在、45 项仍无正文。PROCESS-01 已作者自检，尚无独立审查，不计 Role Reviewed。
+- 当前文件存在不等于正文完整；批次 A 的 41 篇 Draft 仍需逐篇补齐正文与作者自检。本轮会结合正式 99 项 manifest 对所有条目建立明确状态，而不把“文件已存在”当成“正文完整”。
+- PROCESS-01 正文：[P2P 采购到付款](business-processes/P2P/purchase-to-pay.md)，正文提交 `e7898ab1f3507e0baa5a47ccd0fc90c99720a8f8`；回读成功。进度记录另见下方 2026-12-02 追记。
+- 固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、质量门禁、审批和交接规范。SHA 保持不变；候选/正式标签差异继续记录，不阻止按项目新策略完成获授权正文。
+- SAP 未连接。未执行 SAP 实机、配置、数据库、API 或权限测试。具体目标系统事实只能在官方资料可证范围内表述，无法核实之处须限制范围或标为待核。
 
 ## 当前仓库、分支与 PR
 
 - 仓库：[VJ-VickWeijie/IdeaLab](https://github.com/VJ-VickWeijie/IdeaLab)
-- 当前 PR：[#21｜CareerOS M4 全量分批建设](https://github.com/VJ-VickWeijie/IdeaLab/pull/21)，base `main`，状态 open、未合并；不自行合并。
-- 工作分支：`careeros-v04-m4-batch1-20261126`。
-- 本次审计修改前 HEAD：`41131a194e332c50d98183a092caf41f98105a74`，与上次历史报告相同；main HEAD：`db349fe68e1aa0560ba5546a6382ffe503d0f595`。
+- 上一 PR：[#21｜CareerOS M4 全量分批建设](https://github.com/VJ-VickWeijie/IdeaLab/pull/21)，已合并至 `main`；不再向其追加提交。
+- 旧工作分支：`careeros-v04-m4-batch1-20261126`，最终 HEAD `02c5ee4518aeb9f079ea81cf1b949a21608f7d19`。
+- 当前收尾分支：`careeros-v04-m4-batch-a-closeout-20261127`，起点 `main` HEAD `c026b3862c9a083c95cffb096f93e141276cfba5`。新 PR 尚未创建；批次 A 收尾完成后创建并保持开放，不合并。
 - AI-Workflow 固定 SHA：`939ec44036d89cd91622ab96b938be9f02479026`；不变更。正式/候选标记矛盾见[审计报告](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
 - 本次审计基线时 PR 为 282 commits、113 files changed（+10,200 / -108）；无 PR 评论、review submissions 或该 HEAD commit statuses/checks。
 ## 里程碑、授权与产品边界
@@ -30,7 +47,7 @@
 
 ## 已完成
 
-- PR #20 的 M3 结果已并入 main；沿用现有 M4 分支和 PR #21，不丢弃成果、不另开 PR。
+- PR #20 的 M3 结果已并入 main；PR #21 后续承载 M4 批次 A 起步成果并已合并。当前收尾从最新 main 新开分支，不向旧 PR 追加。
 - FI-01～FI-03 已完成三角色审核，共 52 个闭环：FI-01 17、FI-02 15、FI-03 20；所有者已审阅肯定，正式接受计数更新为 3/99。
 - FI-04～FI-06 已完成首轮三角色审查，并保存问题、答复、修改和原角色复核记录。45 条首轮意见中，38 条确认闭环；没有把尚未解决的 SAP 2021 目标证据缺口计为通过。
 - FI-05 已达到普通读者、配置顾问、开发者各 5 个有效闭环，状态 `reviewed`。
@@ -44,23 +61,35 @@
 - MM-07《价格单位、数量单位与换算》完成 15 个有效闭环：普通读者 5、配置顾问 5、开发者 5；状态 reviewed，待所有者验收。正文区分 PO 订单单位、订单价格单位和教学用计价数量，例题假设已限定；未推断单位因子存储字段、发票匹配或 BAPI 字段覆盖根因。记录见 `reviews/work/2026-11-26-m4-mm07-three-role-review.md`。
 - 没有连接 SAP 系统或执行实机测试；没有声称验证客户配置、权限或生产凭证。
 
-## 当前执行状态与准确游标（2026-11-27）
+## 最近工作包（工作线 2）：PP-05（2026-11-27）
 
-- M4 批次 A 全部 50 篇文件已在 PR；8 篇 Role Reviewed、0 篇 Owner Accepted、42 篇 Draft。当前没有文章状态升级。
+PP-05《生产订单与确认》最终正文 blob `1fffe1c2b6e8e0817e785f64c11f62e6763a58e0`。动态 SAP S/4HANA 2021 FSD 文档 11.0/SPS10 只支持计划订单转换、TECO/关闭、确认的有限示例及货物移动重处理；同一 `latest` URL 较早索引曾显示 v9.0/SPS08，版本差异与无本地 PDF 哈希均已披露。固定版 2021.000/BJ5 Help 仅按 SAP 官方索引摘要使用，canonical HTML 直开无可读正文；2025 FPS01/FPS02 和无固定版标记页面未作为 2021 规则。普通读者、配置顾问、开发者三个独立 AI reviewer-context 均对最终精确正文完成 5 项复核，15/15 PASS 仅代表来源范围与措辞通过，不是人工 SAP 专家或系统验证。状态机、一般 release 条件、确认取消后果、库存动作触发/失败恢复、完整 API/schema/授权及 FI/CO 规则仍未闭合，故 PP-05 保持 Draft，不计 Role Reviewed。未连接 SAP，未做实机、配置、数据库、API 或权限测试。详见[正文](knowledge/PP/02-functions/production-order.md)、[审查记录](reviews/work/2026-11-27-m4-pp05-three-role-review.md)、[证据台账](plans/evidence-logistics-m3.md)与[逐篇审计](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
+
+### PP-04 历史工作包（2026-11-27）
+
+PP-04 最终正文 blob `26d1459be3a9f6999dacc414fb8ca634da793cda`。补入动态 FSD v11.0/SPS10 中 MRP 与 capacity planning 的范围区分，并将 2021.000 J44 与 Planned Orders API 的固定版官方搜索索引摘要明确标为索引证据；对应 canonical HTML 直开为 0 可读行。动态 FSD 同一路径旧索引曾显示 v9.0/SPS08，正文只引用已直接核对的 v11 内容并披露无本地 PDF 哈希。2025 FPS01 动态 Help 页面和转换专用 Simplification List 均没有被当作 2021 通用算法证据。普通读者、配置顾问、开发者三个独立 AI reviewer-context 针对最终正文各完成 5 个有效质询及原角色复核，15/15 PASS 仅表示证据边界与措辞通过； reviewer-context 是独立 AI 上下文，不是人工 SAP 专家。净需求/库存与日期纳入、批量规则、采购来源、计划日期/firming/MRP Live 差异及 API 完整字段和权限仍未闭合，故 PP-04 保持 Draft，不计 Role Reviewed。未连接 SAP、未做实机或 API/数据库/权限测试。详见[正文](knowledge/PP/02-functions/mrp-planned-order.md)、[审查记录](reviews/work/2026-11-27-m4-pp04-three-role-review.md)、[证据台账](plans/evidence-logistics-m3.md)与[逐篇审计](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
+
+## 当前执行状态与准确游标（2026-11-27；PP-06 检查点）
+
+- M4 批次 A 全部 50 篇文件均已在 main：当前 9 篇 Role Reviewed、0 篇 Owner Accepted、41 篇 Draft；全库 Owner Accepted 3/99。
 - 批次 B 仍为 0/46；只有批次 A 全部完成且用户在本窗口明确批准后才能开工。
-- 对 42 篇 Draft 已逐篇对照正文、M3 准入与现存 review 记录；完整 ID、链接、证据边界、循环记录模式和下一步见[逐篇审计报告](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
+- 原始 42 篇 Draft 已逐篇对照正文、M3 准入与现存 review；本轮 SD-01 依据精确正文复核升级 Role Reviewed，SD-02 与 SD-03 新一轮复核完成但仍 Draft。完整 ID、链接、证据边界、循环记录模式和下一步见[逐篇审计报告](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
 - 五条当前工作线：
 
 | 工作线 | 当前文章 | 文章状态 | 下一游标 |
 | --- | --- | --- | --- |
-| 1 | MM-08～MM-10、SD-01～SD-05 | 8 Draft | MM-08 |
-| 2 | SD-06～SD-07、PP-01～PP-06 | 8 Draft | SD-06 |
-| 3 | PP-07～PP-09、QM-01～QM-05 | 8 Draft | PP-07 |
+| 1 | MM-08～MM-10、SD-01～SD-05 | 1 Role Reviewed、7 Draft | 已完成 |
+| 2 | SD-06～SD-07、PP-01～PP-06 | 8 Draft | 已完成 |
+| 3 | PP-07～PP-09、QM-01～QM-05 | 8 Draft | QM-03 |
 | 4 | QM-06～QM-08、FI-04、FI-06～FI-10 | 9 Draft | QM-06 |
 | 5 | FI-11、CO-01～CO-08 | 9 Draft | FI-11 |
 
-**当前执行顺序**：先从 MM-08 开始，逐篇查找固定版直接来源并在证据可支撑时修订；之后按上表继续。核心证据无法补齐时，具体记录来源与缺口，文章继续 Draft 并转下一篇。只有具备足够目标版证据并完成可核验的独立角色复核，才可申请 Role Reviewed。Owner Accepted 只由用户明确批准。  
-**本次代码更新**：修正依赖文章已出现但仍 Draft 的陈旧文字；新增逐篇对账报告、FI-04 来源续核及对应 review 记录。不会扩大 M4 内容范围或更换 AI-Workflow SHA。
+**当前执行顺序**：工作线 1 已完成；工作线 2 已处理 SD-06、SD-07、PP-01～PP-06；工作线 3 已处理 PP-07～PP-09、QM-01～QM-04，下一篇 QM-05，之后按用户指定的工作线顺序推进。核心证据无法补齐时，记录已查来源、具体缺口和下一步，文章继续 Draft 并转下一篇。只有目标版证据足以支持其学习目标且完成可核验的独立角色复核，才可记 Role Reviewed。Owner Accepted 只由用户明确批准。
+**最近工作包更新**：QM-04 保持 Draft。对固定版 Manage Inspection Lots 官方搜索摘要的有限内容作版本链接标注；UD 与 Stock Postings 固定正文本轮未能读取，未锁版本 / 2025 FPS01 内容排除。三个独立 AI reviewer-context 对最终正文各完成 5 项精确正文复核（15/15），没有声称 SAP 实测。细节及遗留证据列于正文、QM-04 审查记录和 M4 来源补记。批次计数不变；W3 下一篇 QM-05；AI-Workflow SHA 未更换。
+## 最近工作包（工作线 2）：PP-06（2026-11-27）
+
+PP-06《生产发料、收货与成本》最终正文 blob `0ae98aa16e2e38d6468f6a2967e342cfc3eed59e`。动态 SAP S/4HANA 2021 FSD v11.0/SPS10 仅支持高层生产执行、库存变动/物料凭证、成本对象概览及 Kanban 限定例子；固定 2021.000/BJ5 Order Split 官方索引仅描述特定拆单功能中的父订单 262 冲回、对子订单 261 发料及组件成本重过账，canonical HTML 直开无可读正文。固定版一般估价、退料/冲销、WIP/差异/结算、FI/CO 凭证/科目、字段/API、权限及 EWM/MES 仍无充分直接证据。三个独立 AI reviewer-context（读者、配置顾问、开发者）各复核 5 项；复核通过只说明边界表达，不代替 M3 核心证据门槛，故 PP-06 保持 Draft，不计 Role Reviewed。PP-02、PP-05、CO-04 均在当前分支但仍 Draft，不作为已审查依赖。W2 完成；下一篇 W3 PP-07。批次 A 仍 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99；批次 B 0/46。未连接 SAP，未做实机、配置、数据库、API 或权限测试。详见[正文](knowledge/PP/02-functions/production-goods-cost.md)、[审查记录](reviews/work/2026-11-27-m4-workline-2-pp06-three-role-review.md)、[证据台账](plans/evidence-logistics-m3.md)与[逐篇审计](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md)。
+
 ## 未解决问题与证据边界
 
 继承自 M3 的主题级开放边界，限制相关主张，但不阻止独立文章：
@@ -82,7 +111,7 @@
 | 指标 | 数量/状态 |
 | --- | --- |
 | 正式接受文章 | **3/99**（FI-01～FI-03） |
-| 批次 A | **8/50 已角色 reviewed（FI-05、MM-01～MM-07）；0/50 已由所有者接受。** FI-04/FI-06、MM-08、QM-01 和 CO-01 均为 drafting |
+| 批次 A | **9/50 已角色 reviewed（FI-05、MM-01～MM-07、SD-01）；0/50 已由所有者接受。** 其余 41 篇 Draft。
 | 批次 B | **0/46 开始**；待批次 A 完成 |
 | FI-01～FI-03 角色审核闭环 | 52 |
 | MM-01 审查 | 16 个有效闭环：普通读者 5、配置顾问 5、开发者 6；reviewed，待所有者验收 |
@@ -96,7 +125,7 @@
 | SAP 实机测试 | 0；未连接 |
 | 11 个纯结构导航类别 | 已批准，不计文章 |
 
-## 工作线 4 进度（2026-11-27）
+## 工作线 4 进度（2026-11-27；历史快照，形成时批次 A 仍为 8/50 reviewed；以本文顶部实时快照为准）
 
 - **QM-06《QM 常用事务码导航》**：已建立目标版来源受限草稿及 Work 角色视角记录。文章列出 2021《Simplification List》逐项明确的事务替代/Fiori 导航变化和 QM 授权对象操作类别；逐事务用户权限映射、完整常用入口、客户角色与当前系统可用性未由来源证明，状态 `drafting`。
 - QM-06 记录 15 个同一 Work 上下文内的角色模拟闭环（读者 5、顾问 5、开发者 5），明确不是独立审查者或真人专家复核。记录见 [QM-06 Work 审查记录](reviews/work/2026-11-27-m4-workline-4-qm06-review.md)。
@@ -158,16 +187,18 @@
 - [多角色审核与记录规则](reviews/README.md)
 - [M3/M4 收尾方案与所有者决定](plans/m3-closeout-batched-m4-proposal-2026-11-26.md)
 
-## 新窗口可直接使用的接手指令
+## 接手与状态说明
 
-接手 GitHub 仓库 `VJ-VickWeijie/IdeaLab` 中的 CareerOS。先实时读取 PR #21、分支 `careeros-v04-m4-batch1-20261126`、`main` 和 PR #20 的状态及最新 HEAD；PR 不合并。然后读取本 HANDOFF、CareerOS README、[M4 两批执行计划](plans/m4-two-batch-execution-2026-11-26.md)、[本批 FI-04～FI-06 审查记录](reviews/work/2026-11-26-m4-batch-a01-fi04-fi06-review.md)、reviews/README、知识树和当前所选文章对应的控制矩阵/证据登记。M3 已验收；M4 全部 99 篇分批建设已授权。FI-01～FI-03 已获所有者肯定，正式接受 3/99。FI-05（15）、MM-01（16）、MM-02（15）、MM-03（18）、MM-04（18）、MM-05（15）、MM-06（15）、MM-07（15）均 reviewed、待所有者验收；MM-08、MM-09、MM-10 均因核心证据缺口保持 drafting，不计入 reviewed；批次 A 为 8/50 reviewed、0/50 owner accepted；工作线 1 已完成 SD-01～SD-05 和 MM-08；MM-08 仍为 drafting、不计 reviewed，下一项为 MM-09。SD-01、SD-02 均完成 15/15 个原角色复核闭环但仍为 drafting、不计 reviewed；详见各自最新进度追记。不要重复 M0～M3 或已完成的研究；不要把草稿/来源登记算成正式文章；保留五项 M3 证据边界及 FI-04/FI-06 新阻碍；继续批次 A 中可独立写作的文章。每完成一个工作包，真实记录三角色问题、Work 答辩/修改、原角色复核及闭环数，更新本 HANDOFF 并提交到 PR #21。
+PR #21 已合并，不要向该 PR 追加提交。批次 A 收尾从 `main` HEAD `c026b3862c9a083c95cffb096f93e141276cfba5` 建立的新分支 `careeros-v04-m4-batch-a-closeout-20261127` 执行。开始时重查 PR、main、分支及文章实时文件；按 IdeaLab 根 README、AGENTS、AI_WORKFLOW_INTEGRATION、CareerOS README/HANDOFF、M4 两批计划、M3 控制矩阵、逐篇准入/证据、reviews README、批次 A 当前 50 篇正文与各自现存 review 的顺序完成核验。固定 AI-Workflow SHA `939ec44036d89cd91622ab96b938be9f02479026` 不更换；版本标记差异需如实记录。逐篇只处理批次 A；文章有核心目标版证据缺口或没有真正独立审查时继续 Draft。Owner Accepted 只能由用户在本窗口明确批准；批次 B 必须等批次 A 完成并获明确批准。最终新 PR 保持开放，不合并。
+
+> 后续工作线追记中的 PR #21 状态、分支 HEAD 与游标均是各条记录形成时的历史快照；PR #21 已于 `c026b3862c9a083c95cffb096f93e141276cfba5` 合并至 main。
 
 
 ## 工作线 2 进度追记（2026-11-27）
 
 - SD-06《销售配置查看》已建立正文草稿，状态 drafting；三种角色视角各完成 5 个同上下文问题—答复—修订—复核循环，共 15 个。它们不是独立审查或真人专家意见。准确的通用销售 IMG 分支、目标系统只读访问路径/授权，以及交货、开票与科目决定证据仍未闭合。
 - SD-06 的 15 个角色视角循环不计入批次 A reviewed 数：批次 A 仍为 8/50 reviewed、0/50 owner accepted；CareerOS 正式接受仍为 3/99。SAP 系统未连接、实机验证为 0。
-- 工作线 2 下一篇：PP-01《生产业务与组织结构》，路径以逐篇分流为准；该项当前分流为“暂缓核心”，须先建立主张级准入，核心制造模式边界缺证时继续 drafting。
+- 工作线 2 下一篇：PP-03《工作中心与工艺路线 Routing》。PP-01 与 PP-02 已核对并保持 Draft；相关 M3 核心目标缺证时不以安全措辞升级。
 - 详细内容及闭环字段见 [SD-06 审查记录](reviews/work/2026-11-27-m4-sd06-three-role-review.md) 与 [文章](knowledge/SD/04-configuration/sales.md)。
 
 
@@ -179,142 +210,18 @@
 - FI-11 不增加批次 A 的 8/50 reviewed 数量，也不改变 0/50 owner accepted、3/99 全库接受数。SAP 系统未连接，未做实机测试。
 - 本工作线下一项：CO-01《管理会计从零：成本与利润》。届时只读取该篇控制项、准入分流和证据登记；本次未加载 CO-01～CO-08 的其他文章级研究材料。
 
-## 工作线 2 进度追记（2026-11-27，PP-01）
+## 工作线 2 进度追记（2026-11-27，PP-01 收尾）
 
-- PP-01《生产业务与组织结构》已建立证据受限草稿，状态 drafting；普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各有 5 个同上下文角色视角问题—答复—修订—复核循环。组织关系、MTS/MTO 与离散/流程制造核心解释仍缺固定版 2021 直接证据；这些循环不构成独立审查。
-- 本线截至此记录新增 SD-06、PP-01 两篇 drafting，新增 reviewed 数为 0、owner accepted 数为 0；总体统计以 HANDOFF 当前进度表为准，草稿不计 reviewed/accepted。SAP 系统未连接，实机验证仍为 0。
-- 工作线 2 下一篇：PP-02《物料清单 BOM》。PP-01 的来源范围、闭环和阻碍见 [审查记录](reviews/work/2026-11-27-m4-pp01-three-role-review.md) 与 [文章](knowledge/PP/01-foundations/production-organization.md)。
+- PP-01《生产业务与组织结构》最终正文 blob `2c8d036bcedc137e5a0cc13ee1846719d2006bd9`；P1 仅为固定 2021.000 官方索引（direct open=0），P2 是 2021 SPS04 静态 PDF，限于 PI Sheet/work-instruction HTML5 功能范围。已补入 Customizing enhancement 激活只针对该 HTML5 功能、不证明 Scope Item 客户许可/部署/启用的说明，并清理重复来源条目。
+- 原有 15 个同一 Work 上下文角色模拟与新增独立复核分开记录。读者、配置顾问、开发三个独立 AI reviewer-context 各提出 5 项；作者逐项答复并限定/核对最终正文，最终各 5/5 PASS。此 PASS 仅确认当前证据边界，不代表目标学习内容已证。
+- Plant 生产组织职责、MTS/MTO 业务规则、离散/流程制造差异及其对 BOM/MRP/订单/库存/成本的影响仍缺足够固定版直接证据。PP-01 保持 Draft，批次 A 仍 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。SAP 未连接，未做实机、配置或权限测试。
+- 工作线 2 下一篇：PP-02《物料清单 BOM》。详情见 [审查记录](reviews/work/2026-11-27-m4-pp01-three-role-review.md)、[证据台账](plans/evidence-logistics-m3.md)、[审计报告](reviews/work/2026-11-27-m4-batch-a-reconciliation-audit.md) 与 [文章](knowledge/PP/01-foundations/production-organization.md)。
 
 
 ## 工作线 3 进度（2026-11-27）
 
 - **PP-07《PP 常用事务码导航》**：状态 drafting。三种角色视角各完成 5 个有效闭环，共 15（普通读者 5、资深配置顾问 5、普通开发人员 5）；这些是同一 Work 上下文内的角色模拟，不是独立代理或真人专家审查。SAP Help 的 2021 (Oct 2021) 页面直接支持 CS03 显示物料 BOM，但页面属于 Retail 帮助内容；Routing、MRP、生产订单的逐码目标版来源及授权仍未闭合。
-- PP-07 的闭环不计入批次 A reviewed 数；正式进度仍为 **8/50 reviewed、0/50 owner accepted**，正式接受总数仍为 **3/99**。SAP 系统未连接，实机测试为 0。PP-02～PP-06、PP-08 依赖文章在当前分支尚未找到。
-- 本工作线下一篇：**PP-08《生产计划配置查看》**，路径以逐篇分流为准。PP-07 如取得新的固定版逐码直接证据，需回补来源、复核受影响主张后再判断状态。
-- 详见 [PP-07 正文](knowledge/PP/03-tcodes/transaction-index.md) 与 [审查记录](reviews/work/2026-11-27-m4-workline-3-pp07-review.md)。
-
-## 工作线 3 进度追记（2026-11-27，PP-08）
-
-- **PP-08《生产计划配置查看》**已建立证据受限文章 `knowledge/PP/04-configuration/production.md`，状态 `drafting`。固定版内容限定为 2021 Simplification List 的 MARC-FHORI 规则、2021 FPS01 组件装配动作处理器的两处功能专属设置、2021 Change Record/Process Order 的特定前提，以及 2021 Operations Guide 中一个 MRP Records 报表先决条件。
-- 审查记录 `reviews/work/2026-11-27-m4-workline-3-pp08-review.md` 记载同一 Work 上下文内的角色视角模拟：普通读者 5、资深 SAP 配置顾问 5、普通 SAP 开发人员 5，共 15 个有效闭环；不代表独立代理或真人专家审查。
-- M3 PP-08 证据行将 SAP S/4HANA 2021 Simplification List PDF 第 623 页描述为生产版本迁移；本轮核对 PDF 目录发现第 623 页为 Browser-based Process Instruction-Sheets/Electronic Work Instructions，第 617 页为 Simplified Sourcing。文章未使用该旧行支持 PP 配置；本次只记录此错配，没有修改共享 M3 矩阵或证据台账。
-- 一般订单类型、排程/确认、MRP 参数、工厂配置及目标系统的授权只读查看入口仍未闭合；PP-01 仍 drafting、PP-04/PP-05 当前不在分支中。故 PP-08 保持 `drafting`，15 个闭环不增加正式 reviewed 数。批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受 **3/99**；SAP 系统未连接，未做配置或实机测试。
-- 下一篇：**PP-09《生产主数据与订单数据模型》**，批准路径 `knowledge/PP/05-data-model/production.md`。按准入先只读取该篇对应来源与依赖。
-
-## 工作线 2 进度追记（2026-11-27，PP-02）
-
-- PP-02《物料清单 BOM》已按批准路径建立固定版证据受限文章，状态 drafting。正文只说明 2021 固定版资料支持的多层结构、BOM versioning 配置条目，以及按库存重复制造确认场景中的 explosion date/BOM version 例子。
-- 角色视角记录：[PP-02 三角色视角工作记录](reviews/work/2026-11-27-m4-pp02-three-role-review.md)。普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各完成 5 个问题—证据答复—修订—原视角复核闭环，共 15 个同一 Work 上下文角色视角模拟循环；未声称独立审查或真人专家意见。
-- PP-02 不增加批次 A reviewed/owner accepted 数量：仍为 8/50 reviewed、0/50 owner accepted；全库正式接受仍为 3/99。SAP 系统未连接，实机验证为 0。
-- 尚未闭合的核心：一般 BOM 数量/单位与计算、替代项选择和 lot size/有效日期/生产版本关系、一般有效期规则、组件缺失行为、表字段及 released API；SAP 官方固定版证据不足。M3 的 FSD_OP2021_latest.pdf 动态 URL 未作为固定版 2021 证据。
-- 工作线 2 下一篇：PP-03《工作中心与工艺路线 Routing》，路径以 M3 逐篇准入分流为准。开始前只读取 PP-03 对应的控制/分流/来源和关联文章。
-
-
-## 工作线 1 进度（2026-11-27，MM-08）
-
-- **MM-08《MM 常用事务码导航》**：已建立证据受限正文，路径 `knowledge/MM/03-tcodes/transaction-index.md`。固定版 SAP S/4HANA 2021 页面支持有限物料主数据事务族与采购订单事务族；MIGO 短文本仅列为 2021 SPS05 场景受限示例。未将事务家族证据扩展为逐代码模式/授权映射，也未添加缺乏 2021 固定版依据的 Fiori 分类。
-- 原始三角色问题、Work 答复和正文修改位置见 `reviews/work/2026-11-27-m4-mm08-three-role-review.md`。此前记录中的历史 PASS 标记不作为当前候选复核证据；用户交接所述本地修订稿未提交且本轮不可读取。当前候选的实际复核以该审查记录末尾的 exact-commit 附录和本文末尾本次追记为准。
-- 状态仍为 **drafting**，不计入批次 A reviewed（总计仍为 **8/50**），不计 owner accepted（**0/50**）；全库正式接受仍为 **3/99**。未闭合核心：物料凭证显示入口、通用 MIGO 导航的固定版 2021 On-Premise 直接证据；同时没有逐代码权限矩阵。SAP 系统未连接，未做实机验证。
-- 工作线 1 下一篇：**MM-09**。先按 M3 控制矩阵和逐篇准入路径处理普通估价库存收货、OBYC/BSX/WRX；按固定版证据边界写作，不因 MM-08 局部缺口停住后续工作。
-
-
-## 工作线 3 进度追记（2026-11-27，PP-09）
-
-- **PP-09《生产主数据与订单数据模型》**已建立证据受限文章 `knowledge/PP/05-data-model/production.md`，状态 `drafting`。正文只覆盖 2021 Simplified Sourcing 中 production version/BOM/routing 的有限关系与 MTO/MTP 例外、特定 EHS 选择条件中的对象名称、MATDOC 与 MKPF/MSEG 兼容读取说明，以及 M3 已登记的特定生产确认 OData entity key。
-- 审查记录 `reviews/work/2026-11-27-m4-workline-3-pp09-review.md` 记载同一 Work 上下文内普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各 5 个有效闭环，共 15；不代表独立代理或真人专家审查。本轮复读已有 SDK 源码核对记录，未重新下载源包。
-- 未闭合：一般生产对象物理键/外键/关联基数、MATDOC 主键与订单关联、目标系统 API 元数据/发布和权限；PP-02/03/05 依赖文档当前不在分支。M3 控制矩阵无独立 PP-09 行，S4HANA-09 仅为邻接通用门禁；本次没有修改共享矩阵。
-- PP-09 保持 `drafting`，不增加正式 reviewed 数。批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受 **3/99**；SAP 系统未连接，无数据库/API 实机验证。
-- 工作线 3 下一篇：**QM-01《质量管理业务与组织对象》**，路径 `knowledge/QM/01-foundations/quality-organization.md`。按准入逐篇读取其来源和依赖。
-
-## 工作线 2 进度追记（2026-11-27，PP-03）
-
-- PP-03《工作中心与工艺路线 Routing》已建立目标版证据受限文章，状态 drafting。固定版材料支持 BJ5 的 Manage Routings 搜索/创建/更改导航、BJ8 范围 Work Center OData API 数据类别、3W4 范围 Routing operation 的 PRT 读取，以及 PEO 专用 shop-floor routing 结构；这些场景在正文中分开限定。
-- [PP-03 三角色视角记录](reviews/work/2026-11-27-m4-pp03-three-role-review.md)记录普通读者、资深配置顾问、普通开发人员各 5 个闭环，共 15 个同上下文角色模拟循环；不构成独立 review 或真人专家意见。
-- 通用工序顺序/选择、工作中心完整定义、Routing 与 BOM/生产版本的替代和有效期关系、产能/成本参数与公式仍未闭合，故 PP-03 不计 reviewed/owner accepted。批次 A 保持 8/50 reviewed、0/50 owner accepted；正式接受 3/99；SAP 实机测试 0。
-- 工作线 2 下一篇：PP-04《需求、MRP 与计划订单》，路径以 M3 逐篇准入分流为准；开始前只读取 PP-04 自身控制、来源和关联文章。
-
-
-## 工作线 3 进度追记（2026-11-27，QM-01）
-
-- **QM-01《质量管理业务与组织对象》**已建立证据受限草稿 `knowledge/QM/01-foundations/quality-organization.md`，状态 `drafting`。固定版 SAP Help version 2021.000 支持 QM-IM 应用从检验批工作清单记录结果/作使用决策，并列出 1FM、1MP、1E1、1MR 范围项；该页未证明质量组织、用户角色或检验触发。
-- 审查记录 `reviews/work/2026-11-27-m4-workline-3-qm01-review.md` 记载同一 Work 上下文内普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各 5 个有效闭环，共 15；不代表独立代理或真人专家审查。
-- M3 所引 FSD_OP2021_latest.pdf 为动态版本；本篇未用其快照支持固定版触发规则。MM-01 已 reviewed 但只支持采购组织模型；PP-01 仍 drafting；PROCESS-06 当前不在分支。
-- 质量组织/角色、检验批创建触发、工厂/主数据设置和库存/财务结果仍未闭合。QM-01 保持 `drafting`，不增加正式 reviewed 数；批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受 **3/99**。SAP 系统未连接、无实机测试。
-- 下一篇：**QM-02《检验类型与检验批》**，批准路径 `knowledge/QM/02-functions/inspection-type-lot.md`。按逐篇准入先读取该篇来源与依赖。
-
-
-## 工作线 1 进度（2026-11-27，MM-09）
-
-- **MM-09《采购与库存配置查看》**：文章路径 knowledge/MM/04-configuration/purchasing-inventory.md。正文限于固定版 S/4HANA 2021 对发票科目确定因素、GR/IR 概念关系和采购收货估价示例的支持；分开标示这些事实不能组成普通库存收货配置指南，保留固定版方向措辞与未锁版本课程之间的冲突，不推断 OBYC/BSX/WRX 映射或权限路径。
-- 审查记录 reviews/work/2026-11-27-m4-mm09-three-role-review.md：普通读者、配置顾问视角、开发者视角各 5 个有效闭环，共 15。三个分开的 AI 子代理上下文已各自复核通过；不代表人类 SAP 专家意见、不同模型证明或系统验证。
-- 状态为 **drafting**，不计入 reviewed（批次 A 仍为 **8/50**）、不计 owner accepted（**0/50**）；全库正式接受仍为 **3/99**。未闭合：普通无科目分配估价收货的固定版完整借贷方向；OBYC/BSX/WRX 触发条件和精确科目映射；估价/移动类型等条件；方向措辞冲突解释；GUI/Fiori 只读路径与权限。SAP 系统未连接，没有实机测试。
-- 工作线 1 当时的下一篇为 **MM-10《采购库存数据模型与单据关系》**；该任务已在下方“MM-10”进度追记中完成。当前工作线游标以本文末尾最新进度追记为准。
-
-## 工作线 5 进度（2026-11-27，CO-01）
-
-- CO-01《管理会计从零：成本与利润》已按批准路径建立限缩草稿；当前状态 drafting。普通读者、配置顾问、开发者视角各完成 5 个有效闭环，共 15；均为同一 Work 上下文模拟，不是独立审核，故不计正式 reviewed。
-- 核心入门证据来自 SAP S/4HANA 2021 Feature Scope Description v9.0（适用于 SP08）的总账、成本中心与计划/实际报告说明，以及 2021 Simplification List §8.1 的有限 Universal Journal 背景。记录见 [CO-01 审查](reviews/work/2026-11-27-m4-co01-three-role-review.md) 和 [M4 财务证据登记](plans/evidence-finance-m3.md)。
-- 独立复核仍待完成；范围外的自动成本对象归属、计划维护、分摊/结算规则、利润分析配置、表/API/字段和权限仍不作通用断言。FI-07普通库存采购借贷、税及自动科目边界未扩展。SAP未连接，无实机测试。
-- 批次 A 正式 reviewed 仍为 8/50、owner accepted 为 0/50；全库 owner accepted 为 3/99。工作线 5 下一篇 CO-02《成本中心与成本要素》，路径 knowledge/CO/02-functions/cost-center-elements.md；接手时先读取其准入项与证据登记，本次未加载 CO-02 完整研究资料。
-
-
-## 工作线 2 进度追记（2026-11-27，PP-04）
-
-- **PP-04《需求、MRP 与计划订单》**已按 M3 准入路径建立证据受限正文，状态 drafting，路径 knowledge/PP/02-functions/mrp-planned-order.md。正文区分 MRP 的高层补货规划、计划订单与采购申请/生产订单，并把纸面算术标为非 SAP 算法/系统结果。
-- [PP-04 Work 角色视角记录](reviews/work/2026-11-27-m4-pp04-three-role-review.md)记载普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各 5 个同上下文模拟闭环，共 15；不是独立审查者或真人专家意见，不计入正式 reviewed 数。
-- 来源范围：固定版 SAP S/4HANA 2021.000 Help 仅支持 J44 的 Monitor Material Coverage 功能条目和 Planned Order API 范围；Operations Guide 及 Feature Scope Description 实际所读为 2021 SPS10、文档版本 11.0/2026-07-22。FSD URL 动态，文章只标为 SPS10 快照参考，不冒充固定 2021 初始版。
-- 净需求算法、批量/lot-sizing 参数、库存与收货纳入、计划提议类型选择、客户系统设置、完整 API/数据模型与权限仍未闭合。PP-04 保持 drafting；不增加批次 A reviewed 或 owner accepted 数。批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受 **3/99**；SAP 系统未连接，无实机测试。
-- 工作线 2 下一篇：**PP-05《生产订单与确认》**，批准路径 knowledge/PP/02-functions/production-order.md；开始前只读取该篇对应准入、来源及关联材料。
-
-## 工作线 3 进度追记（2026-11-27，QM-02）
-
-- **QM-02《检验类型与检验批》**已按 M3 准入路径建立证据受限文章 `knowledge/QM/02-functions/inspection-type-lot.md`，当前状态 `drafting`。正文区分 inspection lot origin、inspection type 和 inspection lot；只写固定版 SAP Help 支持的采购收货建批条件、质量信息记录中的两个页面特定用例、收货去向与检验批库存相关性、结果规格和 UD/过账关系。
-- [QM-02 Work 角色视角记录](reviews/work/2026-11-27-m4-workline-3-qm02-review.md)记载普通读者、资深 SAP 配置顾问、普通 SAP 开发人员各 5 个闭环，共 15 个同一 Work 上下文角色模拟；不是独立代理、第二模型或真人专家复核。
-- 目标版来源沿用 [QM-02 固定版研究记录](plans/qm-gr-inspection-2021-m3.md)，该记录称五个 SAP Help 页面版本选择器均显示 2021 (Oct 2021)，并记载独立复读覆盖自动收货建批条件页与库存过账时点页。本轮未重新打开版本选择器、未连接 SAP，也未验证客户系统。
-- 尚未闭合：skip inspection/动态修改/不建批的完整规则，质量信息记录更广泛的供应商/工厂差异，普通 IM 与 EWM 的场景边界及财务凭证影响；移动类型 103 仅保留为固定版页面限定例子。未编写通用权限或事务码行为。
-- QM-02 保持 `drafting`，15 个同上下文模拟闭环不计正式 reviewed；批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受数仍为 **3/99**。SAP 实机测试为 0。
-- 下一篇：**QM-03《检验计划与检验特性》**，批准路径 `knowledge/QM/02-functions/inspection-plan-characteristic.md`。按逐篇准入只读取 QM-03 对应来源和依赖。
-
-
-## 工作线 2 进度追记（2026-11-27，PP-05）
-
-- **PP-05《生产订单与确认》**已建立证据受限草稿，状态 drafting，路径 knowledge/PP/02-functions/production-order.md。正文仅按固定 2021.000 Help 的 BJ5 订单管理、释放授权特例、确认 API 数据提议和订单对象页功能，以及动态 2021 SPS10 FSD 快照说明有限内容。
-- [PP-05 Work 角色视角记录](reviews/work/2026-11-27-m4-pp05-three-role-review.md)记载读者、资深配置顾问、普通开发人员各 5 个同上下文模拟闭环，共 15；不是独立审查或真人专家意见，不计正式 reviewed。
-- 订单状态全集、通用释放条件、部分/最终确认、撤销、确认与发料/收货联动、数据模型/API 合同、客户授权及 FI/CO 结果仍未闭合；不把确认直接等同于自动发料/入库。PROCESS-05 正文不在本分支，未引用。
-- 批次 A 正式进度保持 **8/50 reviewed、0/50 owner accepted**；全库正式接受 **3/99**。SAP 系统未连接；未执行订单/确认/API 实机测试。
-- 工作线 2 下一篇：**PP-06《生产发料、收货与成本》**，批准路径 knowledge/PP/02-functions/production-goods-cost.md；先核对该篇自身准入、来源和关联材料。
-
-## 工作线 3 进度追记（2026-11-27，QM-03）
-
-- **QM-03《检验计划与检验特性》**已按准入路径建立固定版证据受限草稿 `knowledge/QM/02-functions/inspection-plan-characteristic.md`，状态 `drafting`。正文只用 S/4HANA 2021 FPS01《What's New》记录的 Manage Inspection Plans 工作清单按材料筛选变化，以及 2021.000 Business Events for Inspection Plans 条目的 create/update/delete 事件范围。
-- 文章提交：`0188dcd250fcb2d55ca8545f4f14f4e83a37e9fe`；[Work 角色视角审查记录](reviews/work/2026-11-27-m4-workline-3-qm03-review.md)提交：`d76af3cb1e28c4f2f9121f2156f22eb4b07d1189`。
-- 三个角色各有 5 个同一 Work 上下文模拟闭环，共 15；不代表独立代理、第二模型或真人专家审查。SAP 系统未连接，未执行计划、特性、应用、权限或 API 实机测试。
-- M3 原检验规划概述来自动态 FSD latest，本篇未用它作固定版 2021 证据；正文没有写完整计划结构、特性字段、plant/validity/lot-size 选择规则、sampling 参数或客户系统可用性。上述准入核心仍未闭合，故 QM-03 保持 `drafting`，不计正式 reviewed。
-- QM-03 不增加正式计数：批次 A 仍为 **8/50 reviewed、0/50 owner accepted**，全库正式接受数仍为 **3/99**。下一篇：**QM-04《结果记录与使用决策》**，批准路径 `knowledge/QM/02-functions/results-usage-decision.md`；按逐篇准入只读取 QM-04 对应来源和依赖。
-
-## 工作线 5 进度追记（2026-11-27，CO-02）
-
-- CO-02《成本中心与成本要素》已按批准路径建立证据受限文章，状态 **drafting**，M3“暂缓核心”门槛未全部关闭。正文仅以 SAP S/4HANA 2021 FSD v9.0/SP08 快照、固定版 Migration Objects 2021.000 和 Central Finance 2021.001 指南支持有限主张。
-- 记录三角色视角闭环：普通读者 5、资深 SAP 配置顾问 5、普通 SAP 开发人员 5，共 15 个同 Work 上下文模拟闭环；没有独立审查者或真人专家参与，不计 reviewed。
-- 仍缺：成本中心主数据字段级有效期和组织配置约束、成本要素类别及日常分配/自动规则、通用凭证行为、表字段/键/API/CDS 和权限。Central Finance 对成本要素与总账账户的说明仅限其映射与初始加载场景；迁移范围/迁移源结构不外推为普通应用模型。
-- FI-07 普通库存采购完整借贷、税务与自动科目边界保持开放；SAP 未连接，无实机测试。
-- 批次 A reviewed/owner accepted 计数不变：**8/50、0/50**；全库正式接受 **3/99**。文章、闭环与证据登记分别见 [CO-02 正文](knowledge/CO/02-functions/cost-center-elements.md)、[CO-02 审查](reviews/work/2026-11-27-m4-co02-three-role-review.md)、[财务证据登记](plans/evidence-finance-m3.md)。
-- 本节提交前实时检查 PR #21：状态 open、未合并、目标 main；工作分支 careeros-v04-m4-batch1-20261126；当时工作分支 HEAD 为 488c888bcbaa8c223f60d175126861ffdeafd983。该值是本节提交前的 HEAD。
-- 工作线 5 下一项：CO-03《内部订单和费用归集》，按其准入路径和证据登记开始；本次没有预载 CO-03 完整研究资料。
-
-
-## 工作线 3 进度追记（2026-11-27，QM-04）
-
-- **QM-04《检验结果与使用决策》**已按准入路径建立证据受限文章，路径为 knowledge/QM/02-functions/results-usage-decision.md，状态 drafting。固定版 SAP Help 支持工作清单记录结果/作使用决策；在 planned samples 页面语境中，UD 有授权、批次释放、结果/特性/样本完成和无阻断状态等前提；库存相关批次在存在未过账数量时可于 UD 前、期间或之后过账，并区分特定代码的自动过账与周期作业自动 UD。
-- Work 角色视角记录见 reviews/work/2026-11-27-m4-workline-3-qm04-review.md：普通读者 5、资深 SAP 配置顾问 5、普通 SAP 开发人员 5，共 15 个同上下文模拟闭环；独立角色审查为 0，不代表真人专家或独立代理复核。
-- 文章仍为 drafting。一般结果录入字段/缺陷处理、自动 UD 完整资格、UD 撤销、移动类型、库存估价与 FI/CO 影响、具体角色/权限映射仍未闭合。EWM 不用于推导普通 IM 行为；PROCESS-06 正文在当前分支不存在。SAP 系统未连接、实机测试为 0。
-- QM-04 不改变批次 A **8/50 reviewed、0/50 owner accepted** 或全库正式接受 **3/99**；本次角色模拟不计正式 reviewed。
-- 工作线 3 下一篇：**QM-05《质量库存与采购生产集成》**，路径 knowledge/QM/02-functions/quality-stock-integration.md。按准入“暂缓核心”处理，逐篇读取固定版来源；特别避免用 EWM 例子代替一般 IM 库存与财务证据。
-
-## 工作线 2 进度追记（2026-11-27，PP-06）
-
-- **PP-06《生产发料、收货与成本》**正文与 Work 审查记录已提交至当前 PR，路径分别为 `knowledge/PP/02-functions/production-goods-cost.md` 与 `reviews/work/2026-11-27-m4-workline-2-pp06-three-role-review.md`；文章状态 `drafting`。
-- 三个角色视角各 5 个闭环，共 15 个同一 Work 上下文内的模拟循环，不是独立审查者或真人专家复核。文章及审核记录明确披露此限制，不计入正式 role-reviewed 数。
+- PP-07 的闭环不计入批次 A reviewed 数；正式进度仍为 **8/50 reviewed、0/50 owner accepted**…5332 tokens truncated…环，共 15 个同一 Work 上下文内的模拟循环，不是独立审查者或真人专家复核。文章及审核记录明确披露此限制，不计入正式 role-reviewed 数。
 - 正文的直接产品依据限于 SAP S/4HANA 2021 SPS10 FSD 动态链接实际读取快照（文档版本 11.0，2026-07-22），并引用固定 2021.000 BJ5 生产订单对象页的已记录货物移动显示范围。发料/收货数量方向和少量成本对象概览已限缩呈现。
 - 库存估价和实际金额、退料/冲销触发、差异/WIP/结算算法、FI/CO 科目与凭证关系、字段/API/权限、EWM/MES 集成仍未闭合；CO-04 正文在当前分支不存在。SAP 系统未连接，实机测试 0。
 - 工作线 2 已有 8 篇正文（SD-06、SD-07、PP-01～PP-06），全部 drafting；累计模拟闭环 120（每篇各角色 5），本线正式独立 role-reviewed 为 0/8。批次 A 仍为 **8/50 reviewed、0/50 owner accepted**；全库正式接受为 **3/99**。
@@ -328,12 +235,12 @@
 - PP-07 的逐事务码目标版直接证据及权限/显示修改边界仍不全；PP-08/09 的配置与对象模型目标范围仍有核心缺口。QM-01～05 分别保留各自控制矩阵中的组织/触发、检验规划、结果/UD、一般 IM 库存及财务缺口；EWM 场景未推广到普通 IM。SAP 系统未连接，实机测试为 0。
 - QM-04 正文提交 9522cb9c7b2bf00edd5efb897f92a7b1793d535a，审查记录提交 f43b8f14315f6bced7661e52d20566bb46ca0115。
 - QM-05 正文提交 2a1f7d9565915eeaf4689cb20eb8817d6c15de25，审查记录提交 6a6f58c9ba90de59e0c062544054a80a20fd613a。
-- 本工作线不改变批次 A **8/50 reviewed、0/50 owner accepted**；全库正式接受仍为 **3/99**。PR #21 保持开放、未合并。
+- 本工作线不改变批次 A **8/50 reviewed、0/50 owner accepted**；全库正式接受仍为 **3/99**。该历史检查点记于 PR #21 合并前；PR #21 已于 2026-11-27 合并到 main（c026b3862c9a083c95cffb096f93e141276cfba5）。
 - 本工作线分配范围已完成；本线内没有下一篇。后续文章须由协调者另行分配。
 
 ## M4 工作线 5 更新：CO-03（2026-11-27）
 
-- 提交前实时复核 PR #21：open、未合并、base main；工作分支 careeros-v04-m4-batch1-20261126，本次 HANDOFF 更新前 HEAD 为 d6f274693efd0a47d4ac9c78ed2b05886140e234。PR 不合并。
+- 本条记录是 PR #21 合并前写入的历史进度；PR #21 当前已于 2026-11-27 合并到 main（c026b3862c9a083c95cffb096f93e141276cfba5）；工作分支 careeros-v04-m4-batch1-20261126，本次 HANDOFF 更新前 HEAD 为 d6f274693efd0a47d4ac9c78ed2b05886140e234。PR 不合并。
 - CO-03《内部订单和费用归集》正文：[knowledge/CO/02-functions/internal-orders.md](knowledge/CO/02-functions/internal-orders.md)，状态 drafting；同上下文角色视角闭环为普通读者 5、资深配置顾问 5、普通 SAP 开发人员 5。没有独立角色审查、SAP 实机测试或客户权限检查，不计入 8/50 reviewed。
 - 目标版证据范围：FSD v9.0/SP08 支持成本核算主数据与期间计划/实际报告；2021.002 迁移对象给出迁移语境的定义；SAP Learning 未锁发行版，仅作概念说明；2021.001 Central Finance 仅限中心结算状态检查。普通订单真实/统计规则、归集、预算、结算接收方、权限和数据模型仍有缺口。没有推导 FI-07 普通库存借贷、税或自动科目。
 - 审查记录：[reviews/work/2026-11-27-m4-co03-three-role-review.md](reviews/work/2026-11-27-m4-co03-three-role-review.md)。证据记录：[plans/evidence-finance-m3.md](plans/evidence-finance-m3.md)。两批执行计划已同步。
@@ -348,11 +255,11 @@
 - 正文按固定 SAP S/4HANA 2021《Simplification List》§36.8 限于状态表/对应对象、VBFA 简化、单据类别及冗余索引变更；明确其 system conversion 语境。固定 2021.000 What's New 中的 API_SALES_ORDER_SIMULATION_SRV 仅作为销售订单模拟 API 的窄范围例子。动态 FSD 只按实际读取 SPS10 快照标注，用于开票可过账至 Financial Accounting 的高层说明。
 - 完整 VBFA/后续单据字段、主键、关联基数、组织映射、FI 凭证关系、released API/CDS 合同和权限仍未闭合；不提供生产 JOIN。M3 关联的 SD-03、SD-04 正文文件当前分支不存在。SAP 系统未连接、未执行实机测试。
 - 工作线 2 已完成分配的 8 篇正文（SD-06、SD-07、PP-01～PP-06）；全部 drafting，累计 120 个同上下文模拟闭环（每篇读者/顾问/开发者各 5），本线正式独立 role-reviewed 为 0/8。批次 A 正式 reviewed 仍 **8/50**、owner accepted **0/50**；全库正式接受仍 **3/99**。SAP 实机测试为 0。
-- 本次更新前已重新读取 PR #21：open、未合并、目标 `main`；基于工作分支 HEAD `7c36b5db4904e6a18e61c293a854ab2c8c4c38d6`。PR 不合并。本工作线范围已完成；本线下一篇为“无”，后续需另行分配。
+- 本条记录为 PR #21 合并前的历史进度；该 PR 当前已于 2026-11-27 合并到 `main`（c026b3862c9a083c95cffb096f93e141276cfba5）；基于工作分支 HEAD `7c36b5db4904e6a18e61c293a854ab2c8c4c38d6`。PR 不合并。本工作线范围已完成；本线下一篇为“无”，后续需另行分配。
 
 ## M4 工作线 5 更新：CO-04（2026-11-27）
 
-- 提交前实时复核 PR #21：open、未合并、base main；工作分支 careeros-v04-m4-batch1-20261126，本次 HANDOFF 更新前 HEAD 为 f74d9461fcd24461477da49100e1ebf2ccfb6a47。PR 不合并。
+- 本条记录是 PR #21 合并前写入的历史进度；PR #21 当前已于 2026-11-27 合并到 main（c026b3862c9a083c95cffb096f93e141276cfba5）。工作分支 careeros-v04-m4-batch1-20261126，本次 HANDOFF 更新前 HEAD 为 f74d9461fcd24461477da49100e1ebf2ccfb6a47。
 - CO-04《产品成本、生产差异与结算》文章：[knowledge/CO/02-functions/product-cost-variance-settlement.md](knowledge/CO/02-functions/product-cost-variance-settlement.md)，状态 drafting，路径遵循 M3 “暂缓核心”边界。SAP S/4HANA 2021 FSD v9.0/SP08 快照支持制造方式影响成本观察对象、生产订单成本向接收对象结算、重复制造按期间收集，以及特定 Kanban 场景的期末 WIP/差异能力；2021.000 Deferred Summarization 是独立技术功能。普通生产订单公式、状态条件和结算规则/接收方未闭合。
 - 角色视角记录：[reviews/work/2026-11-27-m4-co04-three-role-review.md](reviews/work/2026-11-27-m4-co04-three-role-review.md)：读者 5、配置顾问 5、开发者 5，同一 Work 上下文模拟；非独立审查，不计 8/50 reviewed。没有 SAP 实机、目标 FPS 或用户权限验证；无 FI-07 普通库存借贷/税/自动科目推导。
 - 证据台账：[plans/evidence-finance-m3.md](plans/evidence-finance-m3.md)；两批执行计划已同步。
@@ -458,23 +365,89 @@
 
 
 
-## 2026-12-02｜99 篇正文建设策略调整与实时基线
+## 工作线 1 检查点 3：SD-03（2026-11-27）
 
-- 执行顺序按所有者最新指令调整：先完成全部 99 篇正文，再统一进行多角色独立审查，最后做全库一致性检查和验收。
-- 不在本阶段新增逐篇角色审查或固定轮数辩论；既有有效审查证据继续保留。未复核文章不得标记 Role Reviewed，未获所有者明确批准不得标记 Owner Accepted。
-- 实时 main HEAD：`9a66c2ddbfc27ff80f8316b4026b69d5e61c3dfb`。该分支从此 HEAD 创建。
-- main 中 99 项清单对应 53 个知识正文 Markdown 文件；其中 FI-01～FI-03 有既有 Owner Accepted 证据，其余已存在正文需逐篇判断完整性，不能仅凭文件存在视为完整。
-- 批次 A 历史工作分支 `careeros-v04-m4-batch-a-closeout-20261127` HEAD `f03ea3d59ae43530a609c5ab3faace45866510b1`，与当前 main 已分叉（该分支相对 main 96 commits ahead、8 behind）；历史分支中存在文章正文与审查资料的实质增补。本分支不擅自合并其整体历史，将按具体文件比较并择需安全接续。
-- 历史分支 `careeros-v04-m4-batch1-20261126` HEAD `02c5ee4518aeb9f079ea81cf1b949a21608f7d19`，当前 main 已包含其主要历史成果；比较结果为该分支落后 main 9 commits。
-- PR #21 已合并，未合并的批次 B 文章正文仍未建设；不合并或删除任何历史 PR/分支。
-- AI-Workflow 固定 SHA `939ec44036d89cd91622ab96b938be9f02479026` 已读取生命周期、组队、门禁、里程碑及交接规范。其 README 的候选标签与 IdeaLab 接入文档的正式版标签不一致，沿用项目已批准锁定 SHA，不自行升级。
-- 当前阶段记录口径：99 项中 53 个正文文件存在，46 个文件缺失；正文完整度、作者自检、独立审查及 Owner Accepted 状态将逐篇按现存文章和证据重新核对。SAP 未连接；任何实机、配置、数据库、API 和权限结论均不得声称已验证。
+- 精确正文 blob：`dade5b834076bb588fc90b2cfc796d1efa43fdbb`，正文未修改。
+- 三个独立 AI reviewer-context 对当前精确正文各复核 5 个问题，15/15 PASS。顾问首轮 C2 FAIL 源于 PDF 文本提取未显示同节后半段；直接重读官方 FSD 后，确认 §2.13.2.1 明列 sales order、stock transport order 与 no reference 三种交货参照，顾问撤回 FAIL 并确认 PASS。
+- FSD 为动态 latest Version 11.0（2026-07-22），适用于 S/4HANA 2021 SPS10；不能外推为 2021 初始版或其他补丁的通用证据。
+- 一般部分交货、订单/交货取消或拒绝、普通 PGI 冲销和客户授权仍未闭合；4RQ 特殊 3PL 索引摘录不能支持这些一般规则。SD-03 保持 Draft，不计入正式 Role Reviewed。
+- 计数保持：批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。
+- 最新游标：W1 SD-04；W2 SD-06；W3 PP-07；W4 QM-06；W5 FI-11。
+- 未连接 SAP；未执行实机、配置、数据库、API 或权限测试。
 
 
-### 正文工作记录｜PROCESS-01（2026-12-02）
+## 工作线 1 检查点 4：SD-04（2026-11-27）
 
-- 正文已写入 `business-processes/P2P/purchase-to-pay.md`，首次提交 `72c0b429b6d86821a87ebd51a0d57a131d5d69b8`，随后从该工作分支 GitHub 回读确认文件存在且含作者自检及 S/4HANA 2021 版本边界。
-- 覆盖 P2P 业务动因、角色、PR/PO/GR/发票/付款全流程、GR/IR、组织与数据模型、T-Code、配置影响、ABAP 粒度与 Join 风险、排查、合成案例、练习答案、面试问答和官方参考资料。
-- SAP 官方来源包括 S/4HANA 2021 Feature Scope Description §2.12/§2.12.5，以及 SAP Help 的 GR/IR 一般原理页面；动态 Help 页面未作为 2021 目标版具体 UI 或配置的依据。实际客户配置、字段键、released API 和权限仍需目标系统核查。
-- 状态：正文已建立并完成作者自检；**未进行独立角色审查**，不计 Role Reviewed；Owner Accepted 仍只计 FI-01～FI-03 的历史明确验收。
-- 分支累计：99 项清单中 54 个正文文件存在、45 个路径尚缺；文件存在不等于正文完整，仍需逐篇自检和后续全库审查。其余文章按清单继续推进。
+- SD-04 正文当前 blob `7d349641c104cffa49f375ec2b5107a5a9f5dda6`，未修改。既有三角色独立 AI reviewer-context 15/15 闭环逐项对照当前正文；本轮不把协调者复读当作新独立闭环。
+- 2021 固定版 SAP 官方资料搜索未得到可复读的通用定价条件、税、收入确认/FI 分录、实际 AR 关联、收款差异/银行资金或授权资料。固定版 Billing Due List CDS 页面直接打开无可读正文；通用 Pricing in Sales Documents 页面版本未核；2025 FPS01 及其他新版本结果排除。
+- M3 的核心目标仍超出当前可证范围，SD-04 继续 Draft。SD-03/FI-06 依赖仍 Draft；PROCESS-02 不在本分支。
+- 批次 A：9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。
+- 最新游标：W1 SD-05；W2 SD-06；W3 PP-07；W4 QM-06；W5 FI-11。
+- 未连接 SAP；未进行实机、配置、数据库、API、权限或资金测试。
+
+
+## 工作线 1 检查点 5：SD-05 与本线完成（2026-11-27）
+
+- SD-05 当前正文 blob `5604d5f31b6b2b78e40cd5304b87eb172e8fb6db`，未修改。既有三角色 AI reviewer-context 15/15 闭环已逐项核对；本轮协调者复读不计新增独立审查。
+- 固定 2021 GTS/Brazil 页面只在官方索引摘录中可读，直接打开无正文；SAP 静态 Simplification List v1.25 §49.8 可直接读取但仅支持特定迁移/特征值例码。没有通用订单/交货/开票入口、用途、字段、类别和权限的完整证据，文章继续 Draft。
+- W1 八篇完成逐篇核对：SD-01 Role Reviewed；MM-08～MM-10、SD-02～SD-05 共七篇 Draft。
+- 批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。
+- 游标：W1 已完成；W2 SD-06；W3 PP-07；W4 QM-06；W5 FI-11。
+- 未连接 SAP；无实机、配置、数据库、API、权限或事务测试。
+
+
+## 工作线 2 检查点 1：SD-06（2026-11-27）
+
+- SD-06 当前正文 blob `48293fd49ac07ad4ee42ad3ed9b4f48e59a3b1a8`，未修改。固定 2021.000 Help 两个页面的可见官方索引内容仅支持 Condition Purpose 和借项审批的限定示例；HTML direct open 不可读。2021 FPS01 静态 PDF p.96–97 直接支持订阅订单 PSFX 例子。
+- M3 readiness 为“限缩可写”；通用 IMG 节点、业务分支和客户系统只读授权路径仍缺。既有 15 项角色循环来自同一 Work 上下文，不能计正式 Role Reviewed。SD-06 保持 Draft。
+- M3 控制矩阵经重新核对，没有 SD-01～07 或 PP-01～09 的独立 ID 行；这是 M3 文件结构缺口，本轮不更改已验收文件，逐篇准入按 triage/detail-logistics 继续执行。
+- 批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。
+- 游标：W1 已完成；W2 SD-07；W3 PP-07；W4 QM-06；W5 FI-11。
+- 未连接 SAP；未进行 IMG、事务码、配置、权限或系统测试。
+
+
+## 工作线 2 检查点 2：SD-07（2026-11-27）
+
+- SD-07 正文当前 blob `7a00a76187960d5279c8052071731bc9742efb7a`；正文和证据台账已补入 SAP 固定 2021 Simplification List §36.9 的早期 VBFA/STUFE 历史范围。新增表述区分系统转换目标版与新安装起始/曾经版，并逐项列出官方清单的重建历史路径；明确不推断 2021 一般系统现况或要求普遍重建。
+- 原 15 个 Work 同上下文角色模拟仍不能计独立审查。读者、顾问、开发三个独立 AI reviewer-context 各完成 5 个质询，作者答复/修订后由原角色复核，均 5/5 PASS；记录见 [SD-07 审查记录](reviews/work/2026-11-27-m4-workline-2-sd07-three-role-review.md)。这不是真人 SAP 专家意见或实机验证。
+- SAP Help 的 S3 页面直开 0 行，正文仅把官方固定版检索索引作为有限模拟 API 线索；动态 FSD 仅为当前 SPS10 高层开票范围。SD-07 所需的完整 VBFA/后续单据字段、键、基数、组织约束、SD-FI 字段级关系、released API/CDS 和权限证据仍未闭合，继续 Draft。
+- M3 依赖 SD-03、SD-04、FI-11 均为 Draft。批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99 Owner Accepted；批次 B 0/46 未开始。
+- 最新游标：W1 已完成；W2 PP-03；W3 PP-07；W4 QM-06；W5 FI-11。PR #21 已合并且不再追加；新 PR 尚未创建，不合并。
+- 未连接 SAP；未执行 SE16、数据库、ABAP、API、配置或权限测试。
+
+
+## 工作线 3 检查点：PP-07（2026-11-27）
+
+- 最终正文 [PP-07《PP 常用事务码导航》](knowledge/PP/03-tcodes/transaction-index.md) blob `5695c3b0c499707e877474a2c5a2842998b0da40`；正文、M3 补证、审查记录、审计、执行计划与 README 已更新并提交到本收尾分支。
+- 固定版 CS03 Help 正文本轮 canonical HTML 直开为 0 行，只能按 SAP 官方检索索引摘要保留有限显示、输入与结果线索，且限 Retail / Fashion and Vertical Business。CA03、MD04、CO03 KBA 预览只提供特定场景或名称线索；不支持完整任务步骤、输入/输出、角色权限或只读保证。Routing、MRP、生产订单逐码导航及权限仍缺充分固定版直接证据。
+- 配置顾问在首轮指出“CS03 固定版 Help 逐步说明”归因过强；作者改为明确索引摘要和不可读正文边界。读者、配置顾问、开发者独立 AI reviewer-context 对最终正文各完成 5 项复核，15/15 PASS；该结果只通过表述边界检查，文章继续 Draft、不计 Role Reviewed。之前 15 项同 Work 模拟不计独立审查。
+- 依赖 PP-02～PP-06、PP-08 均存在但为 Draft，未用作已审查依赖。全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46 未开始。W1、W2 完成；W3 下一篇 PP-08；W4 QM-06；W5 FI-11。
+
+## 工作线 3 检查点：PP-08（2026-11-27）
+
+- 最终正文 [PP-08《生产计划配置查看》](knowledge/PP/04-configuration/production.md) blob `39203dad38372889c85a6f5253a8dade0dc2e1b5`；PP-08 继续 Draft。
+- 固定版直接证据仅支持 MARC-FHORI 字段、2021 FPS01 指定 action-handler 配置以及 Change Record 2021.000 官方索引摘录。Operations Guide PDF 实为动态 v11.0（2026-07-22）／SAP S/4HANA 2021 SPS10，只用于 `PPH_SETUP_MRPRECORDS` 的报表先决条件，不冒充冻结初版或通用 MRP 规则。M3 证据台账 p.623 错配已更正；p.617 也标为 Simplified Sourcing。
+- 首轮独立 reviewer-context 指出 Ops Guide 动态版本分类不清；作者修订文章章节、矩阵、来源清单和两份 M3 来源记录。读者、配置顾问、开发者三个独立 AI reviewer-context 对最终精确正文各完成 5 项复核，15/15 PASS。旧 15 个同 Work 角色模拟单独保留，不计独立审查；最终复核不表示 M3 核心门槛已满足。
+- 通用订单类型/排程/确认/MRP 参数/工厂配置和受权只读入口仍缺固定版直接证据；PP-01、PP-04、PP-05、PP-06 存在但均为 Draft，未作为已审查依赖。PP-08 不计 Role Reviewed 或 Owner Accepted。
+- 全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46 未开始。W1、W2 完成；W3 下一篇 PP-09；W4 QM-06；W5 FI-11。
+- 未连接 SAP；未执行配置、实机、数据库、API 或权限测试。PR #21 已合并，新 PR 尚未创建，待批次 A 收尾完成后创建并保持开放，不合并。
+
+## 最近工作包（工作线 3）：PP-09（2026-11-27）
+
+PP-09 精确正文 blob `df8768bef910bf09a87687d1c89630d80e78bd21` 经普通读者、资深 SAP 配置顾问和普通 SAP 开发人员三个独立 AI reviewer-context 各五项复核，15/15 仅通过证据边界与表述检查；不代表真人专家意见、M3 核心门禁关闭或系统验证，正文无需修改并继续 Draft。SAP S/4HANA 2021 固定资料支持简化 sourcing 的部分 BOM/routing/production version 关系、特定 EHS 选择条件和 MATDOC 兼容读取；SDK 记录支持特定确认 VDM entity 的逻辑键。一般生产对象物理键、外键、关联基数、运行时 API 元数据/发布/授权仍未闭合；PP-02、PP-03、PP-05 已存在但都为 Draft。PP-09 review 顶部的过期依赖句已改正。计数不变：全库 Owner Accepted 3/99；批次 A Role Reviewed 9/50、Draft 41/50、Owner Accepted 0/50；批次 B 0/46 未开始。W1、W2 已完成；W3 下一篇 QM-01；W4 QM-06；W5 FI-11。PR #21 已合并，新 PR 尚未创建。未连接 SAP，未做实机、数据库、API、配置或权限测试。
+
+## 工作线 3 收尾检查点｜QM-01（2026-11-27）
+
+QM-01 最终正文 blob `4519e14b896f0aa3cd71af53e74cb378654cd4d4`。三个独立 AI reviewer-context（普通读者、资深 SAP 配置顾问、普通 SAP 开发人员）各针对最终正文完成 5 项有效质询—证据答复—修订判断—原角色复核，15/15 仅代表边界检查通过；文章继续 Draft，不计 Role Reviewed。2021.000 Manage Inspection Lots 官方索引摘要支持 QM-IM、四个 scope item 和 worklist 结果/使用决策；Customizing Structure 仅支持 Reference IMG 结构变化；Business Events for Inspection Plans 仅涉及检验计划 CRUD，不能证明检验批创建触发。相关 canonical Help 页面本轮直开均为 0 行。FSD latest 搜索索引显示 v9.0（2025-07-23），直开为 v11.0（2026-07-22），属动态版本差异，不作为固定版证据。质量组织/岗位映射、检验批触发、设置、权限、客户系统启用状态及库存/财务后果仍未核。MM-01 已 reviewed 但仅覆盖采购组织，PP-01 为 Draft，PROCESS-06 未在批次 A；依赖不能补足缺口。全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46。W3 下一篇 QM-02；W4 QM-06；W5 FI-11。PR #21 已合并，新 PR 尚未创建。未连接 SAP，未执行实机、配置、数据库、API 或权限测试。
+
+## 工作线 3 收尾检查点｜QM-02（2026-11-27）
+
+QM-02 最终正文 blob `53b91de8ccaebf5b69c1a7519e60b023555ee874` 经三个独立 AI reviewer-context（普通读者、资深 SAP 配置顾问、普通 SAP 开发人员）各完成 5 项有效质询—证据答复—修订判断—原角色复核，15/15 通过证据范围与可读性复核。旧的 15 项同 Work 模拟不计独立审查。顾问/开发者指出来源 05/类型 05 配对、手工建批多类型选择规则缺少留存的固定版逐项证据，已从正文确切事实中移除并标为待核；检验目录类型 3 的自动过账例已加限定；来源清单同步缩窄。SAP Help 固定页面本轮直开不可访问，同名动态 2025 页面未作为 2021 证据。M3 核心的完整 skip inspection/跳批/不建批条件、一般 QIR、EWM 与普通 IM 差异、库存估价/FI 凭证、客户设置与权限未闭合，QM-02 继续 Draft、不计 Role Reviewed。依赖 QM-01 为 Draft、MM-02 为 Role Reviewed；依赖不替代核心证据。计数保持：全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46。W3 下一篇 QM-03；W4 QM-06；W5 FI-11。PR #21 已合并，新 PR 尚未创建；未连接 SAP 或执行实机、配置、数据库、API、库存/财务及权限测试。
+
+## 工作线 3 收尾检查点｜QM-03（2026-11-27）
+
+已逐篇核对 QM-03 正文、M3 控制矩阵/准入、目标版来源、旧审查记录及 QM-01/QM-02 依赖状态。原 15 项同一 Work 上下文角色模拟不计独立审查；三个独立 AI reviewer-context 对最终正文 blob `eba555f35a4f9eca54e58d040634cc48acb16132` 各完成 5 项质询—证据答复—修订判断—原角色复核（15/15 范围与表述检查通过）。SAP S/4HANA 2021 FPS01 What's New §4.3.1 PDF 本轮直接打开，支持 Manage Inspection Plans worklist 按材料筛选及其 FPS01 范围；version=2021.000 Business Events 官方搜索结果显示计划 create/update/delete 事件，但固定 HTML 打开为 0 行，按搜索结果归因。未锁版本 Help 与动态 FSD v11.0/SPS10 排除在固定版正面证据外。添加的塑料外壳裂纹练习是虚构概念例子，不是 SAP 特性字段、抽样参数或算法。计划/工序/特性关系、计划与工厂/用途/有效期/批量选择、特性字段、抽样过程/计算、无计划/多计划处理及客户权限仍未闭合，故 QM-03 继续 Draft、不计 Role Reviewed。QM-01 与 QM-02 均为 Draft，依赖不能替代目标证据。全库 Owner Accepted 3/99；批次 A 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；批次 B 0/46。W3 下一篇 QM-04；W4 QM-06；W5 FI-11。PR #21 已合并，新 PR 尚未创建。未连接 SAP，未做实机、配置、数据库、API 或权限测试。
+
+## 工作线 3 收尾检查点｜QM-04（2026-11-27）
+
+QM-04 正文 blob `3227bc617f569998a528b9bf7f7efc5abcff3d33`。读者、资深配置顾问、开发人员三个独立 AI reviewer-context 各完成 5 项最终正文复核（15/15）；原先的 15 个同 Work 角色模拟仍不计独立审查。作者本轮直接尝试打开固定版 Manage Inspection Lots / Usage Decision / Stock Postings 链接，分别返回 0 行、不可访问、不可访问。带 version=2021.000 的 Manage Inspection Lots 官方检索结果显示工作清单可记录结果并作 UD；只按版本化链接下的官方索引摘要保留，不称直接复读正文。Usage Decision 的当前未锁版结果无可核验固定版本标签；Stock Postings 当前结果为 2025 FPS01，均排除在 2021 肯定规则外。文章已移除无法复读的 UD 前提、处理方式、库存目标/时点和类型 3 自动过账规则，继续 Draft。M3 缺口：结果/缺陷细节、UD 条件与自动化、库存过账与撤销、财务影响、权限和 EWM/普通 IM 边界。QM-02/QM-03 仍 Draft；PROCESS-06 属批次 B、尚无正文。批次 A 仍 9/50 Role Reviewed、41/50 Draft、0/50 Owner Accepted；全库 3/99；批次 B 0/46。W3 下一篇 QM-05；W4 QM-06；W5 FI-11。PR #21 已合并；新 PR 尚未创建。未连接 SAP，未做实机、配置、数据库、API 或权限测试。
