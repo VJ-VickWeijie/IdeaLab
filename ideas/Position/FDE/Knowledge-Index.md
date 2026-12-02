@@ -165,7 +165,7 @@
 | SAP-12 | [财务数据边界](knowledge/SAP/SAP-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-13 | [SAP权限与审计](knowledge/SAP/SAP-13.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-14 | [SAP Agent只读架构](knowledge/SAP/SAP-14.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-15 | SAP综合演练 | Planned |
+| SAP-15 | [SAP综合演练](knowledge/SAP/SAP-15.md) | Draft（完整正文初稿，待集中独立审查） |
 
 ## 项目管理与交付
 
