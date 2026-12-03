@@ -1,8 +1,18 @@
+## 最新权威状态｜第二阶段前十二组复验完成（2026-12-03）
+
+- 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从当时 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
+- 正文140/140；独立审查89/140，待审51篇；Owner Accepted 0/140。已审文章仍为 Draft。
+- 最近一组 OPS-09～12、INT-01～04：INT-04 的 401 challenge Minor 与 INT-01～04 的过时状态句 Suggestion 已修订；INT-04 练习闭环补充项也已由技术/交付复验通过；其他文章无待修订问题。逐篇证据见 `reviews/stage2/OPS-09-12_INT-01-04-independent-review.md`。
+- 下一包按索引顺序为 INT-05～12（8篇）。完成全部模块审查、修订和复验后再做全库一致性检查。
+- 约束：仅用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
+
+---
+
 ## 最新权威状态｜第二阶段前十一组复验完成（2026-12-03）
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从当时 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
-- 正文140/140；独立审查81/140，待审59篇；Owner Accepted 0/140。已审文章仍为 Draft。
-- 最近一组 OPS-01～08：OPS-03 的 Minor 已修订并经技术/交付角色复验通过；其他 7 篇通过且无需修订。示例未实际运行。逐篇证据见 `reviews/stage2/OPS-01-08-independent-review.md`。
+- 正文140/140；独立审查89/140，待审51篇；Owner Accepted 0/140。已审文章仍为 Draft。
+- 最近一组 OPS-09～12、INT-01～04：INT-04 的 401 challenge Minor 及 INT-01～04 的过时状态句 Suggestion 已修订复验；其他文章通过。逐篇证据见 `reviews/stage2/OPS-09-12_INT-01-04-independent-review.md`。
 - 下一包按索引顺序为 OPS-09～12、INT-01～04（8篇）。完成全部模块审查、修订和复验后再做全库一致性检查。
 - 约束：仅用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
 
