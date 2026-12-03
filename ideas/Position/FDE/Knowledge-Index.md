@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成127/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、INT-01～12，含修订与复验或审查通过），尚待独立审查13篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成137/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～12，含修订与复验或审查通过），尚待独立审查3篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -171,16 +171,16 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| DEL-01 | [项目章程](knowledge/DEL/DEL-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-02 | [PoC设计](knowledge/DEL/DEL-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-03 | [MVP范围](knowledge/DEL/DEL-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-04 | [架构决策记录](knowledge/DEL/DEL-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-05 | [风险登记](knowledge/DEL/DEL-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-06 | [UAT](knowledge/DEL/DEL-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-07 | [上线与回滚](knowledge/DEL/DEL-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-08 | [培训与移交](knowledge/DEL/DEL-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-09 | [运营与SLA](knowledge/DEL/DEL-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| DEL-10 | [复盘与产品反馈](knowledge/DEL/DEL-10.md) | Draft（完整正文初稿，待集中独立审查） |
+| DEL-01 | [项目章程](knowledge/DEL/DEL-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-02 | [PoC设计](knowledge/DEL/DEL-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-03 | [MVP范围](knowledge/DEL/DEL-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-04 | [架构决策记录](knowledge/DEL/DEL-04.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-05 | [风险登记](knowledge/DEL/DEL-05.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-06 | [UAT](knowledge/DEL/DEL-06.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-07 | [上线与回滚](knowledge/DEL/DEL-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-08 | [培训与移交](knowledge/DEL/DEL-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-09 | [运营与SLA](knowledge/DEL/DEL-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
+| DEL-10 | [复盘与产品反馈](knowledge/DEL/DEL-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/DEL-01-10-independent-review.md） |
 
 ## 面试知识库
 
