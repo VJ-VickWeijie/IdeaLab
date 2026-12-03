@@ -90,7 +90,7 @@ S/4HANA On-Premise、Private Cloud 与 Public Cloud 的扩展和集成选择并�
 
 ## 自检与验收标准
 
-本文按语义、数据模型、接口契约、部署治理拆分兼容性；案例和练习未依赖真实系统数据。作者未运行任何接口或系统迁移测试，独立审查尚未开始。验收者应能把接口迁移风险转成资产清单、官方核验任务、覆盖异常的测试以及可执行的切换/回退条件。
+本文按语义、数据模型、接口契约、部署治理拆分兼容性；案例和练习未依赖真实系统数据。作者未运行任何接口或系统迁移测试，验收者应能把接口迁移风险转成资产清单、官方核验任务、覆盖异常的测试以及可执行的切换/回退条件。
 
 ## 参考资料
 
@@ -98,4 +98,4 @@ S/4HANA On-Premise、Private Cloud 与 Public Cloud 的扩展和集成选择并�
 2. SAP Help Portal, [Customer/Vendor Integration](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/e3dc5400c1cc41d1bc0ae0e7fd9aa5a2/88888e7ec620464aa9531333c40ae71a.html)。
 3. SAP Help Portal, [APIs for Business Partner](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/44e06f22436c43e582db6ccd5250e29b/9fca825858239244e10000000a4450e5.html)。
 4. SAP Help Portal, [Functions of SAP Readiness Check for SAP S/4HANA Upgrades — Interface Analysis](https://help.sap.com/docs/SAP_READINESS_CHECK/a281af437b3e4ef4a187c7f35a9093e9/69463edf26e44ba8a99e16c0c0e27100.html)。
-5. SAP Help Portal, [Simplification List for SAP S/4HANA 2021](https://help.sap.com/doc/f2591a6901344c97a5e2029cc8f3703e/2021/en-US/SIMPL_OP2021.pdf)。
+5. SAP Help Portal, [Simplification List for SAP S/4HANA 2025](https://help.sap.com/doc/0df2ffddebab40cf9338488b2f18dc41/2025.latest/en-US/SIMPL_OP2025.pdf)。实际迁移须使用目标版本的 Simplification Item Catalog / SAP Readiness Check；此链接仅代表 S/4HANA 2025。
