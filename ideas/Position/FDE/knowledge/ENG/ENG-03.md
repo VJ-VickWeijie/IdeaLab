@@ -219,18 +219,20 @@ totals = {}
 
 for row in rows:
     key = (row["material"], row["plant"])
+    plant = row["plant"]
     if key in seen:
         duplicates.add(key)
+        totals[plant] = None  # 该工厂总量受冲突影响，先标为未决
         continue
 
     seen.add(key)
     index[key] = row
 
-    plant = row["plant"]
-    totals[plant] = totals.get(plant, 0) + row["stock"]
+    if totals.get(plant) is not None:
+        totals[plant] = totals.get(plant, 0) + row["stock"]
 
 print(sorted(duplicates))  # [('MAT-1', '0010')]
-print(totals)              # {'0010': 7}
+print(totals)              # {'0010': None：须先裁定重复记录}
 ```
 
 此答案发现重复组合后保留第一条记录，没有把第二条库存计入汇总。真实系统必须先确定两条是重复快照、分仓明细、不同批次，还是实际冲突。只有在“重复意味着同一物理记录”的定义得到确认后，才能选择覆盖、拒绝、合并或按时间戳取最新值。参考答案演示了检测，不替业务决定口径。
