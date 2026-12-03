@@ -1,12 +1,12 @@
-## 最新权威状态｜第二阶段19组复验完成（2026-12-03）
+## 最新权威状态｜第二阶段复验及全库一致性检查完成（2026-12-03）
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
 - 正文140/140；独立审查、修订与复验完成140/140，待审0篇；Owner Accepted 0/140。已审文章保持 Draft。
 - 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～15。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
-- 下一步执行全库一致性检查，模块审查工作已全部完成。
-- 最近完成 INT-13～15；更新 SAP Activate、NIST AI RMF 1.0 和 Digital Services Playbook 来源标注，补充 INT-15 两项作品集练习自检要点，清理3篇过时状态句。三篇均复验通过，未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/INT-13-15-independent-review.md`。
+- 全库一致性检查已完成，报告：`reviews/stage2/FDE-library-consistency-review.md`。索引正文路径140/140有效；19份分组报告覆盖140篇；发现并更正29篇正文旧阶段状态并由三类角色复核。481处来源URL去重325个，311个可直接或重定向读取，14个浏览工具未能直读，详见报告。
+- 最近完成 INT-13～15；更新 SAP Activate、NIST AI RMF 1.0 和 Digital Services Playbook 来源标注，补充 INT-15 两项作品集练习自检要点，清理3篇过时状态句。三篇均复验通过，未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/INT-13-15-independent-review.md`。INT审查记录笔误已修正。
 - 索引逐篇状态已核对：正文140、独立审查140、待审0、Owner Accepted 0。
-- 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
+- 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。下一步由项目所有者审阅一致性报告和逐篇证据，再决定验收及后续 PR。
 
 ---
 
