@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成12/140（FDE-01～06、BIZ-01～06，含修订与复验），尚待独立审查128篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成18/140（FDE-01～06、BIZ-01～12，含修订与复验），尚待独立审查122篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -23,12 +23,12 @@
 | BIZ-04 | [场景识别与筛选](knowledge/BIZ/BIZ-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
 | BIZ-05 | [业务规则与例外](knowledge/BIZ/BIZ-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
 | BIZ-06 | [数据可用性评估](knowledge/BIZ/BIZ-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
-| BIZ-07 | [利益相关者管理](knowledge/BIZ/BIZ-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-08 | [需求与验收条件](knowledge/BIZ/BIZ-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-10 | [变革与用户采纳](knowledge/BIZ/BIZ-10.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-11 | [管理层沟通](knowledge/BIZ/BIZ-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（完整正文初稿，待集中独立审查） |
+| BIZ-07 | [利益相关者管理](knowledge/BIZ/BIZ-07.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
+| BIZ-08 | [需求与验收条件](knowledge/BIZ/BIZ-08.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
+| BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
+| BIZ-10 | [变革与用户采纳](knowledge/BIZ/BIZ-10.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
+| BIZ-11 | [管理层沟通](knowledge/BIZ/BIZ-11.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
+| BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-07-12-independent-review.md） |
 
 ## Python与软件工程
 
