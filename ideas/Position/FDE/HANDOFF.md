@@ -1,6 +1,16 @@
 # FDE 交接记录
 
-## 最新权威状态｜第二阶段前两组复验完成（2026-12-03）
+## 最新权威状态｜第二阶段前三组复验完成（2026-12-03）
+
+- 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；当前 main HEAD `511db3fde0a204bb041f4308442078884616ed6e`。本阶段分支 `fde-kb-v1-stage2-review-20261203` 从该 SHA 建立，未创建 PR。
+- Knowledge-Index 正文140/140。FDE-01～06、BIZ-01～12共18篇已完成独立审查、修订和复验；独立审查18/140，待审122篇，Owner Accepted 0/140。所有文章仍为 Draft。
+- 最新组 BIZ-07～12 已关闭全部已知发现（3 Major、8 Minor、8 Suggestion；严重度分歧已保留），逐篇报告、修订 SHA 和复验证据见 `reviews/stage2/BIZ-07-12-independent-review.md`。
+- 下一组按索引顺序为 ENG-01～08，先完成独立审查，再修订和复验。全部模块结束后做全库一致性检查。
+- 约束：只用合成数据，不使用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
+
+---
+
+## 历史状态｜第二阶段前两组复验完成（2026-12-03）
 
 - 实时基线：PR #23 已合并，base 为 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；当前 main HEAD 为 `511db3fde0a204bb041f4308442078884616ed6e`。从该 main HEAD 建立本阶段分支 `fde-kb-v1-stage2-review-20261203`。本阶段尚未创建 PR。
 - Knowledge-Index 共140篇，正文140/140。前两组 FDE-01～06、BIZ-01～06 已完成独立审查、修订与复验；审查报告位于 `reviews/stage2/` 对应组文件。文章仍为 Draft，Owner Accepted 0/140。
