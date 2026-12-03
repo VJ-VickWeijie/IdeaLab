@@ -88,12 +88,17 @@ COUNT、SUM、MIN、MAX、AVG 汇总一组行。GROUP BY 定义分组粒度，HA
      WHERE material = :material
        AND plant = :plant
        AND available_qty >= 2;
-    -- 应用层读取受影响行数；必须核对是否恰好更新预期的 1 行及业务条件
-    -- 若影响行数或业务条件不符：ROLLBACK 并报告冲突，停止后续提交
-    -- 只有检查通过时才 COMMIT
-    COMMIT;
+    -- 应用层读取受影响行数，并检查业务条件。
+    -- 到此结束 SQL 示意；COMMIT/ROLLBACK 由应用按检查结果分支执行。
 
-受影响行数通常由驱动/应用代码读取，具体 API 随数据库驱动变化。示例中的失败分支是：条件不满足或影响行数不符合预期时不执行 COMMIT，而应 ROLLBACK 并按业务契约报告冲突。此示例只说明事务边界，不是 SAP 库存过账方案。许多系统有 autocommit；驱动的显式事务和连接池行为按产品文档处理。
+应用控制流伪代码（不是可直接执行的 SQL 脚本）：
+    if affected_rows == 1 and business_conditions_pass:
+        commit()
+    else:
+        rollback()
+        report_conflict()
+
+受影响行数通常由驱动/应用代码读取，具体 API 随数据库驱动变化。只有影响行数符合预期且业务条件通过时才提交；否则回滚并按业务契约报告冲突。此示例只说明事务边界，不是 SAP 库存过账方案。许多系统有 autocommit；驱动的显式事务和连接池行为按产品文档处理。
 
 事务应短小，不要持锁等待用户、模型或外部 API。数据库回滚不能撤销已发送的邮件、SAP RFC、消息或模型请求；跨系统流程须有幂等、状态协调和必要的补偿机制。
 
