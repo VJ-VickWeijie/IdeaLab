@@ -24,7 +24,7 @@ MCP Server 不应相信模型传来的 user_id、email、role、tenant_id、工�
 
 远程 MCP Server 的授权常需与 OAuth 生态配合。授权服务器、客户端注册、动态发现、资源标识、scope、audience 和 redirect URI 必须按采用的 MCP 规范及 OAuth 安全最佳实践实现。
 
-- 验证 issuer、audience/resource、签名、有效期、scope 和必要的 client binding。
+- 按令牌格式与授权服务器约定验证：JWT 校验签名及必要声明；不透明令牌使用受支持的 introspection 或等效验证机制。无论格式如何，都核对适用的 issuer、audience/resource、有效期、scope 和必要的 client binding。
 - 使用 TLS；将 access/refresh tokens 存于受控密钥管理，不传入模型上下文、URL、Prompt 或普通日志。
 - 依据 least privilege 发放短期、最窄 scope 的 token；不同 Server/资源使用合适分隔。
 - 防止 redirect URI 混淆、开放重定向、CSRF、重放、token substitution 和混淆代理。
