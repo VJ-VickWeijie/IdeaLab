@@ -22,19 +22,19 @@ Python 运行环境涉及解释器版本、标准库、第三方发行包、操�
 
 项目根目录通常用 .venv 保存本地环境。创建命令：
 
-\`\`\`bash
+```bash
 # Windows
 py -m venv .venv
 
 # macOS / Linux
 python3 -m venv .venv
-\`\`\`
+```
 
 环境使用创建它的 Python 解释器版本。若 py 或 python3 命令不可用，应先确认已安装目标版本，并使用该系统提供的启动器或解释器路径。
 
 激活环境会调整当前 shell 的 PATH，让 python 与 pip 指向环境目录：
 
-\`\`\`bash
+```bash
 # Windows PowerShell
 .venv\\Scripts\\Activate.ps1
 
@@ -43,16 +43,16 @@ python3 -m venv .venv
 
 # macOS / Linux
 source .venv/bin/activate
-\`\`\`
+```
 
 可以用 deactivate 退出，或关闭终端。激活不是必需条件：自动化流程可直接调用虚拟环境内的解释器，减少对 shell 状态的依赖。
 
 验证解释器和 pip 路径：
 
-\`\`\`bash
+```bash
 python -c "import sys; print(sys.executable)"
 python -m pip --version
-\`\`\`
+```
 
 输出路径应指向项目 .venv。IDE 也要选择同一个解释器；只看终端提示符前的环境名称不足以确认路径正确。
 
@@ -60,11 +60,11 @@ python -m pip --version
 
 使用 python -m pip 比单独运行 pip 更明确，因为它会调用当前 python 对应的 pip，降低包装到另一个解释器环境的风险。
 
-\`\`\`bash
+```bash
 python -m pip install requests
 python -m pip show requests
 python -m pip list
-\`\`\`
+```
 
 安装前确认 python -m pip --version 输出路径属于目标环境。Windows 启动器也支持 py -m pip，但要确认选择的版本与创建环境时一致。
 
@@ -76,23 +76,23 @@ python -m pip list
 
 requirements.txt 可用于通过 pip install -r requirements.txt 批量安装，也常用于保存一组明确版本。它不是 pip 自动发现项目依赖的文件。现代项目常在 pyproject.toml 等项目元数据中声明构建和运行依赖。
 
-\`\`\`text
-# 示例版本仅用于说明格式，真实版本需按项目和安全政策选择
-requests==2.32.3
+```text
+# 示例版本截至 2026-12-03 用于说明格式；目标项目须按组织批准版本和最新安全公告选择
+requests==2.34.2
 pydantic>=2.7,<3
-\`\`\`
+```
 
 固定版本有助于复现已知包集合，但不能保证所有操作系统完全一致，也不代表依赖已通过安全或兼容性审核。范围约束则给解析器留下更新空间，仍须在目标环境验证。
 
 ### pip freeze
 
-python -m pip freeze 输出当前环境已安装的包及版本，可作为环境快照的起点：
+python -m pip freeze 输出当前环境已安装的包及版本，可作为环境快照的起点。以下文件名只是快照示例，不是解析器生成的 lockfile；实际依赖须按组织批准版本和安全公告核对：
 
-\`\`\`bash
+```bash
 python -m pip freeze
-python -m pip freeze > requirements-lock.txt
-python -m pip install -r requirements-lock.txt
-\`\`\`
+python -m pip freeze > requirements-snapshot.txt
+python -m pip install -r requirements-snapshot.txt
+```
 
 快照可能包含开发工具、传递依赖及手动安装但项目不用的包。它不是安全审计，也不包括 Python 版本、操作系统依赖、私有包源凭据或完整构建说明。不要不经审阅就把 freeze 输出当成精简直接依赖清单。
 
@@ -104,9 +104,9 @@ pyproject.toml 常用于项目元数据、构建配置和依赖声明；锁文�
 
 新成员应按项目说明，在干净环境建立 venv 并安装声明的依赖。pip check 可检查已安装包之间声明的依赖冲突：
 
-\`\`\`bash
+```bash
 python -m pip check
-\`\`\`
+```
 
 该命令不检查业务逻辑、漏洞状态、应用运行路径或所有操作系统兼容性。升级重要依赖时，应查看迁移说明，在隔离分支或测试环境验证，再更新依赖声明和锁定结果。不要在生产机器试探性升级。
 
@@ -124,11 +124,11 @@ python -m pip check
 
 虚拟环境通常包含机器相关路径且体积较大，不应提交到 Git。把 .venv 和缓存目录加入 .gitignore：
 
-\`\`\`gitignore
+```gitignore
 .venv/
 __pycache__/
 *.py[cod]
-\`\`\`
+```
 
 应提交依赖声明、团队要求的锁文件、安装说明和 Python 版本要求；不要提交虚拟环境目录、访问令牌、私有源密码、用户目录路径或机器特有配置。
 
