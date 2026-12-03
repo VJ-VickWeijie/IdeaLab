@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成49/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～06，含修订与复验），尚待独立审查91篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成57/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～06，含修订与复验或审查通过），尚待独立审查83篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -75,19 +75,19 @@
 | CTX-04 | [上下文组装](knowledge/CTX/CTX-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
 | CTX-05 | [记忆与摘要](knowledge/CTX/CTX-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
 | CTX-06 | [输出约束](knowledge/CTX/CTX-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
-| CTX-07 | [提示注入防御](knowledge/CTX/CTX-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-08 | [Prompt版本与实验](knowledge/CTX/CTX-08.md) | Draft（完整正文初稿，待集中独立审查） |
+| CTX-07 | [提示注入防御](knowledge/CTX/CTX-07.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| CTX-08 | [Prompt版本与实验](knowledge/CTX/CTX-08.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
 
 ## RAG知识库
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| RAG-01 | [RAG架构](knowledge/RAG/RAG-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-02 | [文档解析](knowledge/RAG/RAG-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-03 | [Chunking](knowledge/RAG/RAG-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-04 | [Embedding](knowledge/RAG/RAG-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-05 | [向量检索](knowledge/RAG/RAG-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-06 | [关键词与混合检索](knowledge/RAG/RAG-06.md) | Draft（完整正文初稿，待集中独立审查） |
+| RAG-01 | [RAG架构](knowledge/RAG/RAG-01.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| RAG-02 | [文档解析](knowledge/RAG/RAG-02.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| RAG-03 | [Chunking](knowledge/RAG/RAG-03.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| RAG-04 | [Embedding](knowledge/RAG/RAG-04.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| RAG-05 | [向量检索](knowledge/RAG/RAG-05.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
+| RAG-06 | [关键词与混合检索](knowledge/RAG/RAG-06.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
 | RAG-07 | [Reranking](knowledge/RAG/RAG-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | RAG-08 | [元数据与权限](knowledge/RAG/RAG-08.md) | Draft（完整正文初稿，待集中独立审查） |
 | RAG-09 | [引用与拒答](knowledge/RAG/RAG-09.md) | Draft（完整正文初稿，待集中独立审查） |
