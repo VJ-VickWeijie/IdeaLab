@@ -56,6 +56,9 @@
 **练习：** 用三分钟向老板解释“RAG召回不足”。  
 **参考答案：** “部分当前有效的制度没有出现在系统候选资料中，因此用户可能拿不到证据。当前功能限定只读，并要求引用；我们尚未达到扩大范围的门槛。下一步检查文档解析与检索，使用固定评测集复测；若仍漏掉关键制度，继续保留原人工流程。需要管理层指定制度所有者确认有效版本。”技术指标和根因细节放在附录。
 
+**练习：** 把上述口头说明改写成一页决策材料，包含决策请求、待验证基线、至少一个非 AI 备选、成本/风险、验收和责任人；为“召回不足”“权限未批”“依赖故障”设客观红/黄/绿判据及升级路径。  
+**参考答案要点：** 请求指定制度所有者并批准固定评测；待验证指标包括关键文档召回和引用有效率，未测时标“待测”；非 AI 方案是制度目录/人工检索；当前只读，权限未批为红色阻断，召回略低但无严重漏项可黄灯继续受限评估，达到预设门槛且责任人/运营接管确认后才绿灯建议扩围；依赖故障按人工流程降级。成本和阈值须标明估算及责任人，不虚构数据。
+
 ## 验收标准
 
 准备一页材料，明确决策请求、现状证据、备选、成本/风险、验收和责任人；能在三分钟内口头表达；区分事实、假设与目标；对未验证问题不编造答案；风险状态有客观门槛和升级路径。
@@ -63,7 +66,7 @@
 ## 参考资料
 
 - Project Management Institute：https://www.pmi.org/
-- UK Government, Project Delivery Functional Standard：https://www.gov.uk/government/publications/project-delivery-functional-standard
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- UK Government Project Delivery Functional Standard GovS 002, Version 2.1（2025-09-17）：https://www.gov.uk/government/publications/project-delivery-functional-standard
+- NIST AI Risk Management Framework (AI RMF) 1.0（2023；截至2026-12-03官方页面说明正在修订）：https://www.nist.gov/itl/ai-risk-management-framework
 
 不同组织的审批和汇报模板可能不同，应遵循项目治理要求。本文示例不代表真实经营结果。
