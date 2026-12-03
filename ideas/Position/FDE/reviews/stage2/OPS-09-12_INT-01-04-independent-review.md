@@ -115,7 +115,7 @@
 ### INT-04｜HTTP 401 challenge
 
 - 修订提交：`efa77ea594e539a8b6883be1074595efcedd3e9c`
-- 最终文章 blob SHA：`8175d7553be9824a2d73b3a410f46211a9dab4a4`
+- 首次修订后中间 blob SHA：`8175d7553be9824a2d73b3a410f46211a9dab4a4`（随后补充练习后更新为最终 blob）
 - 变更：HTTP/REST 主题补充 401 响应须包含适用于目标资源的 WWW-Authenticate challenge；403 描述为请求已理解但拒绝执行，并把权限不足列为常见原因；自检/验收标准同步要求说明 401/403 与 challenge。
 - 主代理在提交后回读确认；技术/安全、交付角色从当前分支重新读取并复验；学习者/编辑角色复核验收和可学性。复验日期 2026-12-03。
 - 结果：首轮 Minor 已关闭，无新问题。依据：[IETF RFC 9110 §15.5.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.2) 与 [§15.5.4](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.4)。
@@ -144,6 +144,16 @@
 | INT-01 | Pass + 跨篇 Suggestion | 是（删除过时状态句） | 通过 | 无 |
 | INT-02 | Pass + 跨篇 Suggestion | 是（删除过时状态句） | 通过 | 无 |
 | INT-03 | Pass + 跨篇 Suggestion | 是（删除过时状态句） | 通过 | 无 |
-| INT-04 | Minor + 跨篇 Suggestion | 是 | 通过，401/403 内容与验收闭环 | 无 |
+| INT-04 | Minor + 跨篇 Suggestion | 是 | 通过，401/403 内容、练习/答案与验收闭环 | 无 |
 
 本组 8 篇审查完成，全部已通过/复验；未运行示例、集群、数据库或真实接口。文章状态仍为 Draft，Owner Accepted 保持 0。
+
+
+### INT-04｜练习闭环的复验补充
+
+- 学习者/编辑复验在已修正文案后发现练习部分未直接检验 WWW-Authenticate challenge；将此作为一项后续 Minor 记录。该发现发生在首轮报告提交和正文第一轮修订之后，非首轮独立结论。
+- 新增练习：给出“401 但无 WWW-Authenticate 响应头”的场景，要求判断缺项；答案要求服务器提供至少一个适用于目标资源的 challenge，并与 403 区别。
+- 单篇修订提交：`daffbf853ee157d27f8053e07d560da070d4e9a7`；最终 blob SHA：`9a30bd65c3fdc8a9976c09e426f376cb9547ad07`。主代理提交后回读。
+- 技术/安全与 FDE/交付角色各自重新读取最终 blob；复验日期 2026-12-03，均通过。RFC 9110 §15.5.2/§15.5.4 支持正文和答案用语。
+- 最终结果：原首轮 Minor、跨篇过程句 Suggestion、练习闭环 Minor 均关闭；无未解决问题。
+
