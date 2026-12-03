@@ -1,6 +1,6 @@
 # BIZ-05｜业务规则与例外
 
-状态：Draft（完整正文初稿，待集中独立审查）。示例仅说明分析方法；并非SAP标准算法或客户业务政策。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。示例仅说明分析方法；并非SAP标准算法或客户业务政策。
 
 ## 学习目标与概念
 
@@ -64,8 +64,8 @@
 
 ## 参考资料
 
-- OMG Decision Model and Notation (DMN)：https://www.omg.org/dmn/
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- OMG Decision Model and Notation (DMN) 1.5（2024 正式版；实际工具实现前核对其支持版本）：https://www.omg.org/spec/DMN/1.5/
+- NIST AI Risk Management Framework (AI RMF) 1.0（2023；截至2026-12-03官方页面说明正在修订）：https://www.nist.gov/itl/ai-risk-management-framework
 - SAP Help Portal（具体产品和版本资料需按实际环境检索）：https://help.sap.com/
 
 本文未运行SAP代码或访问客户系统。规则表为教学示例，实际业务含义须由授权责任人确认。

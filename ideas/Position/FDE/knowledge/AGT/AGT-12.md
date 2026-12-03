@@ -15,7 +15,7 @@ LangGraph 是 LangChain 生态中用于构建有状态、长生命周期 Agent �
 - **Edge**：节点间的控制流，普通边固定流向，conditional edge 根据状态选择分支。
 - **START/END**：图的入口和终结位置。
 - **Reducer/update**：定义多个节点更新同一 state 字段时如何合并；需防止并行结果相互覆盖。
-- **Checkpointer**：保存执行状态快照或事件，使流程能够恢复、暂停或检查；生产持久化要考虑数据库、TTL、加密和访问权限。
+- **Checkpointer**：按 super-step 保存图状态 checkpoint；框架也可持久化该步已完成节点的 pending writes，以支持恢复。具体持久化粒度和恢复语义按所用版本确认。它不是通用事件溯源日志。生产持久化要考虑数据库、TTL、加密和访问权限。
 - **Interrupt/resume**：在用户输入、审批等点暂停图执行，随后通过线程/执行 ID 恢复。恢复前要重新验证身份和待办参数。
 
 不同版本的 API、State schema、持久化语义、retry 和并发行为可能不同。阅读所用版本官方文档并固定依赖版本。

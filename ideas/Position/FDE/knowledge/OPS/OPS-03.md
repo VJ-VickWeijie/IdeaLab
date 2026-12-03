@@ -50,7 +50,7 @@ Compose 启动服务不等于依赖已经可用。数据库可能进程已运行
 
 ## 示例拓扑
 
-以下示意省略秘密、备份、资源限制和生产健康配置；变量、端口和版本需调整，未运行：
+以下示意省略秘密来源、备份、资源限制和生产级健康配置；为演示 service_healthy 提供最小 PostgreSQL healthcheck。实际凭证、探针参数、端口和版本需按环境调整；未运行：
 
 ~~~yaml
 services:
@@ -64,6 +64,12 @@ services:
       - "127.0.0.1:8080:8080"
   db:
     image: postgres:17
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
     volumes: [dbdata:/var/lib/postgresql/data]
     networks: [data]
 volumes:
@@ -110,5 +116,7 @@ API、worker、PostgreSQL 和反向代理使用 Compose 编排。DB 只加入内
 
 - Docker Docs, Compose：https://docs.docker.com/compose/
 - Docker Docs, Use Compose in production：https://docs.docker.com/compose/how-tos/production/
+- Docker Docs, Control startup and shutdown order in Compose：https://docs.docker.com/compose/how-tos/startup-order/
+- Docker Official Image for PostgreSQL：https://github.com/docker-library/docs/blob/master/postgres/content.md
 - Docker Docs, Manage secrets securely in Docker Compose：https://docs.docker.com/compose/how-tos/use-secrets/
 - Compose spec、CLI 与 secrets/healthcheck 行为依版本和部署平台而异；执行前核对官方文档和主机 Docker 权限策略。

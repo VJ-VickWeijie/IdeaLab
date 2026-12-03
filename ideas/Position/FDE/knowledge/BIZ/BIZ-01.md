@@ -1,6 +1,6 @@
 # BIZ-01｜业务访谈（Discovery Interview）
 
-状态：Draft（完整正文初稿，待集中独立审查）。案例为虚构；不采集或发布未获授权的客户资料。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。案例为虚构；不采集或发布未获授权的客户资料。
 
 ## 学习目标、范围与前置知识
 
@@ -53,8 +53,8 @@
 
 ## 练习与参考答案
 
-**练习：** 为质量异常处理设计十个访谈问题，并写问题陈述。  
-**参考答案：** 询问异常如何触发、产品/批次如何定位、分类标准、当前步骤、参与者、证据来源、历史案例如何查找、处理时长如何测量、谁批准措施、何时关闭及失败如何复开。问题陈述示例：“质量工程师定位相似异常的依据分散，导致调查准备时间较长；拟评估受控案例库中的引用式检索，实际时间基线和授权数据范围待确认；关闭通知仍由有权人员处理。”
+**练习：** 为质量异常处理设计十个访谈问题，写问题陈述，并整理一页访谈计划/纪要，包含受访角色、事实及来源/时间、待验证假设、未决规则、权限与数据许可、非 AI 备选。  
+**参考答案要点：** 问异常如何触发、产品/批次定位、分类标准、当前步骤、参与者、证据来源、案例检索方式、处理时长如何测量、谁批准措施、何时关闭及如何复开。问题陈述示例：“质量工程师定位相似异常的依据分散，导致调查准备时间较长；拟评估受控案例库中的引用式检索，实际时间基线和授权数据范围待确认；关闭通知仍由有权人员处理。”纪要将受访者陈述与观察/系统证据分开，标注日期和可信边界；非 AI 备选为统一案例分类和建立可检索的受控目录。数据尚未获批时只记录状态，不开展真实数据访问。
 
 ## 验收标准
 
@@ -65,6 +65,6 @@
 - IIBA Business Analysis resources：https://www.iiba.org/business-analysis-blogs/
 - GOV.UK Service Manual, user research：https://www.gov.uk/service-manual/user-research
 - NIST Privacy Framework：https://www.nist.gov/privacy-framework
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- NIST AI Risk Management Framework (AI RMF) 1.0（2023；截至2026-12-03官方页面说明正在修订）：https://www.nist.gov/itl/ai-risk-management-framework
 
 参考资料提供分析与研究方法，不替代客户访谈授权和其内部数据处理政策。本文未运行代码。

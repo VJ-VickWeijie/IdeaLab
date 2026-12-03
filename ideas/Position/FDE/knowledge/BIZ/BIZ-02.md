@@ -1,6 +1,6 @@
 # BIZ-02｜As-Is 与 To-Be
 
-状态：Draft（完整正文初稿，待集中独立审查）。案例与数字均为合成教学内容。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。案例与数字均为合成教学内容。
 
 ## 学习目标与概念
 
@@ -51,8 +51,9 @@ To-Be可拆为：授权只读接口取数；确定性规则计算逾期与数量
 
 ## 练习与参考答案
 
-**练习：** 为一个采购逾期流程提出三项Gap和至少一个非AI备选方案。  
-**参考答案：** 手工筛选可由权限明确的报表/规则替代；日期冲突需业务负责人确定优先级并由IT映射字段；原因解释可由引用式检索辅助，但采购员保留处理权。非AI选项是先统一字段口径并建立逾期报表。
+**练习：** 为一个采购逾期流程提出三项 Gap 和一个非 AI 方案；根据同一批次的任务数据复算中位耗时改变量，并为“接口权限拒绝”设计降级路径。规则审批人是谁？  
+**练习数据：** 基线耗时为 20、30、40 分钟；试点耗时为 15、20、35 分钟。  
+**参考答案要点：** 三项 Gap 可包括统一日期口径、授权只读取数、区分缺料与逾期；非 AI 备选是统一字段并生成权限明确的逾期报表。基线中位数30分钟，试点中位数20分钟，减少10分钟（33.3%）；前后任务样本需保持同一口径并说明样本小。权限拒绝时不尝试扩大权限，提示数据不可用并回到获批的原报表/人工流程；日期和缺料规则由业务负责人确认。
 
 ## 验收标准
 
@@ -60,8 +61,8 @@ To-Be可拆为：授权只读接口取数；确定性规则计算逾期与数量
 
 ## 参考资料
 
-- OMG BPMN：https://www.omg.org/spec/BPMN/
+- OMG Business Process Model and Notation (BPMN) 2.0.2：https://www.omg.org/spec/BPMN/2.0.2/
 - GOV.UK Service Manual, user research：https://www.gov.uk/service-manual/user-research
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- NIST AI Risk Management Framework (AI RMF) 1.0（2023；截至2026-12-03官方页面说明正在修订）：https://www.nist.gov/itl/ai-risk-management-framework
 
 资料用于流程分析和风险设计参考。本文案例无真实企业数据，未运行代码。

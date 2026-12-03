@@ -87,8 +87,8 @@
 
 - NIST AI RMF Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 - NIST AI RMF Playbook: https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
-- OpenAI Evals guide: https://platform.openai.com/docs/guides/evals
+- OpenAI Evaluation best practices: https://developers.openai.com/api/docs/guides/evaluation-best-practices
 - ISO/IEC 25059:2023 Software engineering — Systems and software Quality Requirements and Evaluation — Quality model for AI systems: https://www.iso.org/standard/80655.html
-- OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 
 > 评测分数只说明系统在特定数据集、配置和日期上的表现，不自动证明生产安全、合规或对所有用户有效。

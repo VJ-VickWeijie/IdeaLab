@@ -52,26 +52,53 @@ SAP Logical Unit of Work（SAP LUW）是一组应在一致事务边界中完成�
 
 ```text
 request_id = 接收并验证唯一请求ID
-if 已有 request_id 的最终结果:
-    返回已保存结果
+claim = 在持久化请求账本中原子认领(request_id，唯一约束)
+# 返回 claim.acquired（本次是否取得处理权）以及现有记录
 
-记录状态 = PROCESSING
-调用目标系统接口(输入, timeout)
+if claim.acquired:
+    # 本次请求首次认领成功；账本状态为 PROCESSING，由本执行者继续
+    继续处理
+else:
+    existing = claim.record
+    if existing.state == SUCCESS:
+        返回已保存结果
+    else if existing.state == PROCESSING:
+        返回“处理中”，不再次调用 SAP
+    else if existing.state == UNKNOWN:
+        reconcile = 按稳定外部引用对账
+        if 已找到并核实 SAP 对象:
+            记录状态为 SUCCESS
+            返回已核实结果
+        else if 能确认未执行且接口契约允许重试:
+            claim = 原子比较并认领重试(existing.version，UNKNOWN -> PROCESSING)
+        else:
+            返回 UNKNOWN 并转人工，不自动重发
+    else:
+        按该既有状态的明确恢复策略处理，不直接创建
 
-if 发生网络超时:
-    标记状态为 UNKNOWN
-    不立即重复创建
-    使用业务键查询 SAP 结果或转人工核对
+if not claim.acquired:
+    停止；重新读取并返回当前状态，不调用 SAP
+
+external_ref = 从请求账本读取或创建并持久化稳定引用
+调用目标系统接口(输入, external_ref, timeout)
+
+if 发生网络超时或进程结果丢失:
+    将请求状态标为 UNKNOWN
+    按 external_ref 查询 SAP 对象并对账
+    只有能确认未执行且接口契约允许时，才进入受控重试；否则转人工
 else if 返回包含业务错误:
     按消息分类记录失败，不提交
 else:
     按接口文档提交事务
-    查询创建结果并核对业务键
+    查询创建结果并核对 external_ref/业务键
     记录状态为 SUCCESS
 ```
 
-该流程刻意把“通信超时”与“业务失败”区分开。若调用方断线，SAP 端可能已完成逻辑；超时不是证明未执行。
+只有原子认领成功的执行者可以调用创建接口。认领必须由持久化账本的事务/唯一约束保障；不能用“先查询、再写 PROCESSING”代替原子操作。PROCESSING 状态过期也不能直接重新调用，须先核对前一执行者是否已产生副作用。
 
+若要用 external_ref 防止重复，目标 SAP 接口必须接受它，并在 SAP 侧可查询且由业务对象或接口强制唯一。若目标接口不支持这种引用/唯一性，集成层无法仅凭 request_id 保证跨系统“恰好一次”；UNKNOWN 的结果须通过权威查询或人工核对，不能自动重放。不同 request_id 若可能代表同一业务意图，还需业务层定义更高层的幂等键或对象唯一规则。
+
+该流程刻意把“通信超时”与“业务失败”区分开。调用方断线时 SAP 端可能已完成逻辑；超时不是证明未执行。
 ## 6. 监控与错误排查
 
 - **连接失败**：检查目的地、DNS/网络、网关、连接用户、证书/密码状态和网关 ACL。记录相关技术错误，不在日志泄露凭据。
@@ -112,7 +139,7 @@ else:
 
 ## 自检与验收标准
 
-本文将 RFC 技术能力与 BAPI 业务接口语义区分；覆盖事务、超时不确定性、业务返回、幂等/重放和安全。示例是流程伪代码，未运行且不对应具体 BAPI。独立审查尚未开始。学习者应能设计安全调用与恢复路径，并指出哪些行为必须查特定接口文档。
+本文将 RFC 技术能力与 BAPI 业务接口语义区分；覆盖事务、超时不确定性、业务返回、幂等/重放和安全。示例是流程伪代码，未运行且不对应具体 BAPI。学习者应能设计安全调用与恢复路径，并指出哪些行为必须查特定接口文档。
 
 ## 参考资料
 

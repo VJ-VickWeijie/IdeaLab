@@ -1,6 +1,6 @@
 # ENG-11｜异步与并发
 
-状态：Draft（完整正文初稿，待第二阶段独立审查）。示例基于 Python 3.11+ 常见 asyncio 用法；未在本轮执行。线程与 GIL 行为需按 Python 构建、版本和扩展库复核。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。示例基于 Python 3.11+ 常见 asyncio 用法；未在本轮执行。线程与 GIL 行为需按 Python 构建、版本和扩展库复核。
 
 ## 学习目标与前置知识
 
@@ -32,14 +32,21 @@ async def 定义协程函数，调用它通常得到 coroutine 对象，需由�
 
 这段代码顺序 await，两次网络请求仍是串行等待。要并发执行相互独立任务，可用 TaskGroup、gather 或受控并发池；选择方式时定义一个失败时是否取消其他任务，以及是否需要收齐部分结果。
 
-    async def fetch_all(client, order_ids):
+    async def fetch_all(client, order_ids, max_concurrency=10):
+        semaphore = asyncio.Semaphore(max_concurrency)
+
+        async def bounded_fetch(order_id):
+            async with semaphore:
+                return await fetch_one(client, order_id)
+
         tasks = []
-        async with asyncio.TaskGroup() as group:
-            for order_id in order_ids:
-                tasks.append(group.create_task(fetch_one(client, order_id)))
+        async with asyncio.timeout(30):  # 批次 deadline 示例；取消清理可能使实际墙钟时间更长
+            async with asyncio.TaskGroup() as group:
+                for order_id in order_ids:
+                    tasks.append(group.create_task(bounded_fetch(order_id)))
         return [task.result() for task in tasks]
 
-TaskGroup 在上下文退出时等待关联任务，具结构化生命周期；异常和取消行为需理解后使用。不要为每条数据库记录无上限创建任务，任务数应受并发限制、超时与服务容量约束。
+TaskGroup 在上下文退出时等待关联任务，具结构化生命周期；异常和取消行为需理解后使用。信号量限制同时进行的外部请求数。`asyncio.timeout(30)` 设置批次 deadline 并在到期时请求取消，但 TaskGroup 仍需等待任务清理；若协程或客户端未及时完成取消，实际墙钟时间可能超过该值，所以它不是硬实时保证。还应通过 `fetch_one` 所用客户端的官方配置为每个请求设置连接/读取超时。此写法仍会为输入列表创建任务；若列表可能很大，应改用固定数量 worker/队列或分批处理，并按服务配额设置并发数。
 
 ## 3. 阻塞调用和资源限制
 

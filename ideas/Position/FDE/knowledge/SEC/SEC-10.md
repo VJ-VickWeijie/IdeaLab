@@ -38,7 +38,7 @@ AI 系统可能提高答案质量却增加延迟和模型费用，也可能通�
 常用比较口径：
 - **每个请求成本** = 所有直接运行成本 / 请求数。
 - **每个成功任务成本** = 运行、失败重试、人工复核等相关成本 / 成功完成任务数。
-- **每单位业务节省** = 总拥有成本 / 经验证的节省量（例如每减少一小时人工处理的成本）。
+- **每单位经验证节省对应成本** = 总拥有成本 / 经验证的节省量（例如每节省一小时人工处理所对应的成本）。
 
 定义清楚哪些费用按边际、固定或共享分摊；不同方案使用同样的业务量、质量约束、模型价格日期和利用率假设。成本估算应包含高峰与增长情景；按历史计量定期重估。价格会变化，最终预算以签约及供应商最新计费规则为准。
 
@@ -86,7 +86,7 @@ AI 系统可能提高答案质量却增加延迟和模型费用，也可能通�
 
 - NIST AI RMF Playbook: https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
 - NIST AI RMF Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
-- OpenAI Evals guide: https://platform.openai.com/docs/guides/evals
+- OpenAI Evaluation best practices: https://developers.openai.com/api/docs/guides/evaluation-best-practices
 - Google Cloud, Generative AI evaluation service overview: https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview
 - ISO/IEC 42001:2023 AI management systems: https://www.iso.org/standard/81230.html
 

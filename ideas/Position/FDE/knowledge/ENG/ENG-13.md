@@ -46,9 +46,9 @@ FastAPI TestClient 可直接与应用代码交互，无需真实 socket；同步
     def test_missing_auth_is_rejected(app):
         with TestClient(app) as client:
             response = client.get("/purchase-orders/450001")
-        assert response.status_code in {401, 403}
+        assert response.status_code == 401  # 本接口契约规定未认证返回 401
 
-状态码应以接口契约为准。数据库集成测试使用隔离临时数据库、容器或 schema，每个用例可重复且清理可靠。若用事务回滚，确认连接池及多连接写入不会逃逸事务。SQLite 不必然等价于 PostgreSQL；类型、事务和 SQL 行为可能不同。迁移测试需覆盖已支持版本到新 schema 的升级。
+状态码应以接口契约为准；此断言假定未认证请求的契约响应为 401。若认证用户缺少对象权限，通常由另一条契约测试断言相应拒绝状态（例如 403）；不要用一个允许状态集合掩盖未认证与无权访问的语义变化。数据库集成测试使用隔离临时数据库、容器或 schema，每个用例可重复且清理可靠。若用事务回滚，确认连接池及多连接写入不会逃逸事务。SQLite 不必然等价于 PostgreSQL；类型、事务和 SQL 行为可能不同。迁移测试需覆盖已支持版本到新 schema 的升级。
 
 ## AI 应用测试
 确定性预处理、权限、检索过滤、schema 校验可使用传统单元/集成测试。LLM 不宜用单句逐字快照作为唯一标准；检查结构有效、引用可追溯、拒答符合策略、工具调用被约束等属性。维护固定回归集并记录模型、提示版本、参数和数据快照；跨版本分数需谨慎比较。外部 API 用 mock 验超时与错误映射，再用少量隔离 smoke test 验证连接。提示、响应和日志不应包含真实客户数据。

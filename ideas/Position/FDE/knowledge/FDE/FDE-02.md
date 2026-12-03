@@ -1,6 +1,6 @@
 # FDE-02｜交付生命周期
 
-状态：Draft（完整正文初稿，待集中独立审查）。案例使用合成数据；未连接真实生产系统。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。案例使用合成数据；未连接真实生产系统。
 
 ## 学习目标与边界
 
@@ -18,11 +18,11 @@
 |---|---|---|---|
 | Discovery | 访谈；记录 As-Is；量化痛点；确认数据、系统和授权约束 | 问题陈述、基线、利益相关者图、风险初筛 | 业务负责人确认目标；有合法数据路径；AI适配性有初步依据 |
 | PoC | 验证一个高风险假设；固定样本；与基线或简单规则比较 | 假设、数据说明、实验记录、结果与限制 | 预先约定的技术指标达到门槛，或明确停止/换方案 |
-| Pilot | 小范围、有限用户和受控数据；观察真实流程与人工覆盖 | 用户反馈、UAT记录、事件日志、成本估计 | 任务成功率、风险和操作负担满足试点标准 |
-| Production | 变更审批、权限、韧性、监控、备份、支持和发布计划 | 上线清单、威胁评估、运行手册、回滚演练证据 | 系统所有者接受运行责任；未决风险有授权处置 |
-| Operate | 监控漂移、质量、成本、采纳、事件和版本 | SLO/指标、事故记录、变更与复盘、改进队列 | 持续达标；未达标时修复、降级、停用或重新立项 |
+| Pilot | 小范围、有限用户和受控数据；观察真实流程与人工覆盖 | 用户验收测试（UAT，User Acceptance Testing）记录、事件日志、成本估计 | 任务成功率、风险和操作负担满足试点标准 |
+| Production | 变更审批、权限、韧性、监控、备份、支持和发布计划；核对适用的合同/SOW、数据处理安排及第三方/子处理方批准 | 上线清单、威胁评估、运行手册、回滚演练证据 | 系统所有者接受运行责任；适用的正式批准完成；未决风险有授权处置 |
+| Operate | 监控漂移、质量、成本、采纳、事件和版本 | 服务级别目标（SLO，Service Level Objective）/指标、事故记录、变更与复盘、改进队列 | 持续达标；未达标时修复、降级、停用或重新立项 |
 
-阶段职责通常跨业务负责人、数据/系统所有者、安全、工程团队、运营支持和产品负责人。对每个门禁明确 Accountable 人选；FDE提供证据，不替客户批准生产风险。
+阶段职责通常跨业务负责人、数据/系统所有者、安全、工程团队、运营支持和产品负责人。对每个门禁明确 Accountable 人选；适用的合同、数据处理及第三方批准由客户指定的法务、隐私、采购或数据责任人确认。FDE提供证据，不替客户批准生产风险。
 
 ## 合成案例：采购催交助手
 
@@ -60,16 +60,19 @@ Production前另行完成身份认证、按组织隔离、限流、日志脱敏�
 **练习：** PoC成功是否足以申请生产？  
 **参考答案：** 不足。PoC通常没有证明真实用户采纳、生产负载、权限隔离、韧性、监控、运维支持、变更审批及外部副作用治理。
 
+**练习：** 为质量异常助手填写 Discovery、PoC、Pilot、Production、Operate 五阶段的工作、证据、Accountable 责任人和进入下一阶段的门槛。说明适用的合同/数据处理批准由谁确认。  
+**参考答案要点：** Discovery 由业务负责人确认痛点、基线和数据路径；PoC 由技术责任人用合成/获批样本验证关键假设并与基线比较；Pilot 由业务负责人和指定系统责任人确认有限用户、UAT结果、风险与操作负担；Production 由系统所有者接管运行并完成组织要求的正式批准、韧性、监控与回滚；Operate 由运营负责人持续看质量、成本、事件和SLO并定义修复/降级/停用条件。每个门槛须在测试前确定；具体批准人依客户治理制度指定。
+
 ## 验收标准
 
 能够为一个案例列出五阶段输入、产物、责任人及门禁；区分 PoC、Pilot、MVP 和生产；定义可复算的指标及停止条件；说明至少三类失败如何定位；描述包含数据和外部副作用的回滚/补偿；指出数据授权必须逐阶段核对。
 
 ## 参考资料
 
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- NIST AI Risk Management Framework 1.0 (2023；截至2026-12-03，NIST 官方页面说明该框架正在修订)：https://www.nist.gov/itl/ai-risk-management-framework
 - NIST AI RMF Playbook：https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
 - Google Cloud Architecture Framework（运营卓越、可靠性等架构实践）：https://cloud.google.com/architecture/framework
 - Microsoft Cloud Adoption Framework（采用和治理）：https://learn.microsoft.com/azure/cloud-adoption-framework/
-- NIST SSDF（安全开发生命周期）：https://csrc.nist.gov/Projects/ssdf
+- NIST Secure Software Development Framework (SSDF) 1.1 最终版；复核新版及草案状态请查看 NIST publications 页面：https://csrc.nist.gov/Projects/ssdf/publications
 
 官方资料用于补充风险和交付实践，不构成任何行业或客户的强制流程。本文未执行代码或真实部署。

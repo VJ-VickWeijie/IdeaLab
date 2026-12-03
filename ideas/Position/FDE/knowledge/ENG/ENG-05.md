@@ -1,6 +1,6 @@
 # ENG-05｜类型注解与 Pydantic
 
-状态：Draft（完整正文初稿，待第二阶段独立审查）。示例按 Python 3.11+ 与 Pydantic 2.x 编写；未在本轮安装依赖或执行代码。Pydantic 1.x API 不在本文范围内。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。示例按 Python 3.11+ 与 Pydantic 2.x 编写；未在本轮安装依赖或执行代码。Pydantic 1.x API 不在本文范围内。
 
 ## 学习目标与前置知识
 

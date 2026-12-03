@@ -1,6 +1,6 @@
 # ENG-03｜集合与数据转换
 
-状态：Draft（完整正文初稿，待第二阶段独立审查）。适用 Python 3.11+ 常用内置容器；示例数据为虚构，代码未在本轮解释器中执行。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。适用 Python 3.11+ 常用内置容器；示例数据为虚构，代码未在本轮解释器中执行。
 
 ## 学习目标与前置知识
 
@@ -206,11 +206,15 @@ print({k: sorted(v) for k, v in by_plant.items()})
 ## 10. 参考答案
 
 ```python
-rows = [
+batch_a = [
     {"material": "MAT-1", "plant": "0010", "stock": 5},
     {"material": "MAT-2", "plant": "0010", "stock": 2},
-    {"material": "MAT-1", "plant": "0010", "stock": 7},
 ]
+batch_b = [
+    {"material": "MAT-1", "plant": "0010", "stock": 7},
+    {"material": "MAT-3", "plant": "0020", "stock": 4},
+]
+rows = batch_a + batch_b  # 明确展示两批输入的合并步骤
 
 seen = set()
 duplicates = set()
@@ -219,18 +223,22 @@ totals = {}
 
 for row in rows:
     key = (row["material"], row["plant"])
+    plant = row["plant"]
     if key in seen:
         duplicates.add(key)
+        totals[plant] = None  # 该工厂总量受冲突影响，先标为未决
         continue
 
     seen.add(key)
     index[key] = row
 
-    plant = row["plant"]
-    totals[plant] = totals.get(plant, 0) + row["stock"]
+    if plant not in totals:
+        totals[plant] = row["stock"]
+    elif totals[plant] is not None:
+        totals[plant] += row["stock"]
 
 print(sorted(duplicates))  # [('MAT-1', '0010')]
-print(totals)              # {'0010': 7}
+print(totals)              # {'0010': None, '0020': 4}
 ```
 
 此答案发现重复组合后保留第一条记录，没有把第二条库存计入汇总。真实系统必须先确定两条是重复快照、分仓明细、不同批次，还是实际冲突。只有在“重复意味着同一物理记录”的定义得到确认后，才能选择覆盖、拒绝、合并或按时间戳取最新值。参考答案演示了检测，不替业务决定口径。

@@ -98,10 +98,10 @@
 
 ## 参考资料
 
-- NIST SP 800-53 Rev. 5, AC-6 Least Privilege: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- NIST SP 800-53 Rev. 5 Release 5.2.0, AC-6 Least Privilege: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - NIST SP 800-207 Zero Trust Architecture: https://csrc.nist.gov/pubs/sp/800/207/final
 - OWASP Authorization Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
-- OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 - OAuth 2.0 Security Best Current Practice, RFC 9700: https://www.rfc-editor.org/rfc/rfc9700
 
 > 本文为架构学习指导。生产权限模型、身份传递及 SAP 授权必须由企业 IAM、安全与系统责任人验证。

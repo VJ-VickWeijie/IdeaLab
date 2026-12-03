@@ -67,6 +67,10 @@
 
 **参考答案**：TP=8，FN=2，FP=9，TN=81。Precision=8/(8+9)≈47.1%；Recall=8/(8+2)=80%；Accuracy=(8+81)/100=89%。虽然 accuracy 高，但误报接近一半被拦请求的判定，而且还漏掉 20% 违规。需结合误报/漏报成本、严重度、子群表现、样本代表性和人工处置能力决定部署门槛。该小样本估计也存在较大不确定性。
 
+**练习2**：同一批评测任务上，候选版本相对基线的 recall 差值为 +2 个百分点，按配对样本计算的 95% 置信区间为 [-1, +5] 个百分点。能否据此确认候选版本提升了 recall？说明区间的含义及下一步分析。
+
+**参考答案2**：不能确认提升，因为区间包含 0，当前数据与“无差异”也相容；这不等于证明两版本完全相同。检查配对样本和标签质量、任务/客户分层及样本独立性，必要时增加代表性样本或重复运行，并同时报告安全硬门槛和业务影响。置信区间不能单独决定上线。
+
 ## 七、验收标准
 
 - 每项指标定义分子/分母、来源、窗口、责任人、阈值及局限。
@@ -80,7 +84,7 @@
 - NIST AI RMF Playbook, Measure: https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook
 - NIST AI RMF Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 - scikit-learn Model Evaluation: https://scikit-learn.org/stable/modules/model_evaluation.html
-- OpenAI Evals guide: https://platform.openai.com/docs/guides/evals
-- Microsoft Azure AI Evaluation SDK documentation: https://learn.microsoft.com/azure/ai-studio/how-to/develop/evaluate-sdk
+- OpenAI Evaluation best practices: https://developers.openai.com/api/docs/guides/evaluation-best-practices
+- Microsoft Foundry SDK, Cloud evaluation: https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation
 
 > 指标示例为教学用途。具体阈值、统计检验和上线判断须基于风险、业务损失、样本设计及组织政策确定。

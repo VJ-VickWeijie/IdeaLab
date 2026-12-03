@@ -11,7 +11,7 @@ MCP 本身不是模型、Agent 决策器、业务授权系统、数据库或安�
 ## 角色与拓扑
 
 - **Host**：AI 应用或 Agent 容器，管理用户会话、安全策略、多个 MCP client、模型和工具调用决策。
-- **Client**：Host 内针对一个 Server 的协议连接实例，负责初始化、能力协商、发请求、接收响应/通知及管理生命周期。
+- **Client**：Host 内针对一个 Server 的协议交互实例，按采用的协议版本处理每请求元数据或旧版初始化握手、请求/响应/通知及生命周期。
 - **Server**：向 Client 暴露 tools、resources、prompts 等能力，并访问其被配置允许访问的系统。
 - **Transport**：承载协议消息的通道，常见本地进程 stdio 或远程 HTTP-based transport；具体协议版本可能调整传输要求。
 
@@ -19,15 +19,17 @@ MCP 本身不是模型、Agent 决策器、业务授权系统、数据库或安�
 
 ## 生命周期与消息类型
 
-典型会话过程：
+以 MCP 2026-07-28 及之后的现代无状态版本为例：
 
-1. Client 建立传输连接并发送初始化信息，包括协议版本、客户端信息和支持的 client capabilities。
-2. Server 返回自身版本、能力及服务信息；双方协商后进入可请求状态。
-3. Client 通过 request/response 列举能力或调用操作；ID 将请求与结果/错误关联。
-4. Server 可能发通知，例如能力列表变化；Client 可订阅或刷新，能力和状态按协商内容处理。
-5. 连接关闭、取消或进程退出时，释放资源并处理未完成请求。
+1. 每个 request 在协议元数据中携带协议版本和客户端能力；客户端身份信息按规范建议随请求提供。HTTP transport 还按规范映射相应请求头。
+2. Server 必须支持 server/discover。Client 可在业务请求前调用它以了解支持的版本、能力和服务器身份；也可直接发请求并处理版本不支持错误。
+3. Client 发送 tools/list、resources/read 等请求，Server 按该请求的版本独立处理；JSON-RPC ID 关联请求与响应/错误。现代版本不依赖连接级 initialize 握手或会话状态。
+4. 双方按声明能力使用通知、订阅、分页或扩展；不能把能力发现等同于业务授权。
+5. 传输关闭、请求取消或进程退出时，按所用 transport 处理未完成请求和副作用状态；重新连接不自动恢复授权。
 
-MCP 消息采用结构化 JSON-RPC 风格的 request、response、notification、error 与取消语义。实现必须按所用版本的 schema、方法和错误规则解析，不能把示例字段当所有版本固定不变。Server 不应依赖连接上不相关的历史请求来隐式补充安全上下文；认证身份要通过明确、受支持的机制传递和验证。
+兼容 MCP 2025-11-25 及更早的旧版时，旧版采用 initialize/notifications/initialized 连接级握手。双时代 client/server 应按所采用规范及 transport 的兼容检测规则区分现代与旧版；不要把旧版握手描述为所有版本的通用流程。
+
+MCP 消息采用 JSON-RPC request、response、notification、error 与取消语义。现代版本的每个请求自包含协议版本与客户端能力元数据；旧版本可能使用连接级初始化/会话。实现必须按所用版本的 schema、方法、兼容规则和错误规则解析，不能把示例字段当所有版本固定不变。Server 不应依赖连接上不相关的历史请求来隐式补充安全上下文；认证身份要通过明确、受支持的机制传递和验证。
 
 ## Tools、Resources 与 Prompts
 
@@ -41,7 +43,7 @@ MCP 消息采用结构化 JSON-RPC 风格的 request、response、notification�
 
 Host/Client 需处理请求 ID、并发请求、响应超时、取消、服务能力变化、连接中断和进程崩溃。对取消请求，Server 是否能中断后端操作取决实现；调用方应检查最终副作用状态。错误需区分协议无效、方法不支持、参数无效、权限不足、后端超时和服务内部故障。
 
-长任务、进度通知、分页、资源订阅等功能应依据当前协议能力协商使用。不得假设所有 MCP Server 都支持相同功能、权限或通知。重新连接后需重新建立/验证会话和授权，不能把旧连接状态当作永久可信。
+长任务、进度通知、分页、资源订阅等功能应依据当前协议能力协商使用。不得假设所有 MCP Server 都支持相同功能、权限或通知。重新连接和授权状态依协议版本及 transport 处理：现代无状态版本不建立连接级 MCP 会话；应用仍须按每次请求重新验证适用的身份与授权，不能把旧连接状态当作永久可信。旧版会话只按相应旧版规范管理。
 
 ## 安全边界
 
@@ -64,7 +66,7 @@ MCP 提供协议互操作，不自动完成业务安全：
 
 ## 排障
 
-- **初始化失败**：核对协议版本、transport、启动配置、错误输出和双方能力声明。
+- **协议版本/能力发现失败**：核对所用版本、server/discover 响应、transport 和错误；只有旧版或明确的兼容降级路径才检查 initialize 握手。
 - **工具列表为空/变化**：检查 server capabilities、list changed 通知、权限过滤和客户端缓存。
 - **调用参数错误**：核对 JSON Schema、工具版本、必填字段和 SDK/模型兼容性。
 - **请求超时/取消**：检查 client deadline、server 日志和后端副作用状态；不要默认取消即回滚。
@@ -81,7 +83,7 @@ MCP 提供协议互操作，不自动完成业务安全：
 ## 验收标准
 
 - 能区分 Host、Client、Server 角色及每个 Client 的连接边界。
-- 理解初始化/能力协商、请求响应通知和生命周期，但不把某版本字段泛化为永久规范。
+- 能区分 2026-07-28 及之后的逐请求元数据/server discovery 与 2025-11-25 及之前的 initialize 握手；请求生命周期按采用的协议版本处理。
 - 能区分 tools、resources、prompts 与业务授权。
 - 未批准 Server/工具不能因模型可发现而自动执行。
 - 本地/远程 transport 均有身份、权限、沙箱、审计和错误处理。
@@ -92,4 +94,6 @@ MCP 提供协议互操作，不自动完成业务安全：
 
 - Model Context Protocol 官方文档，Architecture：https://modelcontextprotocol.io/docs/learn/architecture
 - MCP 官方规范，Architecture：https://modelcontextprotocol.io/specification/2026-07-28/architecture
+- MCP 官方规范，Versioning and Compatibility：https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning
+- MCP 官方规范，Transports：https://modelcontextprotocol.io/specification/2026-07-28/basic/transports
 - MCP 官方规范版本和方法会演进；以部署采用的版本及其官方 SDK 当前文档为准。上线 Server 前应做来源审查、最小权限设计和威胁评估。

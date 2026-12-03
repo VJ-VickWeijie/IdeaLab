@@ -1,6 +1,6 @@
 # BIZ-08｜需求与验收条件
 
-状态：Draft（完整正文初稿，待集中独立审查）。示例数字为教学假设，需在具体项目由责任人确认。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。示例数字为教学假设，需在具体项目由责任人确认。
 
 ## 学习目标与概念
 
@@ -60,8 +60,8 @@
 
 ## 练习与参考答案
 
-**练习：** 为RAG知识库写三条验收条件。  
-**参考答案：** 有有效证据时回答并引用当前版本授权文档；没有足够证据时明确拒答并指出缺口；用户无权限时不返回正文、标题或可推断敏感存在性的内容。再用带标签的测试集测引用正确性和错误拒答。
+**练习：** 为采购知识查询写至少五条 Given/When/Then 验收条件，覆盖正常、有权限但空结果、无权限、缺失字段/错误单位、检索/API依赖失败；再列三项量化 NFR（给出测试环境、负载和测量口径），并将需求 ID 关联测试 ID。  
+**参考答案要点：** 示例可分别验证有权限回答并引用当前文档、空结果明确无证据、越权不泄露资料存在性、错误单位转人工、依赖失败不生成猜测答案。NFR 可使用已标明为教学假设的环境/并发/时延、可用性窗口和错误率阈值；真实阈值待业务与系统责任人确认。追踪表记录需求ID、来源、责任人、验收条件、测试ID和状态。
 
 ## 验收标准
 
@@ -71,6 +71,6 @@
 
 - Cucumber Gherkin Reference：https://cucumber.io/docs/gherkin/reference/
 - NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
-- OWASP Application Security Verification Standard：https://owasp.org/www-project-application-security-verification-standard/
+- OWASP Application Security Verification Standard (ASVS) 5.0.0（稳定版；2025-05-30）：https://asvs.owasp.org/
 
 本文验收表为教学材料，不是已执行的客户UAT。

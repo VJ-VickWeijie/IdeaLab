@@ -1,6 +1,6 @@
 # ENG-08｜FastAPI
 
-状态：Draft（完整正文初稿，待第二阶段独立审查）。示例面向 Python 3.11+、FastAPI 与 Pydantic 2.x 常见用法；未在目标项目运行，具体行为须按锁定版本复核。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。示例面向 Python 3.11+、FastAPI 与 Pydantic 2.x 常见用法；未在目标项目运行，具体行为须按锁定版本复核。
 
 ## 学习目标与前置知识
 
@@ -16,7 +16,7 @@ FastAPI 基于 Python 类型注解声明路径操作的参数和响应结构，�
 
 最小应用示例：
 
-\`\`\`python
+```python
 from fastapi import FastAPI
 
 app = FastAPI(title="Procurement Read API")
@@ -24,7 +24,7 @@ app = FastAPI(title="Procurement Read API")
 @app.get("/health")
 def health():
     return {"status": "ok"}
-\`\`\`
+```
 
 开发服务器启动方式与 FastAPI/CLI 版本相关；遵循项目固定依赖和官方教程，不把开发服务器当作生产部署配置。
 
@@ -32,7 +32,7 @@ def health():
 
 FastAPI 会根据路径模板、类型注解和 Pydantic 模型判断参数来源。路径变量用于资源标识；简单类型通常映射查询参数；Pydantic 模型通常表示 JSON 请求体。显式的 Query、Path、Header、Body 标记可让契约更清楚。
 
-\`\`\`python
+```python
 from typing import Annotated
 from fastapi import FastAPI, Query
 from pydantic import BaseModel, Field
@@ -54,7 +54,7 @@ def create_analysis(
         "material": request.material,
         "limit": limit,
     }
-\`\`\`
+```
 
 框架可在请求边界发现字段缺失或类型不符并生成校验响应，但通过校验不代表用户有权查询工厂，也不代表物料和数量符合 SAP 业务规则。授权须按可信认证主体由服务端执行。
 
@@ -75,7 +75,7 @@ FastAPI 的 Dependency Injection 可把共享能力提供给路径操作，例�
 
 路由中的依赖例子：
 
-\`\`\`python
+```python
 from typing import Annotated
 from fastapi import Depends, HTTPException
 
@@ -91,7 +91,7 @@ def read_order(
     if "procurement_reader" not in user.get("roles", []):
         raise HTTPException(status_code=403, detail="not authorized")
     return {"po": po, "status": "open"}
-\`\`\`
+```
 
 这里故意不实现认证。真实访问控制还需校验用户是否有该订单所属组织、工厂和字段的权限；全局角色不足以替代对象级授权。
 
@@ -99,7 +99,7 @@ def read_order(
 
 响应模型可定义对外允许的字段，帮助序列化与 API 文档生成。对外响应应与内部 ORM/数据库记录分离，避免新加的内部字段意外泄露。响应模型也不是脱敏授权的替代品，返回前仍需做字段级策略判断。
 
-\`\`\`python
+```python
 from pydantic import BaseModel
 from fastapi import status
 
@@ -114,11 +114,11 @@ class OrderResponse(BaseModel):
 )
 def read_order(po: str):
     return {"po": po, "status": "open", "internal_cost": 999}
-\`\`\`
+```
 
 响应模型会按其声明处理输出，示例中的内部字段不应出现在公开表示；但必须在目标 FastAPI/Pydantic 版本中验证响应序列化行为。真实项目应主动构造允许字段，避免依赖隐式过滤。
 
-用 HTTPException 或自定义异常处理器表达适当状态码和稳定错误信息。不要捕获所有异常并返回 200，也不要把 traceback、SQL、SAP 内部消息或原始验证输入返回给客户端。记录必要的 request ID 和脱敏诊断，保留内部异常链以便受控排查。
+用 HTTPException 或自定义异常处理器表达适当状态码和稳定错误信息。不要捕获所有异常并返回 200，也不要把 traceback、SQL、SAP 内部消息或原始验证输入返回给客户端。记录必要的 request ID 和脱敏诊断，保留内部异常链以便受控排查。若自定义 `RequestValidationError` 处理器，生产响应和日志不得直接包含请求 body；只返回获准披露的错误类别和字段路径。
 
 ## 5. 同步与异步路径操作
 

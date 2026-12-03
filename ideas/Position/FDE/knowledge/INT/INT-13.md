@@ -49,10 +49,10 @@
 
 ## 自检与验收标准
 
-本文提供结构化案例方法、流程示例、价值分析、反例和练习。示例为虚构，未产生商业收益测算。独立审查尚未开始。验收者应能从模糊需求导出问题树、可验证假设、方案比较和决策门。
+本文提供结构化案例方法、流程示例、价值分析、反例和练习。示例为虚构，未产生商业收益测算。验收者应能从模糊需求导出问题树、可验证假设、方案比较和决策门。
 
 ## 参考资料
 
-1. NIST, [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)。
-2. U.S. Digital Service, [Digital Services Playbook](https://playbook.cio.gov/)。
-3. SAP, [SAP Activate Methodology](https://support.sap.com/en/alm/sap-activate.html)。
+1. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
+2. [Digital Services Playbook (当前站点署名为 U.S. DOGE Service)](https://playbook.usds.gov/)。
+3. SAP, [SAP Activate：阶段、交付物与任务说明](https://support.sap.com/en/tools/software-logistics-tools/landscape-management-process.html)。

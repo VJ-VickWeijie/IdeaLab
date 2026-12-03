@@ -26,7 +26,7 @@ ECC到S/4HANA迁移需检查Simplification Items、接口清单、BP/CVI、数�
 
 ## 4. 可靠性和数据一致性
 
-请求具有唯一ID；读操作可安全重试但需有限退避；写操作要幂等键/结果查询/补偿。区分传输、应用处理、更新提交和业务对象状态。异步接口具备死信/错误队列、受控重放、顺序策略和对账。跨系统不假设一个COMMIT覆盖全部参与者。
+请求具有唯一ID；仅对经接口契约确认无副作用且允许重复的读调用，采用有限次数、退避和总时限重试。不能仅凭“读操作”名称推断其可安全重复；未知结果按目标接口契约查询状态或对账。写操作要幂等键/结果查询/补偿。区分传输、应用处理、更新提交和业务对象状态。异步接口具备死信/错误队列、受控重放、顺序策略和对账。跨系统不假设一个COMMIT覆盖全部参与者。
 
 ## 5. 安全与升级
 
@@ -35,7 +35,7 @@ ECC到S/4HANA迁移需检查Simplification Items、接口清单、BP/CVI、数�
 ## 6. 练习与答题要点
 
 1. 供应商主数据每日同步、可延迟10分钟：比较IDoc/批处理与同步API，并定义重放/幂等。
-2. 只需用户即时查询订单：可评估只读OData/API或经支持的RFC/BAPI，比较延迟、权限、分页与业务语义。
+2. 只需用户即时查询订单：可评估只读OData/API或经支持的RFC/BAPI，比较延迟、权限、分页与业务语义。若讨论重试，先核实调用无副作用且可重复的接口契约；未知结果按服务契约查状态/对账，不能只根据“读”这个名字重试。
 3. 接口返回成功但对象不存在：核对业务消息、提交、异步任务、错误日志和对象键。
 4. 如何证明支持S/4目标版？查官方API文档、Simplification/Readiness工具、实际服务元数据和非生产集成测试；保存版本证据。
 
@@ -43,7 +43,7 @@ ECC到S/4HANA迁移需检查Simplification Items、接口清单、BP/CVI、数�
 
 ## 自检与验收标准
 
-本文覆盖接口模式、需求澄清、事务/幂等、安全及版本迁移。未连接SAP系统；独立审查尚未开始。验收者应能针对给定需求选出候选方案并指出必须查证的目标系统证据。
+本文覆盖接口模式、需求澄清、事务/幂等、安全及版本迁移。未连接SAP系统。验收者应能针对给定需求选出候选方案并指出必须查证的目标系统证据。
 
 ## 参考资料
 
@@ -51,3 +51,4 @@ ECC到S/4HANA迁移需检查Simplification Items、接口清单、BP/CVI、数�
 2. SAP Help Portal, [Processing IDocs](https://help.sap.com/docs/ABAP_PLATFORM_BW4HANA/8f3819b0c24149b5959ab31070b64058/4b7146bb65e2265ce10000000a421937.html)。
 3. SAP Help Portal, [SAP Gateway and OData](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/22bbe89ef68b4d0e98d05f0d56a7f6c8/24d9ac6065954bf7a61f2dc9040f7870.html)。
 4. SAP Help Portal, [Functions of SAP Readiness Check — Interface Analysis](https://help.sap.com/docs/SAP_READINESS_CHECK/a281af437b3e4ef4a187c7f35a9093e9/69463edf26e44ba8a99e16c0c0e27100.html)。
+5. IETF, RFC 9110, [§9.2.1 Safe Methods](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1) and [§9.2.2 Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) (HTTP method semantics; SAP RFC/BAPI retryability depends on the target interface contract).
