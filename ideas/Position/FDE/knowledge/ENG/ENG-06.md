@@ -36,10 +36,10 @@ python3 -m venv .venv
 
 ```bash
 # Windows PowerShell
-.venv\\Scripts\\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 
 # Windows cmd.exe
-.venv\\Scripts\\activate.bat
+.venv\Scripts\activate.bat
 
 # macOS / Linux
 source .venv/bin/activate
