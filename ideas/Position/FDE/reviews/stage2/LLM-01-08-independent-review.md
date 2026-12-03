@@ -68,3 +68,12 @@
 - Blocker：0；Major：0；Minor：0；Suggestion：1（LLM-08，含图像方向处理顺序与内容级敏感信息两点）。
 - 其余七篇三角色均无发现级问题。作者自检不计独立审查。第一轮审查先完成并留痕，随后再修订。
 - 未调用模型/API，未测试 tokenizer、视觉/音频识别、输出 schema、产品价格或性能；文稿级来源核验不代表目标服务验证。所有文章状态保持 Draft，Owner Accepted 未改变。
+
+
+## 修订与复验记录（2026-12-03）
+
+- LLM-08 最终修订提交：`149e2a51a86c651dc6f2f4eeed75b91b2a3d5172`；文件 blob SHA：`3b143b31670094acebfcd0914b452562ab993d76`。
+- 学习者/编辑、资深 FDE/交付、AI/软件/安全三角色均直接回读最终文章并确认通过：先按 EXIF Orientation 正规化方向再清理敏感元数据；另检查图像可见人员/设备编号/屏幕/背景和音频/转写内容中的敏感信息，并按授权政策遮挡、裁剪或拒收。案例、练习和验收目标一致；未发现新问题。
+- Pillow `ImageOps.exif_transpose` 官方文档说明按 Orientation 转置图像并移除方向数据；ImageMagick `-auto-orient` 文档说明先使用方向信息自动旋正。图像具体解码/转换行为需按所用工具版本验证。
+- 本组初审统计：Blocker 0、Major 0、Minor 0、Suggestion 1；Suggestion 已关闭，最终未解决问题0。LLM-01～08 仍为 Draft，Owner Accepted 未改变。
+- 未调用模型/API，未使用真实客户影像、音频或数据；未验证目标多模态模型的输入限制、精度、价格或性能。
