@@ -45,6 +45,7 @@
 ## 五、案例：工单分类与创建建议
 
 模型返回：
+```json
 {
   "category": "采购",
   "priority": "P1",
@@ -52,6 +53,7 @@
   "source_ids": ["doc-42"],
   "create_ticket": true
 }
+```
 
 处理流程：
 1. API 严格解析 JSON 并校验版本化 Schema，限制摘要长度与允许的 category/priority。
@@ -90,7 +92,7 @@
 - JSON Schema: https://json-schema.org/learn/getting-started-step-by-step
 - OWASP Input Validation Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
 - OWASP Cross Site Scripting Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
-- OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 - OpenAI API Structured Outputs guide: https://platform.openai.com/docs/guides/structured-outputs
 
 > Schema 合法不代表事实正确或业务获准；示例 JSON 为说明用，不代表可直接执行的生产契约。
