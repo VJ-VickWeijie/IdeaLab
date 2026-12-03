@@ -47,6 +47,6 @@
 
 ## 参考资料
 
-1. U.S. Digital Service, [Digital Services Playbook](https://playbook.usds.gov/)。
+1. [Digital Services Playbook (当前站点署名为 U.S. DOGE Service)](https://playbook.usds.gov/)。
 2. Google SRE, [Managing Incidents](https://sre.google/sre-book/managing-incidents/)。
 3. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
