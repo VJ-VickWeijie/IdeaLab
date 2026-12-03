@@ -51,4 +51,4 @@ ECC到S/4HANA迁移需检查Simplification Items、接口清单、BP/CVI、数�
 2. SAP Help Portal, [Processing IDocs](https://help.sap.com/docs/ABAP_PLATFORM_BW4HANA/8f3819b0c24149b5959ab31070b64058/4b7146bb65e2265ce10000000a421937.html)。
 3. SAP Help Portal, [SAP Gateway and OData](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/22bbe89ef68b4d0e98d05f0d56a7f6c8/24d9ac6065954bf7a61f2dc9040f7870.html)。
 4. SAP Help Portal, [Functions of SAP Readiness Check — Interface Analysis](https://help.sap.com/docs/SAP_READINESS_CHECK/a281af437b3e4ef4a187c7f35a9093e9/69463edf26e44ba8a99e16c0c0e27100.html)。
-5. IETF, [RFC 9110 §9.2.1 Safe Methods and §9.2.2 Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1)。
+5. IETF, RFC 9110, [§9.2.1 Safe Methods](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1) and [§9.2.2 Idempotent Methods](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) (HTTP method semantics; SAP RFC/BAPI retryability depends on the target interface contract).
