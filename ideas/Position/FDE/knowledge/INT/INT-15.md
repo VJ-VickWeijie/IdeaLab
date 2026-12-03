@@ -86,4 +86,4 @@
 
 1. GitHub, [About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)。
 2. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
-3. U.S. Digital Service, [Digital Services Playbook](https://playbook.usds.gov/)。
+3. [Digital Services Playbook (当前站点署名为 U.S. DOGE Service)](https://playbook.usds.gov/)。
