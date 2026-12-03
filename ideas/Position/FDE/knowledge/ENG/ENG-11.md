@@ -32,14 +32,21 @@ async def 定义协程函数，调用它通常得到 coroutine 对象，需由�
 
 这段代码顺序 await，两次网络请求仍是串行等待。要并发执行相互独立任务，可用 TaskGroup、gather 或受控并发池；选择方式时定义一个失败时是否取消其他任务，以及是否需要收齐部分结果。
 
-    async def fetch_all(client, order_ids):
+    async def fetch_all(client, order_ids, max_concurrency=10):
+        semaphore = asyncio.Semaphore(max_concurrency)
+
+        async def bounded_fetch(order_id):
+            async with semaphore:
+                return await fetch_one(client, order_id)
+
         tasks = []
-        async with asyncio.TaskGroup() as group:
-            for order_id in order_ids:
-                tasks.append(group.create_task(fetch_one(client, order_id)))
+        async with asyncio.timeout(30):  # 总时限示例，须按接口契约配置
+            async with asyncio.TaskGroup() as group:
+                for order_id in order_ids:
+                    tasks.append(group.create_task(bounded_fetch(order_id)))
         return [task.result() for task in tasks]
 
-TaskGroup 在上下文退出时等待关联任务，具结构化生命周期；异常和取消行为需理解后使用。不要为每条数据库记录无上限创建任务，任务数应受并发限制、超时与服务容量约束。
+TaskGroup 在上下文退出时等待关联任务，具结构化生命周期；异常和取消行为需理解后使用。信号量限制同时进行的外部请求数，总时限限制这一批操作的等待时间。此写法仍会为输入列表创建任务；若列表可能很大，应改用固定数量 worker/队列或分批处理，并按服务配额设置并发数。
 
 ## 3. 阻塞调用和资源限制
 
