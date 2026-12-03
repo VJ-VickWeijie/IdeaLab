@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成73/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10，含修订与复验或审查通过），尚待独立审查67篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成81/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10、OPS-01～08，含修订与复验或审查通过），尚待独立审查59篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -109,19 +109,19 @@
 | AGT-08 | [MCP架构](knowledge/AGT/AGT-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
 | AGT-09 | [MCP工具服务](knowledge/AGT/AGT-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
 | AGT-10 | [MCP资源与提示](knowledge/AGT/AGT-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
-| AGT-11 | [身份认证与信任边界](knowledge/AGT/AGT-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-12 | [LangGraph](knowledge/AGT/AGT-12.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-13 | [多Agent协作](knowledge/AGT/AGT-13.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-14 | [Agent评测](knowledge/AGT/AGT-14.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-15 | [企业Agent综合项目](knowledge/AGT/AGT-15.md) | Draft（完整正文初稿，待集中独立审查） |
+| AGT-11 | [身份认证与信任边界](knowledge/AGT/AGT-11.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| AGT-12 | [LangGraph](knowledge/AGT/AGT-12.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| AGT-13 | [多Agent协作](knowledge/AGT/AGT-13.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| AGT-14 | [Agent评测](knowledge/AGT/AGT-14.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| AGT-15 | [企业Agent综合项目](knowledge/AGT/AGT-15.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
 
 ## 企业部署与运维
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| OPS-01 | [Linux基础](knowledge/OPS/OPS-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-02 | [Docker镜像](knowledge/OPS/OPS-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-03 | [Compose](knowledge/OPS/OPS-03.md) | Draft（完整正文初稿，待集中独立审查） |
+| OPS-01 | [Linux基础](knowledge/OPS/OPS-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| OPS-02 | [Docker镜像](knowledge/OPS/OPS-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
+| OPS-03 | [Compose](knowledge/OPS/OPS-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
 | OPS-04 | [配置与密钥](knowledge/OPS/OPS-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | OPS-05 | [反向代理与TLS](knowledge/OPS/OPS-05.md) | Draft（完整正文初稿，待集中独立审查） |
 | OPS-06 | [身份认证](knowledge/OPS/OPS-06.md) | Draft（完整正文初稿，待集中独立审查） |
