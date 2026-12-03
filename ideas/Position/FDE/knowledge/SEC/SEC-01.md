@@ -105,7 +105,7 @@ AI 系统需要同时考虑传统应用风险与模型特有的风险。传统�
 
 - NIST, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 - NIST, AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
-- OWASP GenAI Security Project, Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 - OWASP Threat Modeling: https://owasp.org/www-community/Threat_Modeling
 - Microsoft, Threat modeling for generative AI applications: https://learn.microsoft.com/security/ai-red-team/threat-modeling-genai
 
