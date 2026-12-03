@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成65/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～02，含修订与复验或审查通过），尚待独立审查75篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成73/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10，含修订与复验或审查通过），尚待独立审查67篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -101,14 +101,14 @@
 |---|---|---|
 | AGT-01 | [Agent与Workflow](knowledge/AGT/AGT-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
 | AGT-02 | [Tool Calling](knowledge/AGT/AGT-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
-| AGT-03 | [工具契约](knowledge/AGT/AGT-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-04 | [状态机](knowledge/AGT/AGT-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-05 | [循环与停止](knowledge/AGT/AGT-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-06 | [人工审批](knowledge/AGT/AGT-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-07 | [幂等与重试](knowledge/AGT/AGT-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-08 | [MCP架构](knowledge/AGT/AGT-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-09 | [MCP工具服务](knowledge/AGT/AGT-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-10 | [MCP资源与提示](knowledge/AGT/AGT-10.md) | Draft（完整正文初稿，待集中独立审查） |
+| AGT-03 | [工具契约](knowledge/AGT/AGT-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-04 | [状态机](knowledge/AGT/AGT-04.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-05 | [循环与停止](knowledge/AGT/AGT-05.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-06 | [人工审批](knowledge/AGT/AGT-06.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-07 | [幂等与重试](knowledge/AGT/AGT-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-08 | [MCP架构](knowledge/AGT/AGT-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-09 | [MCP工具服务](knowledge/AGT/AGT-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
+| AGT-10 | [MCP资源与提示](knowledge/AGT/AGT-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/AGT-03-10-independent-review.md） |
 | AGT-11 | [身份认证与信任边界](knowledge/AGT/AGT-11.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-12 | [LangGraph](knowledge/AGT/AGT-12.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-13 | [多Agent协作](knowledge/AGT/AGT-13.md) | Draft（完整正文初稿，待集中独立审查） |
