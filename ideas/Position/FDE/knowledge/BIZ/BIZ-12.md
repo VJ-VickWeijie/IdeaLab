@@ -89,8 +89,8 @@ FDE提供技术分析和测试证据，不代替客户批准数据访问或业�
 
 ## 练习与参考答案
 
-**练习：** 写出一页项目章程，并说明是否建议直接进入Pilot。  
-**参考答案：** 目的为减少采购员识别并核对异常订单的工作量；范围为只读候选列表和证据说明；非目标为自动操作；成功指标待基线测量后由业务负责人确定；数据、接口和权限依赖逐一指派责任人。未完成正式数据授权、规则确认和PoC评估前，不进入真实数据Pilot，只能使用合成数据验证。
+**练习：** 提交一页项目章程摘要和一份综合交付矩阵，至少覆盖 As-Is/To-Be、业务规则、数据目录与授权、责任矩阵、验收测试、风险登记、TCO情景、用户试点计划；核对跨材料的规则/范围一致性。至少列七类正常/异常测试、正式数据审批人、人工回退/停止条件及运营接收人，并建议是否进入 Pilot。  
+**参考答案要点：** 摘要说明目标为减少采购员识别/核对异常订单的工作量；范围为只读候选列表与证据说明，非目标为自动操作；指标待基线后由业务负责人确定。矩阵行至少包括日期/数量口径与业务批准人、来源字段/更新/数据用途与授权人、角色与唯一决策 A、权限拒绝/缺失/单位不兼容/超时/空结果/误导等测试、风险责任人和处置、保守/基准/乐观 TCO、试点用户/培训/反馈/降级/运营接收。比较报表或规则等非 AI 方案。正式数据未授权、规则未确认或 PoC未评估前，不进入真实数据 Pilot，只能使用合成数据验证。检查摘要、矩阵和测试的组织范围、规则版本、指标口径及停止门槛相互一致。
 
 ## 验收标准
 
@@ -98,9 +98,9 @@ FDE提供技术分析和测试证据，不代替客户批准数据访问或业�
 
 ## 参考资料
 
-- NIST AI Risk Management Framework：https://www.nist.gov/itl/ai-risk-management-framework
+- NIST AI Risk Management Framework (AI RMF) 1.0（2023；截至2026-12-03官方页面说明正在修订）：https://www.nist.gov/itl/ai-risk-management-framework
 - SAP Help Portal（须按实际产品版本和客户实现核实）：https://help.sap.com/
-- OMG BPMN：https://www.omg.org/spec/BPMN/
-- FinOps Foundation：https://www.finops.org/
+- OMG Business Process Model and Notation (BPMN) 2.0.2：https://www.omg.org/spec/BPMN/2.0.2/
+- FinOps Framework 2026（采用框架内容时核对当前官方版本）：https://www.finops.org/insights/2026-finops-framework/
 
 参考资料是框架入口，不证明案例已部署。本文无真实客户数据、生产访问或代码执行。
