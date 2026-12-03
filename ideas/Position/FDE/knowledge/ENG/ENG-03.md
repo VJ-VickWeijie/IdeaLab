@@ -212,6 +212,7 @@ batch_a = [
 ]
 batch_b = [
     {"material": "MAT-1", "plant": "0010", "stock": 7},
+    {"material": "MAT-3", "plant": "0020", "stock": 4},
 ]
 rows = batch_a + batch_b  # 明确展示两批输入的合并步骤
 
@@ -231,11 +232,13 @@ for row in rows:
     seen.add(key)
     index[key] = row
 
-    if totals.get(plant) is not None:
-        totals[plant] = totals.get(plant, 0) + row["stock"]
+    if plant not in totals:
+        totals[plant] = row["stock"]
+    elif totals[plant] is not None:
+        totals[plant] += row["stock"]
 
 print(sorted(duplicates))  # [('MAT-1', '0010')]
-print(totals)              # {'0010': None：须先裁定重复记录}
+print(totals)              # {'0010': None, '0020': 4}
 ```
 
 此答案发现重复组合后保留第一条记录，没有把第二条库存计入汇总。真实系统必须先确定两条是重复快照、分仓明细、不同批次，还是实际冲突。只有在“重复意味着同一物理记录”的定义得到确认后，才能选择覆盖、拒绝、合并或按时间戳取最新值。参考答案演示了检测，不替业务决定口径。
