@@ -104,7 +104,7 @@ LLM 接收自然语言、检索内容和工具结果后生成输出。模型擅�
 ## 参考资料
 
 - OWASP GenAI Security Project, LLM Prompt Injection Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
-- OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 - NIST AI RMF Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 - Microsoft, Prompt Shields and prompt injection: https://learn.microsoft.com/azure/ai-services/content-safety/concepts/jailbreak-detection
 
