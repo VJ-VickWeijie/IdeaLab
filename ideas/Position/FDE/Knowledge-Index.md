@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成102/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～12、INT-01～12，含修订与复验或审查通过），尚待独立审查38篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成112/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、OPS-01～12、INT-01～12，含修订与复验或审查通过），尚待独立审查28篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -136,16 +136,16 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| SEC-01 | [威胁建模](knowledge/SEC/SEC-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-02 | [数据分类与脱敏](knowledge/SEC/SEC-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-03 | [最小权限](knowledge/SEC/SEC-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-04 | [提示注入与工具滥用](knowledge/SEC/SEC-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-05 | [输出校验](knowledge/SEC/SEC-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-06 | [评测数据集](knowledge/SEC/SEC-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-07 | [指标与统计](knowledge/SEC/SEC-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-08 | [人工评审](knowledge/SEC/SEC-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-09 | [红队与回归](knowledge/SEC/SEC-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| SEC-10 | [成本质量联合验收](knowledge/SEC/SEC-10.md) | Draft（完整正文初稿，待集中独立审查） |
+| SEC-01 | [威胁建模](knowledge/SEC/SEC-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-02 | [数据分类与脱敏](knowledge/SEC/SEC-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-03 | [最小权限](knowledge/SEC/SEC-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-04 | [提示注入与工具滥用](knowledge/SEC/SEC-04.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-05 | [输出校验](knowledge/SEC/SEC-05.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-06 | [评测数据集](knowledge/SEC/SEC-06.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-07 | [指标与统计](knowledge/SEC/SEC-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-08 | [人工评审](knowledge/SEC/SEC-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-09 | [红队与回归](knowledge/SEC/SEC-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
+| SEC-10 | [成本质量联合验收](knowledge/SEC/SEC-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SEC-01-10-independent-review.md） |
 
 ## SAP与AI
 
