@@ -43,10 +43,10 @@
 
 ## 自检与验收标准
 
-本文覆盖现场节奏、事件沟通、数据安全、冲突处理和练习。案例为合成；没有客户现场访问。独立审查尚未开始。验收者应能在客户压力下坚持授权边界，同时给出可执行替代路径和可追溯行动。
+本文覆盖现场节奏、事件沟通、数据安全、冲突处理和练习。案例为合成；没有客户现场访问。验收者应能在客户压力下坚持授权边界，同时给出可执行替代路径和可追溯行动。
 
 ## 参考资料
 
-1. U.S. Digital Service, [Digital Services Playbook](https://playbook.cio.gov/)。
+1. U.S. Digital Service, [Digital Services Playbook](https://playbook.usds.gov/)。
 2. Google SRE, [Managing Incidents](https://sre.google/sre-book/managing-incidents/)。
-3. NIST, [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)。
+3. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
