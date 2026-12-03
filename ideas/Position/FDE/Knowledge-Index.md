@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成112/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、OPS-01～12、INT-01～12，含修订与复验或审查通过），尚待独立审查28篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成120/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～08、OPS-01～12、INT-01～12，含修订与复验或审查通过），尚待独立审查20篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -151,14 +151,14 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| SAP-01 | [SAP业务对象](knowledge/SAP/SAP-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-02 | [ECC与S4集成差异](knowledge/SAP/SAP-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-03 | [RFC与BAPI](knowledge/SAP/SAP-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-04 | [OData与Gateway](knowledge/SAP/SAP-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-05 | [IDoc与异步集成](knowledge/SAP/SAP-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-06 | [ABAP接口适配](knowledge/SAP/SAP-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-07 | [采购订单分析](knowledge/SAP/SAP-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| SAP-08 | [库存与单位](knowledge/SAP/SAP-08.md) | Draft（完整正文初稿，待集中独立审查） |
+| SAP-01 | [SAP业务对象](knowledge/SAP/SAP-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-02 | [ECC与S4集成差异](knowledge/SAP/SAP-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-03 | [RFC与BAPI](knowledge/SAP/SAP-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-04 | [OData与Gateway](knowledge/SAP/SAP-04.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-05 | [IDoc与异步集成](knowledge/SAP/SAP-05.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-06 | [ABAP接口适配](knowledge/SAP/SAP-06.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-07 | [采购订单分析](knowledge/SAP/SAP-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
+| SAP-08 | [库存与单位](knowledge/SAP/SAP-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/SAP-01-08-independent-review.md） |
 | SAP-09 | [MRP缺料逻辑](knowledge/SAP/SAP-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-10 | [BOM与生产](knowledge/SAP/SAP-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | SAP-11 | [QM异常闭环](knowledge/SAP/SAP-11.md) | Draft（完整正文初稿，待集中独立审查） |
