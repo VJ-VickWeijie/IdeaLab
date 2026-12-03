@@ -1,6 +1,16 @@
 # FDE 交接记录
 
-## 最新权威状态｜第二阶段前六组复验完成（2026-12-03）
+## 最新权威状态｜第二阶段前七组复验完成（2026-12-03）
+
+- 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；main HEAD `511db3fde0a204bb041f4308442078884616ed6e`。工作分支 `fde-kb-v1-stage2-review-20261203` 从该 SHA 建立；本阶段未创建 PR。
+- 正文140/140；FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～06共49篇已完成独立审查、修订与复验；独立审查49/140，待审91篇，Owner Accepted 0/140。文章仍为 Draft。
+- 最近一组 LLM-09～10、CTX-01～06 已关闭全部已知发现；逐篇记录见 `reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md`。
+- 下一包按索引顺序为 CTX-07～08、RAG-01～06（8篇）。全部模块结束后做全库一致性检查。
+- 约束：只用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
+
+---
+
+## 历史状态｜第二阶段前六组复验完成（2026-12-03）
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；main HEAD `511db3fde0a204bb041f4308442078884616ed6e`。工作分支 `fde-kb-v1-stage2-review-20261203` 从该 SHA 建立；本阶段未创建 PR。
 - 正文140/140；FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～08共41篇已完成独立审查、修订与复验；独立审查41/140，待审99篇，Owner Accepted 0/140。文章仍为 Draft。
@@ -211,3 +221,9 @@
 - 三角色独立审查 LLM-01～08。LLM-08补充了EXIF方向正规化顺序、可见图像与音频转写内容检查，并经三角色独立复验通过；其余七篇未发现需修改的问题。
 - 报告 `reviews/stage2/LLM-01-08-independent-review.md` 保存逐篇审查/复验和来源记录。Knowledge-Index 当前独立审查41/140，Owner Accepted 0/140。
 - 下一包：LLM-09～10、CTX-01～06。
+
+
+## 2026-12-03｜第七组 LLM-09～10、CTX-01～06复验完成
+- 三角色完成独立审查。修订LLM-10重试预算与SDK重试责任、CTX-01结构化消息边界/内容注入表述、CTX-06停机风险确定性升级；全部经独立角色复验。
+- 报告 `reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md` 保存逐篇审查、动态来源、修订及复验证据。Knowledge-Index 当前独立审查49/140，Owner Accepted 0/140。
+- 下一包：CTX-07～08、RAG-01～06。
