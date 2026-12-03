@@ -100,7 +100,7 @@ AI 项目的数据清单至少覆盖：原始输入、上传文件、切分后�
 - NIST Privacy Framework: https://www.nist.gov/privacy-framework
 - NIST SP 800-188, De-Identifying Government Datasets: https://csrc.nist.gov/pubs/sp/800/188/final
 - NIST AI RMF Generative AI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
-- OWASP Top 10 for LLM Applications: https://genai.owasp.org/llm-top-10/
+- OWASP GenAI Security Project, Top 10 for LLM Applications 2026: https://genai.owasp.org/top-10-for-llm-applications-2026/
 - Microsoft Presidio (PII anonymization and detection): https://microsoft.github.io/presidio/
 
 > 示例不构成隐私、法律或合规结论。实际数据处理须遵循数据责任人、隐私/法务、安全团队以及适用的合同和法规。
