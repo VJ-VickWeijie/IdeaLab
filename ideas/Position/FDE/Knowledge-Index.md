@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成33/140（FDE-01～06、BIZ-01～12、ENG-01～15，含修订与复验），尚待独立审查107篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成41/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～08，含修订与复验），尚待独立审查99篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -54,14 +54,14 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| LLM-01 | [Token与Tokenizer](knowledge/LLM/LLM-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-02 | [Transformer与Attention](knowledge/LLM/LLM-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-03 | [训练推理与微调](knowledge/LLM/LLM-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-04 | [上下文窗口](knowledge/LLM/LLM-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-05 | [采样与输出稳定性](knowledge/LLM/LLM-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-06 | [模型选型](knowledge/LLM/LLM-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-07 | [结构化输出](knowledge/LLM/LLM-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-08 | [多模态](knowledge/LLM/LLM-08.md) | Draft（完整正文初稿，待集中独立审查） |
+| LLM-01 | [Token与Tokenizer](knowledge/LLM/LLM-01.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-02 | [Transformer与Attention](knowledge/LLM/LLM-02.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-03 | [训练推理与微调](knowledge/LLM/LLM-03.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-04 | [上下文窗口](knowledge/LLM/LLM-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-05 | [采样与输出稳定性](knowledge/LLM/LLM-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-06 | [模型选型](knowledge/LLM/LLM-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-07 | [结构化输出](knowledge/LLM/LLM-07.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
+| LLM-08 | [多模态](knowledge/LLM/LLM-08.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
 | LLM-09 | [成本与延迟](knowledge/LLM/LLM-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | LLM-10 | [模型API集成](knowledge/LLM/LLM-10.md) | Draft（完整正文初稿，待集中独立审查） |
 
