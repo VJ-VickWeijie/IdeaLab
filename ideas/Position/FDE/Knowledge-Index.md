@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成26/140（FDE-01～06、BIZ-01～12、ENG-01～08，含修订与复验），尚待独立审查114篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成33/140（FDE-01～06、BIZ-01～12、ENG-01～15，含修订与复验），尚待独立审查107篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -42,13 +42,13 @@
 | ENG-06 | [虚拟环境与依赖](knowledge/ENG/ENG-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-01-08-independent-review.md） |
 | ENG-07 | [HTTP与REST](knowledge/ENG/ENG-07.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-01-08-independent-review.md） |
 | ENG-08 | [FastAPI](knowledge/ENG/ENG-08.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-01-08-independent-review.md） |
-| ENG-09 | [SQL与事务](knowledge/ENG/ENG-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-10 | [PostgreSQL](knowledge/ENG/ENG-10.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-11 | [异步与并发](knowledge/ENG/ENG-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-12 | [Git协作](knowledge/ENG/ENG-12.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-13 | [单元及集成测试](knowledge/ENG/ENG-13.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-14 | [TypeScript与前端接口](knowledge/ENG/ENG-14.md) | Draft（完整正文初稿，待集中独立审查） |
-| ENG-15 | [软件架构与重构](knowledge/ENG/ENG-15.md) | Draft（完整正文初稿，待集中独立审查） |
+| ENG-09 | [SQL与事务](knowledge/ENG/ENG-09.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-10 | [PostgreSQL](knowledge/ENG/ENG-10.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-11 | [异步与并发](knowledge/ENG/ENG-11.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-12 | [Git协作](knowledge/ENG/ENG-12.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-13 | [单元及集成测试](knowledge/ENG/ENG-13.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-14 | [TypeScript与前端接口](knowledge/ENG/ENG-14.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
+| ENG-15 | [软件架构与重构](knowledge/ENG/ENG-15.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/ENG-09-15-independent-review.md） |
 
 ## 大模型基础
 
