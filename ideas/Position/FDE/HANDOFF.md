@@ -1,3 +1,15 @@
+## 最新权威状态｜第二阶段13组复验完成（2026-12-03）
+
+- 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
+- 正文140/140；独立审查、修订与复验完成97/140，待审43篇；Owner Accepted 0/140。已审文章保持 Draft。
+- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10、OPS-01～12、INT-01～12。逐篇证据及原文/修订 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
+- 下一包按 Knowledge-Index 顺序为 AGT-11～15；随后 SEC-01～10、SAP-01～15、DEL-01～10、INT-13～15。全部模块完成后执行全库一致性检查。
+- 最近完成 INT-05～12；MCP初始化生命周期版本范围、泛化安全重试表述及过时审查状态句已处理并复验通过。证据见 `reviews/stage2/INT-05-12-independent-review.md`。
+- 状态索引已按文章 ID 重新核对，已审文章报告映射逐行对应，未审43篇仍为完整初稿待审；Owner Accepted 全部保持0。
+- 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
+
+---
+
 ## 最新权威状态｜第二阶段前十二组复验完成（2026-12-03）
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从当时 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
