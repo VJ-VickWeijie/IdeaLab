@@ -1,17 +1,17 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；140/140篇完整正文稿均已提交并回读，含补强后的FDE-01～06、BIZ-01～12。所有正文均待集中独立审查；Owner Accepted为0。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成6/140（FDE-01～06，含修订与复验），尚待独立审查134篇；Owner Accepted为0。状态与审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| FDE-01 | [角色与责任](knowledge/FDE/FDE-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| FDE-02 | [交付生命周期](knowledge/FDE/FDE-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| FDE-03 | [岗位类型与JD解读](knowledge/FDE/FDE-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| FDE-04 | [客户现场协作](knowledge/FDE/FDE-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| FDE-05 | [技术顾问伦理与边界](knowledge/FDE/FDE-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| FDE-06 | [职业迁移与能力证据](knowledge/FDE/FDE-06.md) | Draft（完整正文初稿，待集中独立审查） |
+| FDE-01 | [角色与责任](knowledge/FDE/FDE-01.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
+| FDE-02 | [交付生命周期](knowledge/FDE/FDE-02.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
+| FDE-03 | [岗位类型与JD解读](knowledge/FDE/FDE-03.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
+| FDE-04 | [客户现场协作](knowledge/FDE/FDE-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
+| FDE-05 | [技术顾问伦理与边界](knowledge/FDE/FDE-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
+| FDE-06 | [职业迁移与能力证据](knowledge/FDE/FDE-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/FDE-01-06-independent-review.md） |
 
 ## 企业业务与咨询
 
