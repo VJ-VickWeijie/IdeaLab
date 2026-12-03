@@ -54,5 +54,5 @@
 ## 参考资料
 
 1. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
-2. U.S. Digital Service, [Digital Services Playbook](https://playbook.usds.gov/)。
+2. [Digital Services Playbook (当前站点署名为 U.S. DOGE Service)](https://playbook.usds.gov/)。
 3. SAP, [SAP Activate：阶段、交付物与任务说明](https://support.sap.com/en/tools/software-logistics-tools/landscape-management-process.html)。
