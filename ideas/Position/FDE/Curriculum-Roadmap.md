@@ -60,5 +60,5 @@ C. 制造业质量异常闭环：异常记录检索、历史案例、纠正建�
 
 - Knowledge-Index 140/140篇正文已提交并回读。FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～06 共49篇已完成独立审查、逐篇修订和独立复验；所有已知发现均已关闭，49篇仍为 Draft，尚未 Owner Accepted。
 - 审查报告：`reviews/stage2/FDE-01-06-independent-review.md`、`reviews/stage2/BIZ-01-06-independent-review.md`、`reviews/stage2/BIZ-07-12-independent-review.md`、`reviews/stage2/ENG-01-08-independent-review.md`、`reviews/stage2/ENG-09-15-independent-review.md`、`reviews/stage2/LLM-01-08-independent-review.md`、`reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md`，含逐篇原文 SHA、问题、修订提交和复验证据。
-- 当前统计：正文140/140；独立审查完成73/140；Owner Accepted 0/140。作者自检不计为独立审查。
-- 当前阶段：继续按索引分组开展审查、修订和复验；下一包 OPS-01～08。全部模块完成后再检查全库一致性并提交质量报告。PR #23 已合并，commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段暂未创建 PR。最近一组证据：`reviews/stage2/AGT-03-10-independent-review.md`。AGT-08、AGT-10 已修订并复验通过。
+- 当前统计：正文140/140；独立审查完成81/140；Owner Accepted 0/140。作者自检不计为独立审查。
+- 当前阶段：继续按索引分组开展审查、修订和复验；下一包 OPS-09～12、INT-01～04。全部模块完成后再检查全库一致性并提交质量报告。PR #23 已合并，commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段暂未创建 PR。最近一组证据：`reviews/stage2/OPS-01-08-independent-review.md`。OPS-03 已修订并复验通过。
