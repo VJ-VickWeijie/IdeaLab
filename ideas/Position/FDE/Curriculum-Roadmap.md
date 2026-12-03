@@ -58,7 +58,7 @@ C. 制造业质量异常闭环：异常记录检索、历史案例、纠正建�
 
 ## 当前执行进度（2026-12-03｜第二阶段18组复验完成）
 
-- Knowledge-Index 140/140篇正文已提交并回读。独立审查、修订和复验完成127/140；Owner Accepted 0/140，已审文章仍为Draft。
+- Knowledge-Index 140/140篇正文已提交并回读。独立审查、修订和复验完成137/140；Owner Accepted 0/140，已审文章仍为Draft。
 - 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、INT-01～12。逐篇原文 SHA、问题、修订提交和复验证据见 Knowledge-Index 与 `reviews/stage2/`。
 - 当前待审13篇；按索引顺序下一包为 DEL-01～10，之后为 INT-13～15。全部模块完成后做全库一致性检查。
 - PR #23 已合并至 main，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段工作分支 `fde-kb-v1-stage2-review-20261203` 基于 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立，尚未创建 PR。
