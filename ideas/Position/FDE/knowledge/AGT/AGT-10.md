@@ -16,7 +16,7 @@
 
 对每个资源管理：
 
-- 稳定 URI/ID、来源系统、内容类型、版本/etag、更新时间和文档生效期。
+- 稳定 URI/ID、来源系统、内容类型、应用层版本/ETag（如适用）、更新时间和文档生效期。版本/ETag 是应用或扩展约定，并非 MCP 标准 Resource 字段；不要让客户端假设所有 Server 都提供它们。
 - 用户、租户、ACL、机密等级和分类信息。
 - 内容长度、分页/分块策略、引用回溯位置及删除状态。
 - 更新通知、缓存 TTL/scope、刷新与失效策略。
@@ -40,7 +40,7 @@ Prompt template 本身也可能由不可信或被攻陷的 Server 提供。对�
 
 组织批准一个 purchase_policy Resource，URI 指向现行制度内容，携带版本、生效日期、章节和 ACL。采购助手在用户授权后读取相关资源，并展示段落来源。Server 更新制度时发变更提示或更新 ETag；Host 失效旧缓存并重读。用户失去采购组权限后，Server 拒绝读取，Host 清除该会话中的引用和缓存。
 
-另有名为 summarize_policy 的 Prompt，提供“目的、适用范围、条件、例外、出处”的输出结构。Host 只在批准后的任务界面展示，验证参数并记录版本。Resource 内容仍视为可能不可信，Prompt 模板也不拥有授权权力。示例未使用任何真实制度或 MCP 实现。
+另有名为 summarize_policy 的 Prompt，提供“目的、适用范围、条件、例外、出处”的输出结构。Host 只在批准后的任务界面展示，验证参数并记录版本。资源更新时，若 Server 支持并声明相应能力，可发送列表变更或资源更新通知；Host 结合 MCP 结果提供的 ttlMs/cacheScope 提示及自身权限缓存策略决定刷新。若应用层另有 version/ETag，则明确它是应用/扩展约定，用于自身比较或失效逻辑，不是 MCP Resource 标准字段。Resource 内容仍视为可能不可信，Prompt 模板也不拥有授权权力。示例未使用任何真实制度或 MCP 实现。
 
 ## 排障与治理
 
@@ -71,6 +71,7 @@ Prompt template 本身也可能由不可信或被攻陷的 Server 提供。对�
 ## 参考资料
 
 - MCP Specification 2026-07-28, Server Resources：https://modelcontextprotocol.io/specification/2026-07-28/server/resources
+- MCP Specification 2026-07-28, Key Changes：https://modelcontextprotocol.io/specification/2026-07-28/changelog
 - MCP Specification 2026-07-28, Server Prompts：https://modelcontextprotocol.io/specification/2026-07-28/server/prompts
 - MCP 官方架构文档：https://modelcontextprotocol.io/docs/learn/architecture
 - Resources、Prompts 能力、annotations、cache hints 和订阅行为依协议版本及 Server 声明而异；以实际版本规范与 SDK 文档为准。
