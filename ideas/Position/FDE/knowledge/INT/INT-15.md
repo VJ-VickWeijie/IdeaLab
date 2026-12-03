@@ -73,12 +73,17 @@
 4. 评测只有20例怎么办？说明样本不足和偏差，展示探索性发现，不宣称统计保证，并规划扩大与分层样本。
 5. 现场演示失败怎么办？准备离线录屏/合成数据回退，并如实解释故障；不伪装实时成功。
 
+参考答案要点（第1、2题）：
+
+1. 摘要页可包含：业务问题和用户、基线/目标、方案图、本人负责部分、可复现步骤、证据链接、已验证与未验证项、权限/数据边界、风险和下一步。链接/截图不得暴露秘密或未经授权资料。
+2. 同伴反馈至少检查：10分钟内是否讲清问题与结果；个人贡献是否可辨；证据是否支撑主张；模拟与真实集成是否区分；架构/安全/失败路径是否说清；听众能否按说明复现；最不清楚的一点和一个改进建议。
+
 ## 自检与验收标准
 
-本文覆盖选题、结构、案例、追问、隐私与练习。作品集示例明确为模拟，不代表实际生产能力。独立审查尚未开始。验收时，候选人能提供可复现演示、真实证据和限制说明，并清楚区分个人贡献与团队/模型辅助。
+本文覆盖选题、结构、案例、追问、隐私与练习。作品集示例明确为模拟，不代表实际生产能力。验收时，候选人能提供可复现演示、真实证据和限制说明，并清楚区分个人贡献与团队/模型辅助。
 
 ## 参考资料
 
 1. GitHub, [About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)。
-2. NIST, [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)。
-3. U.S. Digital Service, [Digital Services Playbook](https://playbook.cio.gov/)。
+2. NIST, [AI Risk Management Framework (AI RMF 1.0；NIST 页面注明该版本正在修订)](https://www.nist.gov/itl/ai-risk-management-framework)。
+3. U.S. Digital Service, [Digital Services Playbook](https://playbook.usds.gov/)。
