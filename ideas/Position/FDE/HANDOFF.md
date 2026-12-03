@@ -2,7 +2,7 @@
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
 - 正文140/140；独立审查、修订与复验完成140/140，待审0篇；Owner Accepted 0/140。已审文章保持 Draft。
-- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～12。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
+- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～15。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
 - 下一包按 Knowledge-Index 顺序为 INT-13～15；全部模块完成后执行全库一致性检查。
 - 最近完成 DEL-01～10；DEL-06 UAT 超时场景、DEL-07 可测指标措辞和 DEL-09 SLO 示例口径的 Minor 已修订并复验关闭，10篇过时审查状态句已清理。未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/DEL-01-10-independent-review.md`。
 - 索引逐篇状态已核对：正文140、独立审查137、待审3、Owner Accepted 0。
