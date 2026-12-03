@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；140/140篇均已有正文稿，其中BIZ-09～12共4篇待补强；FDE-01已补强并回读。所有正文均待集中独立审查；Owner Accepted为0。ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～12、SEC-01～10 已新增完整正文并回读；累计100/140篇正文稿，其余40篇待建设。中文正文，保留英文术语。
+目标140篇；140/140篇均已有正文稿，其中BIZ-10～12共3篇待补强；FDE-01已补强并回读。所有正文均待集中独立审查；Owner Accepted为0。ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～12、SEC-01～10 已新增完整正文并回读；累计100/140篇正文稿，其余40篇待建设。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -25,7 +25,7 @@
 | BIZ-06 | [数据可用性评估](knowledge/BIZ/BIZ-06.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-07 | [利益相关者管理](knowledge/BIZ/BIZ-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-08 | [需求与验收条件](knowledge/BIZ/BIZ-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（待独立审查） |
+| BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-10 | [变革与用户采纳](knowledge/BIZ/BIZ-10.md) | Draft（待独立审查） |
 | BIZ-11 | [管理层沟通](knowledge/BIZ/BIZ-11.md) | Draft（待独立审查） |
 | BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（待独立审查） |
