@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成41/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～08，含修订与复验），尚待独立审查99篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成49/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～06，含修订与复验），尚待独立审查91篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -62,19 +62,19 @@
 | LLM-06 | [模型选型](knowledge/LLM/LLM-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
 | LLM-07 | [结构化输出](knowledge/LLM/LLM-07.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
 | LLM-08 | [多模态](knowledge/LLM/LLM-08.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-01-08-independent-review.md） |
-| LLM-09 | [成本与延迟](knowledge/LLM/LLM-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| LLM-10 | [模型API集成](knowledge/LLM/LLM-10.md) | Draft（完整正文初稿，待集中独立审查） |
+| LLM-09 | [成本与延迟](knowledge/LLM/LLM-09.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| LLM-10 | [模型API集成](knowledge/LLM/LLM-10.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
 
 ## Prompt与Context
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| CTX-01 | [指令与消息角色](knowledge/CTX/CTX-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-02 | [Few-shot与示例](knowledge/CTX/CTX-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-03 | [任务拆解](knowledge/CTX/CTX-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-04 | [上下文组装](knowledge/CTX/CTX-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-05 | [记忆与摘要](knowledge/CTX/CTX-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| CTX-06 | [输出约束](knowledge/CTX/CTX-06.md) | Draft（完整正文初稿，待集中独立审查） |
+| CTX-01 | [指令与消息角色](knowledge/CTX/CTX-01.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| CTX-02 | [Few-shot与示例](knowledge/CTX/CTX-02.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| CTX-03 | [任务拆解](knowledge/CTX/CTX-03.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| CTX-04 | [上下文组装](knowledge/CTX/CTX-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| CTX-05 | [记忆与摘要](knowledge/CTX/CTX-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
+| CTX-06 | [输出约束](knowledge/CTX/CTX-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md） |
 | CTX-07 | [提示注入防御](knowledge/CTX/CTX-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | CTX-08 | [Prompt版本与实验](knowledge/CTX/CTX-08.md) | Draft（完整正文初稿，待集中独立审查） |
 
