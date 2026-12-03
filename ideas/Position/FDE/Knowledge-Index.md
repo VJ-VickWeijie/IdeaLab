@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成137/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～12，含修订与复验或审查通过），尚待独立审查3篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成140/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～15，含修订与复验或审查通过），尚待独立审查0篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -198,6 +198,6 @@
 | INT-10 | [评测面试](knowledge/INT/INT-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-05-12-independent-review.md） |
 | INT-11 | [部署面试](knowledge/INT/INT-11.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-05-12-independent-review.md） |
 | INT-12 | [SAP集成面试](knowledge/INT/INT-12.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-05-12-independent-review.md） |
-| INT-13 | [业务咨询案例](knowledge/INT/INT-13.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-14 | [现场交付案例](knowledge/INT/INT-14.md) | Draft（完整正文初稿，待集中独立审查） |
-| INT-15 | [作品集答辩](knowledge/INT/INT-15.md) | Draft（完整正文初稿，待集中独立审查） |
+| INT-13 | [业务咨询案例](knowledge/INT/INT-13.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-13-15-independent-review.md） |
+| INT-14 | [现场交付案例](knowledge/INT/INT-14.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-13-15-independent-review.md） |
+| INT-15 | [作品集答辩](knowledge/INT/INT-15.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/INT-13-15-independent-review.md） |
