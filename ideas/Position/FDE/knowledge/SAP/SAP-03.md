@@ -59,11 +59,18 @@ if claim.state == SUCCESS:
 else if claim.state == PROCESSING:
     返回“处理中”，不再次调用 SAP
 else if claim.state == UNKNOWN:
-    按稳定外部引用对账；结果未明则转人工，不自动重发
-else if claim.state != 本次请求已成功认领:
+    reconcile = 按稳定外部引用对账
+    if 已找到并核实 SAP 对象:
+        记录状态为 SUCCESS
+        返回已核实结果
+    else if 能确认未执行且接口契约允许重试:
+        原子认领一次受控重试
+    else:
+        返回 UNKNOWN 并转人工，不自动重发
+else if claim.state != 本次请求已成功原子认领:
     拒绝或按明确的失败恢复策略处理
 
-external_ref = 为该业务请求生成稳定引用
+external_ref = 从请求账本读取或创建并持久化稳定引用
 调用目标系统接口(输入, external_ref, timeout)
 
 if 发生网络超时或进程结果丢失:
