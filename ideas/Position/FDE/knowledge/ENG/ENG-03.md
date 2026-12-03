@@ -206,11 +206,14 @@ print({k: sorted(v) for k, v in by_plant.items()})
 ## 10. 参考答案
 
 ```python
-rows = [
+batch_a = [
     {"material": "MAT-1", "plant": "0010", "stock": 5},
     {"material": "MAT-2", "plant": "0010", "stock": 2},
+]
+batch_b = [
     {"material": "MAT-1", "plant": "0010", "stock": 7},
 ]
+rows = batch_a + batch_b  # 明确展示两批输入的合并步骤
 
 seen = set()
 duplicates = set()
