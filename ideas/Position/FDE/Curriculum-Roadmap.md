@@ -56,9 +56,9 @@ C. 制造业质量异常闭环：异常记录检索、历史案例、纠正建�
 每篇建议覆盖概念、原理、适用及不适用场景、技术细节、企业案例、适用时的代码/流程、错误排查、练习与参考答案、验收标准和来源。正文不得以标题或简要目录冒充完整知识内容。20章基础教材不计入140篇。
 
 
-## 当前执行进度（2026-12-03｜第二阶段前四组复验完成）
+## 当前执行进度（2026-12-03｜第二阶段前五组复验完成）
 
-- Knowledge-Index 140/140篇正文已提交并回读。FDE-01～06、BIZ-01～12、ENG-01～08 共26篇已完成独立审查、逐篇修订和独立复验；所有已知发现均已关闭，26篇仍为 Draft，尚未 Owner Accepted。
-- 审查报告：`reviews/stage2/FDE-01-06-independent-review.md`、`reviews/stage2/BIZ-01-06-independent-review.md`、`reviews/stage2/BIZ-07-12-independent-review.md`、`reviews/stage2/ENG-01-08-independent-review.md`，含逐篇原文 SHA、问题、修订提交和复验证据。
-- 当前统计：正文140/140；独立审查完成26/140；Owner Accepted 0/140。作者自检不计为独立审查。
-- 当前阶段：继续按索引分组开展审查、修订和复验；下一组 ENG-09～15。全部模块完成后再检查全库一致性并提交质量报告。PR #23 已合并，commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段暂未创建 PR。
+- Knowledge-Index 140/140篇正文已提交并回读。FDE-01～06、BIZ-01～12、ENG-01～15 共33篇已完成独立审查、逐篇修订和独立复验；所有已知发现均已关闭，33篇仍为 Draft，尚未 Owner Accepted。
+- 审查报告：`reviews/stage2/FDE-01-06-independent-review.md`、`reviews/stage2/BIZ-01-06-independent-review.md`、`reviews/stage2/BIZ-07-12-independent-review.md`、`reviews/stage2/ENG-01-08-independent-review.md`、`reviews/stage2/ENG-09-15-independent-review.md`，含逐篇原文 SHA、问题、修订提交和复验证据。
+- 当前统计：正文140/140；独立审查完成33/140；Owner Accepted 0/140。作者自检不计为独立审查。
+- 当前阶段：继续按索引分组开展审查、修订和复验；下一组 LLM-01～08。全部模块完成后再检查全库一致性并提交质量报告。PR #23 已合并，commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段暂未创建 PR。
