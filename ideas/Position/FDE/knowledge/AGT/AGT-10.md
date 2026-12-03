@@ -38,7 +38,7 @@ Prompt template 本身也可能由不可信或被攻陷的 Server 提供。对�
 
 ## 企业案例：采购政策Resource与分析Prompt
 
-组织批准一个 purchase_policy Resource，URI 指向现行制度内容，携带版本、生效日期、章节和 ACL。采购助手在用户授权后读取相关资源，并展示段落来源。Server 更新制度时发变更提示或更新 ETag；Host 失效旧缓存并重读。用户失去采购组权限后，Server 拒绝读取，Host 清除该会话中的引用和缓存。
+组织批准一个 purchase_policy Resource，URI 指向现行制度内容，携带版本、生效日期、章节和 ACL。采购助手在用户授权后读取相关资源，并展示段落来源。Server 更新制度时，若已声明相应能力则发送资源变更通知；Host 按通知、MCP 返回的缓存提示和自身权限缓存策略刷新并重读。若集成还使用应用层 ETag，应明确它不是 MCP 标准字段。用户失去采购组权限后，Server 拒绝读取，Host 清除该会话中的引用和缓存。
 
 另有名为 summarize_policy 的 Prompt，提供“目的、适用范围、条件、例外、出处”的输出结构。Host 只在批准后的任务界面展示，验证参数并记录版本。资源更新时，若 Server 支持并声明相应能力，可发送列表变更或资源更新通知；Host 结合 MCP 结果提供的 ttlMs/cacheScope 提示及自身权限缓存策略决定刷新。若应用层另有 version/ETag，则明确它是应用/扩展约定，用于自身比较或失效逻辑，不是 MCP Resource 标准字段。Resource 内容仍视为可能不可信，Prompt 模板也不拥有授权权力。示例未使用任何真实制度或 MCP 实现。
 
