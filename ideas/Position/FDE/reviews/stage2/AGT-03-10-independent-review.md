@@ -108,3 +108,37 @@
 | Suggestion | 1 |
 
 首轮审查完成 8/8。AGT-08 待修订并复验；AGT-10 将按 Suggestion 澄清并复验。所有文章验收状态保持 Draft，Owner Accepted 不变。
+
+## 修订与复验记录（首轮之后追加）
+
+### AGT-08｜MCP架构
+
+- 修订提交：`f541087887dc0528abd4d22acea912ca515dda41`（区分现代无状态流程和旧版握手；更新生命周期、重连、排障与验收）
+- 最后措辞精化提交：`3d0dce88da5a7d3ae91a02cd677ea5adfd431e99`（将 clientInfo 表述准确限定为规范建议提供，而非每请求必需）
+- 最终 blob SHA：`2fed24836e6a63b4df740acaf9182dda41f35040`
+- 主代理每次提交后从工作分支回读。最终内容已由 AI/软件/安全与 FDE/交付角色分别复验。
+- 证据与结果：现代版本逐请求携带协议版本和客户端能力，server/discover 可预先发现版本/能力；现代版本无连接级 MCP initialize 会话。2025-11-25 及之前的旧版握手被单独标注；双时代兼容按版本和 transport 行为处理。应用身份/授权仍逐请求校验。排障不再把 initialize 当作当前版本通用要求。
+- 最终复验结论：首轮 Major 已解决；两位审查者重新读取最终 blob 均通过，未发现新问题或残余风险。核对来源：[MCP Versioning and Compatibility](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning)、[MCP Key Changes](https://modelcontextprotocol.io/specification/2026-07-28/changelog)。
+
+### AGT-10｜MCP资源与提示
+
+- 修订提交：`ace57bdacfa2a689de05a677fb4c96bf2c404953`
+- 最终 blob SHA：`b9b968f245483cefb3cc46a466f89e0015b7b6dc`
+- 主代理提交后回读确认。AI/软件/安全与 FDE/交付角色按最终 blob 复验。
+- 证据与结果：Resources 生命周期将 version/ETag 明确为应用或扩展约定，不是 MCP 标准 Resource 字段；企业案例也将自定义 ETag 与 MCP 标准 ttlMs/cacheScope、服务器声明的更新通知能力及 Host 自有权限缓存策略区分。
+- 最终复验结论：首轮 Suggestion 已解决；两位审查者均通过，未发现新问题或残余风险。依据：[MCP Server Resources](https://modelcontextprotocol.io/specification/2026-07-28/server/resources)、[MCP Key Changes](https://modelcontextprotocol.io/specification/2026-07-28/changelog)。
+
+### 最终处置汇总
+
+| 文章 | 首轮结论 | 是否修订 | 最终复验 | 未解决问题 |
+|---|---|---:|---|---|
+| AGT-03 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-04 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-05 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-06 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-07 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-08 | Major | 是 | 通过，技术与交付角色复验 | 无 |
+| AGT-09 | Pass | 否 | 不适用（无需修订） | 无 |
+| AGT-10 | Suggestion | 是 | 通过，技术与交付角色复验 | 无 |
+
+本组 8 篇独立审查完成。正文验收状态继续为 Draft；Owner Accepted 原值保持 0。未运行 MCP 服务、客户端或工具调用示例。
