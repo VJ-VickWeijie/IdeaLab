@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成81/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10、OPS-01～08，含修订与复验或审查通过），尚待独立审查59篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成89/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10、OPS-01～12、INT-01～04，含修订与复验或审查通过），尚待独立审查51篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -122,14 +122,14 @@
 | OPS-01 | [Linux基础](knowledge/OPS/OPS-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
 | OPS-02 | [Docker镜像](knowledge/OPS/OPS-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
 | OPS-03 | [Compose](knowledge/OPS/OPS-03.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-01-08-independent-review.md） |
-| OPS-04 | [配置与密钥](knowledge/OPS/OPS-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-05 | [反向代理与TLS](knowledge/OPS/OPS-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-06 | [身份认证](knowledge/OPS/OPS-06.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-07 | [CI/CD](knowledge/OPS/OPS-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-08 | [日志与追踪](knowledge/OPS/OPS-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-09 | [容量与限流](knowledge/OPS/OPS-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-10 | [监控与告警](knowledge/OPS/OPS-10.md) | Draft（完整正文初稿，待集中独立审查） |
-| OPS-11 | [备份与恢复](knowledge/OPS/OPS-11.md) | Draft（完整正文初稿，待集中独立审查） |
+| OPS-04 | [配置与密钥](knowledge/OPS/OPS-04.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-05 | [反向代理与TLS](knowledge/OPS/OPS-05.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-06 | [身份认证](knowledge/OPS/OPS-06.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-07 | [CI/CD](knowledge/OPS/OPS-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-08 | [日志与追踪](knowledge/OPS/OPS-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-09 | [容量与限流](knowledge/OPS/OPS-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-10 | [监控与告警](knowledge/OPS/OPS-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
+| OPS-11 | [备份与恢复](knowledge/OPS/OPS-11.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/OPS-09-12_INT-01-04-independent-review.md） |
 | OPS-12 | [Kubernetes与部署选型](knowledge/OPS/OPS-12.md) | Draft（完整正文初稿，待集中独立审查） |
 
 ## AI安全及效果评估
