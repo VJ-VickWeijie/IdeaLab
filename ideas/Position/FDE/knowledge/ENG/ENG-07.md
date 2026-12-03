@@ -1,6 +1,6 @@
 # ENG-07｜HTTP 与 REST
 
-状态：Draft（完整正文初稿，待第二阶段独立审查）。以 HTTP Semantics RFC 9110 为协议依据；API 示例为教学设计，不代表任何 SAP 系统默认接口。
+状态：Draft（独立审查、修订与复验已完成，待项目所有者验收）。以 HTTP Semantics RFC 9110 为协议依据；API 示例为教学设计，不代表任何 SAP 系统默认接口。
 
 ## 学习目标与前置知识
 
