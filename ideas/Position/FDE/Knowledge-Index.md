@@ -1,6 +1,6 @@
 # FDE 知识库 V1.0｜文章索引
 
-目标140篇；正文完成140/140，独立审查完成57/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～06，含修订与复验或审查通过），尚待独立审查83篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
+目标140篇；正文完成140/140，独立审查完成65/140（FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～02，含修订与复验或审查通过），尚待独立审查75篇；Owner Accepted为0。状态与逐篇审查证据见对应条目和 `reviews/stage2/`。中文正文，保留英文术语。
 
 ## 职业认知
 
@@ -88,19 +88,19 @@
 | RAG-04 | [Embedding](knowledge/RAG/RAG-04.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
 | RAG-05 | [向量检索](knowledge/RAG/RAG-05.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
 | RAG-06 | [关键词与混合检索](knowledge/RAG/RAG-06.md) | Draft（独立审查完成，无需修订；待项目所有者验收；见 reviews/stage2/CTX-07-08_RAG-01-06-independent-review.md） |
-| RAG-07 | [Reranking](knowledge/RAG/RAG-07.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-08 | [元数据与权限](knowledge/RAG/RAG-08.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-09 | [引用与拒答](knowledge/RAG/RAG-09.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-10 | [增量更新](knowledge/RAG/RAG-10.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-11 | [RAG评测](knowledge/RAG/RAG-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| RAG-12 | [知识库综合项目](knowledge/RAG/RAG-12.md) | Draft（完整正文初稿，待集中独立审查） |
+| RAG-07 | [Reranking](knowledge/RAG/RAG-07.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| RAG-08 | [元数据与权限](knowledge/RAG/RAG-08.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| RAG-09 | [引用与拒答](knowledge/RAG/RAG-09.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| RAG-10 | [增量更新](knowledge/RAG/RAG-10.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| RAG-11 | [RAG评测](knowledge/RAG/RAG-11.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| RAG-12 | [知识库综合项目](knowledge/RAG/RAG-12.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
 
 ## Agent与MCP
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| AGT-01 | [Agent与Workflow](knowledge/AGT/AGT-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| AGT-02 | [Tool Calling](knowledge/AGT/AGT-02.md) | Draft（完整正文初稿，待集中独立审查） |
+| AGT-01 | [Agent与Workflow](knowledge/AGT/AGT-01.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
+| AGT-02 | [Tool Calling](knowledge/AGT/AGT-02.md) | Draft（独立审查、修订与复验完成或审查通过，待项目所有者验收；见 reviews/stage2/RAG-07-12_AGT-01-02-independent-review.md） |
 | AGT-03 | [工具契约](knowledge/AGT/AGT-03.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-04 | [状态机](knowledge/AGT/AGT-04.md) | Draft（完整正文初稿，待集中独立审查） |
 | AGT-05 | [循环与停止](knowledge/AGT/AGT-05.md) | Draft（完整正文初稿，待集中独立审查） |
