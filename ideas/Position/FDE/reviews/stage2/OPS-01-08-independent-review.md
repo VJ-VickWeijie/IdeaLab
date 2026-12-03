@@ -98,3 +98,33 @@
 | Suggestion | 0 |
 
 首轮 8/8 完成。OPS-03 待修订与复验；OPS-01、OPS-02、OPS-04～08 通过，无需修订。Owner Accepted 维持 0。
+
+
+## 修订与复验记录（首轮之后追加）
+
+### OPS-03｜Docker Compose 示例
+
+- 首轮审查基线：`1bad3cf56fcdd886fa7958f0e660c7d541fc0da0`
+- 修订提交：`92bd48a35b4f57586dc73a9720e817c79b30288a`，增加 PostgreSQL healthcheck、明确秘密来源省略并补充 Docker 官方来源。
+- 后续稳健性修订提交：`ba59c1f7a4843023b85b6cb8505d54fd7edb6e06`，将 pg_isready 探针改为 `-h 127.0.0.1`，避免检查本地 Unix socket。
+- 最终 blob SHA：`2671f5ebd4cac8561043c93f294f16c630573439`
+- 每次提交后均从当前分支回读确认；未运行 Compose 示例。
+- 首轮 Minor 已解决：示例现为 db 定义 healthcheck，与 api 的 `condition: service_healthy` 匹配；保留“未运行”及省略秘密来源说明。
+- 复验时后续发现并修复的问题：最初探针不指定 host，可能在 Postgres 官方镜像使用仅 Unix socket 的初始化临时服务器期间报告 ready。最终探针显式指向 `127.0.0.1` TCP，避开该初始化 socket。技术与交付审查者重新读取最终 blob 均确认闭环，未发现新问题。
+- 来源核验：[Docker Compose startup order](https://docs.docker.com/compose/how-tos/startup-order)、[PostgreSQL 17 pg_isready](https://www.postgresql.org/docs/17/app-pg-isready.html)、[PostgreSQL official image docs](https://github.com/docker-library/docs/blob/master/postgres/content.md)。
+- 残余实施边界：探针只确认服务器接受连接，不验证应用凭证、schema 或迁移完成。自定义 POSTGRES_USER/POSTGRES_DB/端口需同步探针；应用就绪仍由应用重试、迁移检查或更高层 readiness 确认。本文明确要求按环境调整且未声称验证配置。
+
+### 最终处置汇总
+
+| 文章 | 首轮结论 | 是否修订 | 最终复验 | 未解决问题 |
+|---|---|---:|---|---|
+| OPS-01 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-02 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-03 | Minor（技术审查者列 Suggestion，分歧保留） | 是 | 通过，技术与交付角色复验 | 无；探针不能证明应用迁移/凭证 ready，按文中界限实施 |
+| OPS-04 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-05 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-06 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-07 | Pass | 否 | 不适用（无需修订） | 无 |
+| OPS-08 | Pass | 否 | 不适用（无需修订） | 无 |
+
+本组独立审查完成 8/8。文章验收状态保持 Draft；Owner Accepted 原值保持 0。
