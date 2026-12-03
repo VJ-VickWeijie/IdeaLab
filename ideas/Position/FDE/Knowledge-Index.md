@@ -28,7 +28,7 @@
 | BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-10 | [变革与用户采纳](knowledge/BIZ/BIZ-10.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-11 | [管理层沟通](knowledge/BIZ/BIZ-11.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（待独立审查） |
+| BIZ-12 | [咨询案例综合](knowledge/BIZ/BIZ-12.md) | Draft（完整正文初稿，待集中独立审查） |
 
 ## Python与软件工程
 
