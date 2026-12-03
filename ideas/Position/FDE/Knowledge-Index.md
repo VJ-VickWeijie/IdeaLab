@@ -17,12 +17,12 @@
 
 | ID | 主题 | 状态 |
 |---|---|---|
-| BIZ-01 | [业务访谈](knowledge/BIZ/BIZ-01.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-02 | [As-Is与To-Be](knowledge/BIZ/BIZ-02.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-03 | [业务流程建模](knowledge/BIZ/BIZ-03.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-04 | [场景识别与筛选](knowledge/BIZ/BIZ-04.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-05 | [业务规则与例外](knowledge/BIZ/BIZ-05.md) | Draft（完整正文初稿，待集中独立审查） |
-| BIZ-06 | [数据可用性评估](knowledge/BIZ/BIZ-06.md) | Draft（完整正文初稿，待集中独立审查） |
+| BIZ-01 | [业务访谈](knowledge/BIZ/BIZ-01.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
+| BIZ-02 | [As-Is与To-Be](knowledge/BIZ/BIZ-02.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
+| BIZ-03 | [业务流程建模](knowledge/BIZ/BIZ-03.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
+| BIZ-04 | [场景识别与筛选](knowledge/BIZ/BIZ-04.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
+| BIZ-05 | [业务规则与例外](knowledge/BIZ/BIZ-05.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
+| BIZ-06 | [数据可用性评估](knowledge/BIZ/BIZ-06.md) | Draft（独立审查、修订与复验完成，待项目所有者验收；见 reviews/stage2/BIZ-01-06-independent-review.md） |
 | BIZ-07 | [利益相关者管理](knowledge/BIZ/BIZ-07.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-08 | [需求与验收条件](knowledge/BIZ/BIZ-08.md) | Draft（完整正文初稿，待集中独立审查） |
 | BIZ-09 | [ROI与TCO](knowledge/BIZ/BIZ-09.md) | Draft（完整正文初稿，待集中独立审查） |
