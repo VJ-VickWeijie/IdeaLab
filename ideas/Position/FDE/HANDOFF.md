@@ -1,11 +1,11 @@
-## 最新权威状态｜第二阶段14组复验完成（2026-12-03）
+## 最新权威状态｜第二阶段15组复验完成（2026-12-03）
 
 - 实时基线：PR #23 已合并至 `main`，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；工作分支 `fde-kb-v1-stage2-review-20261203` 从 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立；本阶段未创建 PR。
-- 正文140/140；独立审查、修订与复验完成102/140，待审38篇；Owner Accepted 0/140。已审文章保持 Draft。
-- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、OPS-01～12、INT-01～12。逐篇证据及原文/修订 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
-- 下一包按 Knowledge-Index 顺序为 SEC-01～10；随后 SAP-01～15、DEL-01～10、INT-13～15。全部模块完成后执行全库一致性检查。
-- 最近完成 AGT-11～15，首轮与复验均留证；4篇按单篇提交修订，AGT-13无需修改。未解决问题0。详见 `reviews/stage2/AGT-11-15-independent-review.md`。
-- 状态索引已逐行核验；正文140、独立审查102、待审38、Owner Accepted 0。
+- 正文140/140；独立审查、修订与复验完成112/140，待审28篇；Owner Accepted 0/140。已审文章保持 Draft。
+- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、OPS-01～12、INT-01～12。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
+- 下一包按 Knowledge-Index 顺序为 SAP-01～15；随后 DEL-01～10、INT-13～15。全部模块完成后执行全库一致性检查。
+- 最近完成 SEC-01～10：来源版本更新、SEC-05 JSON示例、SEC-07置信区间练习和SEC-10指标名称均已复验；未解决问题0。详见 `reviews/stage2/SEC-01-10-independent-review.md`。
+- 索引逐篇状态已核对：正文140、独立审查112、待审28、Owner Accepted 0。
 - 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
 
 ---
