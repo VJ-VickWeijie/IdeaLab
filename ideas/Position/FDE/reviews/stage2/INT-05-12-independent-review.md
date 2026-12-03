@@ -152,3 +152,40 @@
 ### 最终处置
 
 本组 8 篇均首轮独立审查完成；INT-08 与 INT-12 已修订并复验，INT-05～12 的过时过程状态 Suggestion 已清理。所有文章无未解决审查发现。内容仍为 Draft，Owner Accepted 保持 0；未运行模型、MCP、SAP 或实际系统。
+
+
+## 修订与复验记录（首轮之后追加）
+
+### INT-08｜MCP版本化生命周期
+
+- 修订提交：`b783a2b07d52fe7a4940b0853a8201f6d268d8da`
+- 最终 blob SHA：`ef844e9ffb69ae011690f926d29c8ea5a81c1fbd`
+- 学习目标改为按目标协议版本解释生命周期；面试流程、练习/答案和验收标准区分 2025-06-18 等旧版 initialize/initialized 握手，以及 2026-07-28 及之后逐请求版本/能力元数据、server/discover 的无状态流程。
+- 学习者/编辑、技术/安全和 FDE/交付审查角色从最终 blob 复验通过。核对来源：[MCP 2025-06-18 Lifecycle](https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle)、[MCP 2026-07-28 Versioning](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning)。无未解决问题。
+
+### INT-12｜SAP接口重试边界与来源
+
+- 主要修订提交：`68e8a08834c1ce98461c99ee55014f0a131d2dd6`
+- 来源精化提交：`63ba22a76da2572d097e69f52613933509ba2acb`
+- 最终 blob SHA：`ede0e8800fa32992d76cc695d789454ac247d8ee`
+- 正文/练习限定：仅对经接口契约确认无副作用且允许重复的读调用有限退避重试；未知结果依接口契约查询或对账，不凭“读操作”名称推断可重试。RFC 9110 §9.2.1 与 §9.2.2 已分开链接，并说明其定义 HTTP 方法语义，不直接定义 SAP RFC/BAPI 行为。
+- 学习者/编辑、技术/安全和 FDE/交付角色复验重试正文与练习通过；技术及交付角色后续复核章节链接与来源范围，均通过。依据：[RFC 9110 §9.2.1](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.1)、[§9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)。无未解决问题。
+
+### INT-05～12｜过程状态清理
+
+已逐篇单独提交并回读，删去文末“独立审查未开始/尚未开始”过程状态，保留真实的未运行模型、未部署服务、未连接 SAP、未开展渗透或评测等范围声明。最终 blob 与提交记录见上方状态表。三位审查角色对最终稿抽查/复验确认：状态语句清理不损失教学与验证边界，所有稿件通过。
+
+### 最终处置汇总
+
+| 文章 | 首轮发现 | 修订 | 最终复验 | 未解决问题 |
+|---|---|---:|---|---|
+| INT-05 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-06 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-07 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-08 | Minor；状态句 Suggestion | 是 | 通过，三角色复验 | 无 |
+| INT-09 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-10 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-11 | Pass，状态句 Suggestion | 是（删除过程状态） | 通过 | 无 |
+| INT-12 | Minor；状态句 Suggestion | 是 | 通过，三角色复验及链接复核 | 无 |
+
+本组独立审查 8/8 完成；修订发现均关闭；正文仍为 Draft，Owner Accepted 未改变；未运行模型、SAP 或其他实际系统。
