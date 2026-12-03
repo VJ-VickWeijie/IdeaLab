@@ -4,7 +4,7 @@
 - 正文140/140；独立审查、修订与复验完成140/140，待审0篇；Owner Accepted 0/140。已审文章保持 Draft。
 - 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～15。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
 - 下一步执行全库一致性检查，模块审查工作已全部完成。
-- 最近完成 DEL-01～10；DEL-06 UAT 超时场景、DEL-07 可测指标措辞和 DEL-09 SLO 示例口径的 Minor 已修订并复验关闭，10篇过时审查状态句已清理。未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/DEL-01-10-independent-review.md`。
+- 最近完成 INT-13～15；更新 SAP Activate、NIST AI RMF 1.0 和 Digital Services Playbook 来源标注，补充 INT-15 两项作品集练习自检要点，清理3篇过时状态句。三篇均复验通过，未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/INT-13-15-independent-review.md`。
 - 索引逐篇状态已核对：正文140、独立审查137、待审3、Owner Accepted 0。
 - 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
 
