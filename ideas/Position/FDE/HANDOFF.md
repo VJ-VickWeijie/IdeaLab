@@ -4,7 +4,7 @@
 - 正文140/140；独立审查、修订与复验完成137/140，待审3篇；Owner Accepted 0/140。已审文章保持 Draft。
 - 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～15、SEC-01～10、SAP-01～15、OPS-01～12、DEL-01～10、INT-01～12。逐篇证据及 SHA 见 Knowledge-Index 和 `reviews/stage2/`。
 - 下一包按 Knowledge-Index 顺序为 INT-13～15；全部模块完成后执行全库一致性检查。
-- 最近完成 SAP-09～15；SAP-12 未清项目快照算例与 SAP-15 按日期 MRP 算例的 Minor 已修订并复验关闭，7篇过时审查状态句已清理。未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/SAP-09-15-independent-review.md`。
+- 最近完成 DEL-01～10；DEL-06 UAT 超时场景、DEL-07 可测指标措辞和 DEL-09 SLO 示例口径的 Minor 已修订并复验关闭，10篇过时审查状态句已清理。未解决 Blocker/Major/Minor 为0。详见 `reviews/stage2/DEL-01-10-independent-review.md`。
 - 索引逐篇状态已核对：正文140、独立审查127、待审13、Owner Accepted 0。
 - 约束：使用合成数据，不用雇主内部资料，不假设生产权限；不得标记 Owner Accepted，不创建或合并主 PR。
 
