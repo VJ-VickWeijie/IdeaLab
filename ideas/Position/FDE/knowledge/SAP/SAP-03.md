@@ -53,22 +53,31 @@ SAP Logical Unit of Work（SAP LUW）是一组应在一致事务边界中完成�
 ```text
 request_id = 接收并验证唯一请求ID
 claim = 在持久化请求账本中原子认领(request_id，唯一约束)
+# 返回 claim.acquired（本次是否取得处理权）以及现有记录
 
-if claim.state == SUCCESS:
-    返回已保存结果
-else if claim.state == PROCESSING:
-    返回“处理中”，不再次调用 SAP
-else if claim.state == UNKNOWN:
-    reconcile = 按稳定外部引用对账
-    if 已找到并核实 SAP 对象:
-        记录状态为 SUCCESS
-        返回已核实结果
-    else if 能确认未执行且接口契约允许重试:
-        原子认领一次受控重试
+if claim.acquired:
+    # 本次请求首次认领成功；账本状态为 PROCESSING，由本执行者继续
+    继续处理
+else:
+    existing = claim.record
+    if existing.state == SUCCESS:
+        返回已保存结果
+    else if existing.state == PROCESSING:
+        返回“处理中”，不再次调用 SAP
+    else if existing.state == UNKNOWN:
+        reconcile = 按稳定外部引用对账
+        if 已找到并核实 SAP 对象:
+            记录状态为 SUCCESS
+            返回已核实结果
+        else if 能确认未执行且接口契约允许重试:
+            claim = 原子比较并认领重试(existing.version，UNKNOWN -> PROCESSING)
+        else:
+            返回 UNKNOWN 并转人工，不自动重发
     else:
-        返回 UNKNOWN 并转人工，不自动重发
-else if claim.state != 本次请求已成功原子认领:
-    拒绝或按明确的失败恢复策略处理
+        按该既有状态的明确恢复策略处理，不直接创建
+
+if not claim.acquired:
+    停止；重新读取并返回当前状态，不调用 SAP
 
 external_ref = 从请求账本读取或创建并持久化稳定引用
 调用目标系统接口(输入, external_ref, timeout)
