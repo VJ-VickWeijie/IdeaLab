@@ -4,7 +4,7 @@
 
 ## 学习目标与前置知识
 
-读者应能说明 MCP Host、Client、Server、Tools、Resources、Prompts 的职责，描述初始化/能力协商和请求生命周期，并识别权限、认证、工具输出与传输风险。前置知识：JSON-RPC、API、Agent 工具调用和身份安全。
+读者应能说明 MCP Host、Client、Server、Tools、Resources、Prompts 的职责，按目标协议版本描述初始化/能力发现和请求生命周期，并识别权限、认证、工具输出与传输风险。前置知识：JSON-RPC、API、Agent 工具调用和身份安全。
 
 ## 1. MCP 的定位
 
@@ -20,6 +20,7 @@ MCP 统一交互协议不代表所有工具具备相同可信等级，也不自�
 - 定义 Server 身份、认证、传输、权限、资源范围与日志。
 - 工具参数做 schema 验证、限制速率/大小和业务副作用。
 - 返回结构化结果并标记来源；将工具输出视为不可信内容。
+- 按版本解释生命周期：MCP 2025-06-18 等旧版使用 initialize 请求、Server 返回协商版本/能力、Client 发送 initialized 通知；2026-07-28 及之后的现代版无该连接级握手，每个请求携带协议版本和 Client capabilities，Server 必须支持 server/discover。双时代实现按官方兼容规则区分。
 - 处理断连、超时、协议错误、版本兼容和重连。
 - 为可写工具设计显式审批、幂等、执行前预览及结果审计。
 
@@ -43,13 +44,15 @@ MCP 工具说明可能被模型误解或恶意构造输入；Server 返回的资
 2. 工具返回恶意指令如何处理？答案：视为不可信数据，不改变策略/工具权限。
 3. 只读工具是否仍需审批？答案：要基于数据敏感度、组织范围和调用场景评估；只读也可能泄露。
 4. 写操作工具的门槛？答案：独立权限、输入校验、确认/审批、幂等/结果核查、审计和回滚/补偿。
+5. 2025-06-18 规范中的 initialize 握手能否当作当前所有 MCP 实现的通用流程？答案：不能。该版本等旧版使用 initialize 握手并在初始化后通知 initialized；2026-07-28 及之后的现代协议使用逐请求版本/能力元数据，不做该握手，Server 支持 server/discover。回答时需说明目标版本和兼容行为，不把旧版流程泛化。
 
 ## 自检与验收标准
 
-本文解释协议角色、能力与企业安全边界；未运行 MCP Server。独立审查未开始。验收者应能画出 Host/Client/Server 信任关系，说明工具授权与用户身份如何传播，并设计错误恢复。
+本文解释协议角色、能力与企业安全边界；未运行 MCP Server。验收者应能区分旧版握手与现代逐请求元数据/能力发现流程，画出 Host/Client/Server 信任关系，说明工具授权与用户身份如何传播，并设计错误恢复。
 
 ## 参考资料
 
-1. Model Context Protocol, [Specification](https://modelcontextprotocol.io/specification/2025-06-18)。
-2. Model Context Protocol, [Security Best Practices](https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices)。
-3. OWASP, [Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)。
+1. Model Context Protocol, [2025-06-18 Lifecycle](https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle)（旧版握手）。
+2. Model Context Protocol, [2026-07-28 Versioning and Compatibility](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning)（现代无状态流程与旧版兼容）。
+3. Model Context Protocol, [Security Best Practices](https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices)。
+4. OWASP, [Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)。
