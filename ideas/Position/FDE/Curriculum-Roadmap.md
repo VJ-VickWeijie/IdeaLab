@@ -56,9 +56,9 @@ C. 制造业质量异常闭环：异常记录检索、历史案例、纠正建�
 每篇建议覆盖概念、原理、适用及不适用场景、技术细节、企业案例、适用时的代码/流程、错误排查、练习与参考答案、验收标准和来源。正文不得以标题或简要目录冒充完整知识内容。20章基础教材不计入140篇。
 
 
-## 当前执行进度（2026-12-03｜第二阶段前七组复验完成）
+## 当前执行进度（2026-12-03｜第二阶段13组复验完成）
 
-- Knowledge-Index 140/140篇正文已提交并回读。FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～06 共49篇已完成独立审查、逐篇修订和独立复验；所有已知发现均已关闭，49篇仍为 Draft，尚未 Owner Accepted。
-- 审查报告：`reviews/stage2/FDE-01-06-independent-review.md`、`reviews/stage2/BIZ-01-06-independent-review.md`、`reviews/stage2/BIZ-07-12-independent-review.md`、`reviews/stage2/ENG-01-08-independent-review.md`、`reviews/stage2/ENG-09-15-independent-review.md`、`reviews/stage2/LLM-01-08-independent-review.md`、`reviews/stage2/LLM-09-10_CTX-01-06-independent-review.md`，含逐篇原文 SHA、问题、修订提交和复验证据。
-- 当前统计：正文140/140；独立审查完成89/140；Owner Accepted 0/140。作者自检不计为独立审查。
-- 当前阶段：继续按索引分组开展审查、修订和复验；下一包 INT-05～12。全部模块完成后再检查全库一致性并提交质量报告。PR #23 已合并，commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段暂未创建 PR。最近一组证据：`reviews/stage2/OPS-09-12_INT-01-04-independent-review.md`。INT-04 的401规则及练习闭环已修订复验，INT-01～04的状态句已清理。
+- Knowledge-Index 140/140篇正文已提交并回读。独立审查、修订和复验完成97/140；Owner Accepted 0/140，已审文章仍为Draft。
+- 已完成范围：FDE-01～06、BIZ-01～12、ENG-01～15、LLM-01～10、CTX-01～08、RAG-01～12、AGT-01～10、OPS-01～12、INT-01～12。逐篇原文 SHA、问题、修订提交和复验证据见 Knowledge-Index 与 `reviews/stage2/`。
+- 当前待审43篇；按索引顺序下一包为 AGT-11～15，之后为 SEC-01～10、SAP-01～15、DEL-01～10、INT-13～15。全部模块完成后做全库一致性检查。
+- PR #23 已合并至 main，merge commit `3159e0ff80647e10c8ef676907579a3c069614be`；本阶段工作分支 `fde-kb-v1-stage2-review-20261203` 基于 main HEAD `511db3fde0a204bb041f4308442078884616ed6e` 建立，尚未创建 PR。
