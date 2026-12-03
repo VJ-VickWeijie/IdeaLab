@@ -65,3 +65,15 @@
 
 - Blocker：0；Major：0；Minor：2（ENG-11、ENG-13）；Suggestion：1（ENG-09）。ENG-13 的分级差异保留。
 - 第一遍审查已完成并先于修订记录。未执行 SQL/Python/Git/TypeScript 示例，未连接客户系统；代码和测试结果不作声称。全篇文章状态保持 Draft，Owner Accepted 未改变。
+
+
+## 修订与复验记录（2026-12-03）
+
+| 文章 | 最终修订提交 SHA | 最终 blob SHA | 复验角色与证据 | 结果 |
+|---|---|---|---|---|
+| ENG-09 | `d385ed5a5027be7c6a0b45d6d632d6f842f3280f` | `c9a667e2827b5c9bc88e69b1f3e534d228f0e4ce` | 学习者/编辑、资深 FDE/交付；SQL 示意止于 UPDATE；应用控制流独立标明为非 SQL 伪代码；仅 affected_rows 恰为1且业务条件通过才提交，否则回滚、报告冲突 | Suggestion 关闭；通过 |
+| ENG-11 | `f879f1cde97f49c6f4665f9fa177527923d2eac3` | `febb5fb6c0e0cc76735cb61932b244fbd5dd553b` | 学习者/编辑、资深 FDE/交付；Semaphore限制并发，批次 deadline 请求取消但不保证硬实时，要求底层客户端连接/读取超时；大输入改固定 worker/队列或分批 | Minor 关闭；通过 |
+| ENG-13 | `9641a6849cbd416dec0622df6be11f51980828c6` | `fc8b8d57e7e5d404220d2e8bc45077dfcf309ddf` | 学习者/编辑、资深 FDE/交付；未认证断言精确匹配该接口401契约，并区分已认证但无权限的独立测试 | Minor 关闭；通过 |
+
+- 修订计数：首轮及复验记录中 Blocker 0、Major 0、Minor 2、Suggestion 1。所有发现均已修订并由独立审查角色复验关闭；最终未解决问题0。
+- 文章 ENG-09、ENG-11、ENG-13 的最终版本已从当前分支回读。未执行 SQL、asyncio 或 pytest 示例；文档复验不等同数据库/API集成测试。所有条目仍为 Draft，Owner Accepted 未改变。
