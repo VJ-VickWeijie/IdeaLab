@@ -6,6 +6,8 @@
 
 ## 项目索引
 
+- [AI Mastery](ideas/AI-Mastery/README.md) · AI 深度应用与能力进阶（M0 灵感记录）
+
 - [FDE 职业学习计划](ideas/Position/FDE/README.md) · 企业 AI 前沿部署工程师（M0 资料归档）
 
 - [Marble](ideas/Marble/README.md) · 灵感记录
