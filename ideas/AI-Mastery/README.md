@@ -7,6 +7,7 @@
 - **M3 规划入口：** [实施规划](planning/M3_EXECUTION_PLAN.md)、[任务拆分](planning/M3_TASK_BREAKDOWN.md)、[验收清单](planning/M3_ACCEPTANCE.md)。
 - **M3 所有者验收：** [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并，独立复验 PASS；用户已批准 M3 验收并进入 M4。
 - **M4 首批：** [模块 01 PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 已开放，独立审查通过，等待所有者验收；未合并。
+- **M4 模块 03：** [PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 已开放，独立审查通过，等待所有者验收；未合并。
 - **M0 基线：** [PR #29](https://github.com/VJ-VickWeijie/IdeaLab/pull/29) 于 2026-12-07 合并，merge commit `bd1ff353eb434d91fe8f3216b11954828470d89e`。
 - **M1：** 四个真实独立角色已完成评审；项目所有者于 2026-12-07 明确批准 M1 结论并授权进入 M2。见[评审记录](reviews/M1_REVIEW.md)和[审批日志](decisions/APPROVALS.md)。
 - **范围：** 8 个模块，每模块 8 课，共 64 课；以用户完整任务书为准。PR #29 的 64 课候选方案是历史规划输入，之后续版本固定范围。
