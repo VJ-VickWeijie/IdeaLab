@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜跨窗口交接
 
 **最后更新：** 2026-12-07（Asia/Shanghai）  
-**当前阶段：** M4 教材建设（模块 02 审查完成，PR 准备提交）。  
+**当前阶段：** M4 教材建设（模块 02 PR #36 已开放、未合并）。  
 **当前授权：** PR #32 已合并；用户明确批准 M3 验收并进入 M4，授权按既定 M3 计划开展模块化教材建设。  
 **AI-Workflow：** 项目选择保留 V1.1 固定 SHA `939ec44036d89cd91622ab96b938be9f02479026`。
 
@@ -26,7 +26,7 @@
 
 ## 接手者下一步
 
-当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 开放、未合并。模块 03 八课与 AM-P03 已独立审查通过，PR [#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 开放、未合并。SAP 合成共享素材独立审查通过，3 项 S3 问题已修复复验；PR [#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) 开放、未合并。模块 02 八课与 AM-P02 已独立审查通过，结论见 [M4-M02_REVIEW.md](reviews/M4-M02_REVIEW.md)，批次验收见 [M4_M02_ACCEPTANCE.md](planning/M4_M02_ACCEPTANCE.md)；内容状态为 `reviewed`，未获所有者接受。Module02/P02 实操仍 `not-run`；MCP host/schema 检查为 `needs-platform-validation`。M02 角色分工使用真实独立子代理：课程架构、技术、实践写作分别由独立上下文负责，质量审查由未参与写作的独立上下文执行。仅 lock-only 依赖解析执行成功；ABAP lint、Python 向量和 SAP 环境仍 `not-run` / `needs-platform-validation`。下一步将 M02 建立独立 PR，并按 M3 批次进入模块 04。不得自动合并重要 PR。详见各批验收及审查报告。
+当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 开放、未合并。模块 03 八课与 AM-P03 已独立审查通过，PR [#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 开放、未合并。SAP 合成共享素材独立审查通过，3 项 S3 问题已修复复验；PR [#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) 开放、未合并。模块 02 八课与 AM-P02 已独立审查通过，PR [#36](https://github.com/VJ-VickWeijie/IdeaLab/pull/36) 开放、未合并；结论见 [M4-M02_REVIEW.md](reviews/M4-M02_REVIEW.md)，批次验收见 [M4_M02_ACCEPTANCE.md](planning/M4_M02_ACCEPTANCE.md)。内容状态为 `reviewed`，未获所有者接受。Module02/P02 实操仍 `not-run`；MCP host/schema 检查为 `needs-platform-validation`。M02 角色分工使用真实独立子代理：课程架构、技术、实践写作分别由独立上下文负责，质量审查由未参与写作的独立上下文执行。仅 lock-only 依赖解析执行成功；ABAP lint、Python 向量和 SAP 环境仍 `not-run` / `needs-platform-validation`。下一批为模块 04。不得自动合并重要 PR。详见各批验收及审查报告。
 
 以下是 M3 阶段历史交接记录：
 
