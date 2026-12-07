@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
 **更新日期：2026-12-07（Asia/Shanghai）**  
-**当前状态：** M4 教材建设进行中（模块 02 批次已通过独立审查并准备提交；模块 01/03 与 SAP 共用素材 PR 待验收）。PR #32 已合并，用户已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
+**当前状态：** M4 教材建设进行中（模块 02 PR #36 已开放；模块 01/03 与 SAP 共用素材 PR 待验收）。PR #32 已合并，用户已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
 
 ## 里程碑
 
@@ -11,7 +11,7 @@
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
 | M2 专业方案设计 | 已完成并获批准 | [PR #30 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)；[独立质量复验 PASS](reviews/M2_REVIEW.md)；用户已批准 M2 验收并进入 M3 | 无 |
 | M3 实施任务拆分 | 已完成并获批准 | [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
-| M4 64 篇正文与 8 个项目 | 进行中：模块 01/03 与 SAP 共享素材 PR 待验收；模块 02 独立审查通过，准备提交 | [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[模块 02 验收记录](planning/M4_M02_ACCEPTANCE.md)；[模块 02 独立审查](reviews/M4-M02_REVIEW.md) | 提交模块 02 PR 并继续按 M3 计划开展下一批。 |
+| M4 64 篇正文与 8 个项目 | 进行中：模块 01/02/03 与 SAP 共享素材 PR 待验收 | [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[PR #36](https://github.com/VJ-VickWeijie/IdeaLab/pull/36)；[模块 02 验收记录](planning/M4_M02_ACCEPTANCE.md)；[模块 02 独立审查](reviews/M4-M02_REVIEW.md) | 所有者审阅已开放批次；继续按 M3 计划开展模块 04。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后独立审查，修复后复验。 |
 | M6 导航、交付与复盘 | 未开始 | — | M5 完成并经批准后创建最终入口、进度和交接，提交最终 PR。 |
 
@@ -32,4 +32,4 @@
 
 ## 交接
 
-下一动作：提交模块 02 PR；所有者审阅 [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)、[#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)、[#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) 及模块 02 新 PR。已提交的 #33/#34/#35 均未合并。继续按 M3 批次开展模块 04。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 执行计划](planning/M3_EXECUTION_PLAN.md)、[模块 02 验收](planning/M4_M02_ACCEPTANCE.md)、[独立审查](reviews/M4-M02_REVIEW.md)、[交接文件](handoff.md)及当前 PR 状态。
+下一动作：所有者审阅 [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)、[#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)、[#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) 和 [#36](https://github.com/VJ-VickWeijie/IdeaLab/pull/36)；均开放、未合并。继续按 M3 批次开展模块 04。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 执行计划](planning/M3_EXECUTION_PLAN.md)、[模块 02 验收](planning/M4_M02_ACCEPTANCE.md)、[独立审查](reviews/M4-M02_REVIEW.md)、[交接文件](handoff.md)及当前 PR 状态。
