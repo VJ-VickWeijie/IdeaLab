@@ -26,7 +26,7 @@
 
 ## 接手者下一步
 
-当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 开放、未合并。模块 03 八课与 AM-P03 已独立审查通过，PR [#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 开放、未合并。SAP 合成共享素材也已独立审查通过，3 项 S3 文档/覆盖问题已修复复验；lock-only 解析已运行成功，ABAP lint、Python 向量和 SAP 环境仍 `not-run` / `needs-platform-validation`，准备单独提交共享素材 PR。不得自动合并重要 PR。详见各批验收及审查报告。
+当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 开放、未合并。模块 03 八课与 AM-P03 已独立审查通过，PR [#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 开放、未合并。SAP 合成共享素材独立审查通过，3 项 S3 问题已修复复验；PR [#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) 开放、未合并。仅 lock-only 依赖解析执行成功；ABAP lint、Python 向量和 SAP 环境仍 `not-run` / `needs-platform-validation`。下一批为模块 02。不得自动合并重要 PR。详见各批验收及审查报告。
 
 以下是 M3 阶段历史交接记录：
 
