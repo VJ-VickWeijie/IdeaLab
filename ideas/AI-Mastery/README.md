@@ -2,11 +2,11 @@
 
 ## 项目状态
 
-- **当前阶段：** M4 教材建设进行中；PR #32 已合并，所有者已批准 M3 验收并明确进入 M4。首批建设模块 01。
+- **当前阶段：** M4 教材建设进行中；M3 已获批准进入 M4。模块 01–06 已完成并合并（PR #33、#34、#36–#39），SAP 合成共享素材 PR #35 已合并；当前 56/64 课已完成独立审查，48/64 已随已授权合并批次进入主分支。实操证据仍按各记录保持 `not-run`。
 - **M2 验收：** [PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30) 已合并；独立复验 PASS，用户于 2026-12-07 批准 M2 验收并进入 M3。
 - **M3 规划入口：** [实施规划](planning/M3_EXECUTION_PLAN.md)、[任务拆分](planning/M3_TASK_BREAKDOWN.md)、[验收清单](planning/M3_ACCEPTANCE.md)。
 - **M3 所有者验收：** [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并，独立复验 PASS；用户已批准 M3 验收并进入 M4。
-- **M4 首批：** [模块 01 PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 已开放，独立审查通过，等待所有者验收；未合并。
+- **M4 已合并批次：** 模块 01/03（[PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)、[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)）、SAP 素材（[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)）、模块 02/04/05/06（[PR #36](https://github.com/VJ-VickWeijie/IdeaLab/pull/36)、[PR #37](https://github.com/VJ-VickWeijie/IdeaLab/pull/37)、[PR #38](https://github.com/VJ-VickWeijie/IdeaLab/pull/38)、[PR #39](https://github.com/VJ-VickWeijie/IdeaLab/pull/39)）。
 - **M0 基线：** [PR #29](https://github.com/VJ-VickWeijie/IdeaLab/pull/29) 于 2026-12-07 合并，merge commit `bd1ff353eb434d91fe8f3216b11954828470d89e`。
 - **M1：** 四个真实独立角色已完成评审；项目所有者于 2026-12-07 明确批准 M1 结论并授权进入 M2。见[评审记录](reviews/M1_REVIEW.md)和[审批日志](decisions/APPROVALS.md)。
 - **范围：** 8 个模块，每模块 8 课，共 64 课；以用户完整任务书为准。PR #29 的 64 课候选方案是历史规划输入，之后续版本固定范围。
@@ -15,7 +15,12 @@
 
 ## 阅读入口
 
-- [模块 01｜AI 基础与运作原理](curriculum/01-foundations/README.md)（8 课独立审查通过）
+- [模块 01｜AI 基础与运作原理](curriculum/01-foundations/README.md)
+- [模块 02｜工具与操作](curriculum/02-tools-operations/README.md)（[验收](planning/M4_M02_ACCEPTANCE.md)、[审查](reviews/M4-M02_REVIEW.md)）
+- [模块 03｜任务与代理协作](curriculum/03-tasks-agents/README.md)
+- [模块 04｜知识与数据管理](curriculum/04-knowledge-data-management/README.md)（[验收](planning/M4_M04_ACCEPTANCE.md)、[审查](reviews/M4-M04_REVIEW.md)）
+- [模块 05｜自动化与工作流](curriculum/05-automation-workflows/README.md)（[验收](planning/M4_M05_ACCEPTANCE.md)、[审查](reviews/M4-M05_REVIEW.md)）
+- [模块 06｜本地 AI 与多模态](curriculum/06-local-multimodal/README.md)（[验收](planning/M4_M06_ACCEPTANCE.md)、[审查](reviews/M4-M06_REVIEW.md)）
 - [课程总目录、前置关系与验收证据](curriculum/COURSE_CATALOG.md)
 - [逐课教材规范](curriculum/LESSON_STANDARD.md)
 - [能力摸底追踪矩阵](curriculum/CAPABILITY_TRACEABILITY.md)
