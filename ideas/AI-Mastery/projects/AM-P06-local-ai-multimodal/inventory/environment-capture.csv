@@ -1,0 +1,15 @@
+item,field,actual_value,version_or_unit,how_to_capture,checked_at,source_or_command,status,notes
+machine,Windows edition/build,,,,,,not-run,do not include device serial or personal username
+GPU,exact vendor/SKU/device ID,,,,,,not-run,owner-stated baseline RTX 4060 8GB; exact installed card not verified
+GPU,reported dedicated VRAM,,,,GiB,,not-run,record tool and idle/peak context; do not infer from product name
+GPU,NVIDIA driver version,,,,,,not-run,read-only inventory only; do not update
+runtime,CUDA runtime bundled/selected by application,,,,,,not-run,distinguish driver capability from toolkit/runtime version
+runtime,Python version and architecture,,,,,,not-run,record per ComfyUI environment
+runtime,PyTorch/torchvision/torchaudio versions,,,,,,not-run,include CUDA build tag if applicable
+ComfyUI,installation type (Desktop/Portable/Manual/other),,,,,,not-run,do not assume from UI experience
+ComfyUI,release/tag/commit/build,,,,,,not-run,record exact ref and date; moving main/master is insufficient for reproduction
+ComfyUI,manager/plugin manager version,,,,,,not-run,none installed or updated for this design task
+nodes,builtin/custom node class list and version/commit,,,,,,not-run,record source/license; omit personal paths
+storage,free space at experiment root,,,,GiB,,not-run,actual value blank; don't expose volume label/user directory
+system,available RAM and baseline GPU load,,,,,read-only measurement plan,not-run,timestamp measurement tool and idle state
+

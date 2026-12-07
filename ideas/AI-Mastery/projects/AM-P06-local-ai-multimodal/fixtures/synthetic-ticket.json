@@ -1,0 +1,22 @@
+{
+  "fixture_id": "SYN-P06-TICKET-001",
+  "fixture_notice": "Entirely fictional training text, authored for this project. It is not a transaction, purchase, merchant, person, or company record.",
+  "currency": "CNY",
+  "merchant_name": "示例小铺（虚构）",
+  "ticket_number": "DEMO-0001",
+  "date_local": "2030-01-15T12:00:00+08:00",
+  "items": [
+    {"item_name": "合成测试纸张", "quantity": 1, "unit_price": 3.20, "line_total": 3.20},
+    {"item_name": "虚构蓝色墨水", "quantity": 2, "unit_price": 4.10, "line_total": 8.20}
+  ],
+  "subtotal": 11.40,
+  "tax": 0.00,
+  "total": 11.40,
+  "payment_label": "模拟支付方式",
+  "personal_fields_present": false,
+  "barcode_or_qr_present": false,
+  "source_image_file": null,
+  "image_input_status": "not-created; baseline is text-only",
+  "source_hash": null
+}
+

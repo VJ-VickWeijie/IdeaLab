@@ -1,0 +1,6 @@
+asset_id,asset_role,filename,format,width_px,height_px,duration_seconds,frame_rate,source_or_prompt_ref,sha256,license_or_basis,contains_personal_data,actual_status,notes
+SYN-P06-TICKET-001,synthetic structured receipt text,synthetic-ticket.json,JSON,,,,,author-created,,author-created-synthetic,false,fixture-only,no source image attached
+SYN-P06-PROMPT-001,planned positive/negative prompt,synthetic-prompt.md,Markdown,,,,,author-created,,author-created-synthetic,false,not-submitted,not a model input/output record
+SYN-P06-INPUT-IMAGE-001,baseline image input,(none),none,,,,,none,,none,false,not-created,baseline text-to-image track uses no image input
+SYN-P06-OUT-001,placeholder future generated image,SYN-P06-OUT-001.png,PNG,512,512,,,synthetic-prompt.md,,model license to be checked,false,not-created,dimensions are a planning target not actual metadata
+
