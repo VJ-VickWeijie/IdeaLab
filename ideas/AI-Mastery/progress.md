@@ -11,7 +11,7 @@
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
 | M2 专业方案设计 | 已完成并获批准 | [PR #30 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)；[独立质量复验 PASS](reviews/M2_REVIEW.md)；用户已批准 M2 验收并进入 M3 | 无 |
 | M3 实施任务拆分 | 已完成并获批准 | [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
-| M4 64 篇正文与 8 个项目 | 进行中：模块 01/03 PR 待验收；SAP 共用素材独立审查通过，准备 PR | [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[SAP 素材验收](planning/M4_SAP_SYNTHETIC_ACCEPTANCE.md) | 由所有者审阅前两批；提交 SAP 共享素材 PR 后进入模块 02。 |
+| M4 64 篇正文与 8 个项目 | 进行中：模块 01/03 与 SAP 共享素材 PR 待验收 | [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[SAP 素材验收](planning/M4_SAP_SYNTHETIC_ACCEPTANCE.md) | 由所有者审阅前三个 PR；按 M3 计划进入模块 02。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后独立审查，修复后复验。 |
 | M6 导航、交付与复盘 | 未开始 | — | M5 完成并经批准后创建最终入口、进度和交接，提交最终 PR。 |
 
@@ -32,4 +32,4 @@
 
 ## 交接
 
-下一动作：所有者审阅 [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 和 [PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；SAP 合成共享素材已独立审查通过，接下来提交独立 PR，再进入模块 02。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 执行计划](planning/M3_EXECUTION_PLAN.md)、[交接文件](handoff.md)及当前 PR 状态。
+下一动作：所有者审阅 [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)、[#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 和 [#35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；三批均未合并。按 M3 计划接续模块 02。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 执行计划](planning/M3_EXECUTION_PLAN.md)、[交接文件](handoff.md)及当前 PR 状态。
