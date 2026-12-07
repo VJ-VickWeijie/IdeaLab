@@ -12,24 +12,14 @@ content_status: draft
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
-  - title: NIST AI RMF and Generative AI Profile
-    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
-    source_version: "AI 100-1 (2023); AI 600-1 (2024)"
+  - title: OWASP Secrets Management Cheat Sheet
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+    source_version: "动态页面，not-stated"
     checked_on: 2026-12-08
     source_type: official
-  - title: OWASP GenAI Security Project
-    url: https://genai.owasp.org/
-    source_version: "动态；以页面当前发布为准"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: Microsoft Learn Windows Sandbox
-    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview
-    source_version: "动态文档；not-stated"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: GitHub Docs Push protection
-    url: https://docs.github.com/en/code-security/concepts/secret-security/push-protection
-    source_version: "动态文档；not-stated"
+  - title: GitHub secret scanning detection scope
+    url: https://docs.github.com/en/code-security/reference/secret-security/secret-scanning-scope
+    source_version: "动态 GitHub Docs，not-stated"
     checked_on: 2026-12-08
     source_type: official
 ---
@@ -80,12 +70,11 @@ sources:
 ## 10. 知识延伸及跨领域应用
 连接 AM-02-04 与 AM-08-03。产品资格及秘密存储策略要在实际账户/平台复核。
 ## 11. 官方参考资料、版本及核实日期
-- [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), AI 100-1 (2023)；[NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), AI 600-1 (2024)。
-- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) 与 [OWASP GenAI Security Project](https://genai.owasp.org/)；动态网页，版本以页面当前发布为准。
-- [Microsoft Learn: Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview)；动态文档，版本 not-stated。
-- [GitHub Docs: Push protection](https://docs.github.com/en/code-security/concepts/secret-security/push-protection)；动态文档，版本 not-stated。
-- 本课直接来源于上述官方规范/产品文档；核实日 2026-12-08（Asia/Shanghai）。不代表已执行或认证；2027 正式学习前重查动态页面和账户资格。
+- [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)；动态页面，not-stated。
+- [GitHub secret scanning detection scope](https://docs.github.com/en/code-security/reference/secret-security/secret-scanning-scope)；动态 GitHub Docs，not-stated。
 
+OWASP 于 2026-12-08 页面核查；GitHub 文档注明检测范围和模式限制。没有读取或创建真实凭据。
+核实日：2026-12-08（Asia/Shanghai）。动态来源在 2027 正式学习前重查；官方资料不证明账户资格或实际执行结果。
 ### 实验与证据记录
 - 检查项：AM-07-03 课程练习
 - 状态：not-run
