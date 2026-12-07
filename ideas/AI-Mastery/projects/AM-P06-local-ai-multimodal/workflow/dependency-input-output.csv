@@ -1,0 +1,12 @@
+step,logical_node,dependency_or_input,source_or_version,planned_output,actual_comfyui_node_class,actual_version,status,notes
+1,N01 synthetic prompt,synthetic-prompt.md,author-created fixture,positive prompt text,,,not-run,no prompt was submitted to a model
+2,N02 checkpoint loader,checkpoint + matching encoder/VAE,not selected,model/clip/vae handles,,,not-run,all files/versions/licenses blank
+3,N03 text encoder,prompt + model-compatible tokenizer/encoder,not selected,positive conditioning,,,not-run,class name varies by model/workflow
+4,N04 optional negative encoder,negative text + matching encoder,not selected,negative conditioning,,,not-run,optional; don't assume a negative prompt improves quality
+5,N05 latent initializer,planned dimensions 512x512; batch 1,planning only,empty latent,,,not-run,planned values not a VRAM guarantee
+6,N06 sampler,approved model + seed/sampler/scheduler/steps/CFG,all TBD,sampled latent,,,not-run,settings must come from exact model documentation and later experiment log
+7,N07 decoder,model-matched VAE/decoder,not selected,RGB image tensor,,,not-run,precision/offload implementation unknown
+8,N08 save output,personal scratch directory,new folder must be verified,image file + metadata ledger,,,not-run,placeholder output does not exist
+9,measurement instrumentation,GPU/VRAM/clock/temp and wall time,tool/version blank,metrics record,,,not-run,read-only instrumentation choices must be stated in run log
+10,manual quality review,synthetic prompt + generated output,reviewer/rubric later,quality scores,,,not-run,no image/output or human score exists
+
