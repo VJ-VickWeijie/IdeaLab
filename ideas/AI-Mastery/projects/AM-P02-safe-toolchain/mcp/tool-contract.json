@@ -1,0 +1,21 @@
+{
+  "name": "lookup_synthetic_item",
+  "title": "Lookup synthetic item",
+  "description": "Read one record from the fictional AM-P02 item fixture; no writes or external access.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "item_id": {
+        "type": "string",
+        "pattern": "^SYN-ITEM-[0-9]{3}$"
+      }
+    },
+    "required": ["item_id"],
+    "additionalProperties": false
+  },
+  "annotations": {
+    "readOnlyHint": true,
+    "destructiveHint": false,
+    "openWorldHint": false
+  }
+}
