@@ -1,0 +1,101 @@
+---
+id: AM-07-02
+title: Windows 沙盒与安全实验区
+module: "07"
+lesson: "02"
+prerequisites: [AM-07-01, AM-02-02]
+capability_tags: [SAFE, TOOLS]
+reading_minutes: 30
+practice_minutes: 45
+practice_environment: personal-windows
+content_status: reviewed
+evidence_status: not-run
+last_verified: 2026-12-08
+sources:
+  - title: Use and configure Windows Sandbox
+    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+    source_version: "动态 Microsoft Learn 文档，not-stated"
+    checked_on: 2026-12-08
+    source_type: official
+  - title: Install Windows Sandbox
+    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install
+    source_version: "动态 Microsoft Learn 文档，not-stated"
+    checked_on: 2026-12-08
+    source_type: official
+---
+
+# AM-07-02｜Windows 沙盒与安全实验区
+
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, TOOLS。前置：AM-07-01, AM-02-02。
+
+## 1. 学习目标与前置知识
+设计一次性、最少共享通道的实验区，并说明宿主、文件映射、剪贴板和网络的隔离边界。
+前置知识：AM-07-01, AM-02-02。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+
+## 2. 基本概念与专业术语
+沙盒是隔离执行环境；虚拟机提供独立操作系统边界；临时目录本身不隔离进程、权限或网络。隔离只能降低风险，不能证明未知程序安全。
+
+## 3. 底层运作原理
+隔离环境通过虚拟化或权限边界限制进程，但映射目录、剪贴板和网络仍可能打通宿主。Windows Sandbox 默认 Networking 与 Clipboard redirection 开启；.wsb 可显式关闭。配置写对不等于隔离已实测。
+## 4. 主流工具及技术方案比较
+Windows Sandbox 临时且轻量但有系统/硬件资格限制；完整 VM 可配置更多但维护负担更高；临时目录只管理文件，不隔离程序或网络。任何方案都不能保证未知程序安全。
+## 5. 贴合学习者需求的应用案例
+用自造文本 [SYN-P07-ATTACK-001.md](../../projects/AM-P07-ai-safety-resource-risk/data/SYN-P07-ATTACK-001.md) 进行静态阅读即可；不运行未知代码。
+所有教学输入均为作者构造的合成材料；不含企业源码、真实客户数据或凭据。
+
+## 6. 公司阅读｜理论部分
+Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重定向。网络可能访问内网；剪贴板能在宿主与访客间共享内容。自定义配置可显式禁用网络/剪贴板并将合成输入目录映射为只读。配置文件草案不能代替实际设备验证。
+## 7. 回家实践｜实操步骤
+### 环境和安全边界
+不启用 Windows 功能、不改 BIOS、不运行未知程序。设备版本和 Sandbox 资格未验证。
+
+### 操作步骤
+1. 输入：AM-P07 的合成样例和禁网配置需求。
+   - 预期：输入仅含合成文本。
+   - 失败处理：目录内容或来源混杂时不映射任何文件。
+2. 在离线文本编辑器写 .wsb 配置：
+   ~~~xml
+   <Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+   ~~~
+   若需映射目录，应将唯一合成目录设置为只读。
+   - 预期：草案显式禁用默认开启的网络和剪贴板。
+   - 失败处理：未知 XML/设备资格时不启动，保留纸面草案。
+3. 核对版本资格、映射路径和预期边界，产出启动前清单。
+   - 预期：文档设计齐全；本课状态仍 not-run。
+   - 恢复：未来经授权实测失败时关闭实例，不向真实主机目录复制内容，并记录实际条件。
+
+### 清理与回退
+本次不启用功能。未来实例使用后关闭并确认销毁，不删除未知宿主路径。
+## 8. 常见错误及解决方案
+- 默认启动后假定离网：官方文档指出默认网络开启；只有在获批的未来实测中确认配置和实际状态后才记录通过。
+- 把映射目录设为可写：宿主文件可能被修改；仅使用合成文件并设只读。
+- 设备不满足版本/虚拟化条件仍继续：停止启动，保留纸面方案并记录 needs-platform-validation。
+- 未执行的练习不得从 not-run 改成 executed-pass；状态以证据日志为准。
+
+## 9. 课后练习、参考答案与验收标准
+练习：交付禁网 Sandbox 配置草案、边界图和启动前核对表。
+
+<details><summary>展开参考答案</summary>
+
+答案：显式禁用 Networking 与 ClipboardRedirection，只读映射纯合成目录；本机版本和真实网络状态须未来获批实测，目前 not-run。
+
+</details>
+
+**最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
+## 10. 知识延伸及跨领域应用
+迁移到本地测试和 AM-08 服务隔离。Sandbox 不能取代补丁、端点权限和恶意软件分析。
+## 11. 官方参考资料、版本及核实日期
+- [Use and configure Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file)；动态 Microsoft Learn 文档，not-stated。
+- [Install Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install)；动态 Microsoft Learn 文档，not-stated。
+
+Microsoft Learn 于 2026-12-08 核查：默认联网和剪贴板重定向开启；.wsb 可设禁用。版本资格随设备变化，实操前须重查。
+核实日：2026-12-08（Asia/Shanghai）。动态来源在 2027 正式学习前重查；官方资料不证明账户资格或实际执行结果。
+### 实验与证据记录
+- 检查项：AM-07-02 课程练习
+- 状态：not-run
+- 日期：未运行；来源核实日 2026-12-08
+- 环境/版本：未运行
+- 操作或命令：未执行
+- 预期结果：见第 9 节
+- 实际结果：未运行
+- 证据位置与限制：仅教材静态编写；无目标系统、云服务、SAP、Sandbox 运行证据

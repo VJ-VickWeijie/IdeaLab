@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
 **更新日期：2026-12-08（Asia/Shanghai）**  
-**当前状态：** M4 教材建设进行中（模块 01–06 已合并；PR #35 交付 SAP 合成共享素材）。PR #32 已合并，项目所有者已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
+**当前状态：** M4 教材建设进行中；模块 01–06 已合并，模块 07 八课及 AM-P07 位于分支 `ai-mastery-m4-module-07-20261208`，独立审查 PASS（见 reviews/M4-M07_REVIEW.md），已在 PR #40 供所有者审阅；模块 08 待 M07 合并后建设。[PR #40](https://github.com/VJ-VickWeijie/IdeaLab/pull/40) 已创建并开放，等待所有者审阅，未授权合并。正式个人学习仍计划于 2027 年开始。
 
 ## 里程碑
 
@@ -11,15 +11,15 @@
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
 | M2 专业方案设计 | 已完成并获批准 | [PR #30 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)；[独立质量复验 PASS](reviews/M2_REVIEW.md)；用户已批准 M2 验收并进入 M3 | 无 |
 | M3 实施任务拆分 | 已完成并获批准 | [PR #32 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/32)；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
-| M4 64 篇正文与 8 个项目 | 进行中：模块 01–06 已合并；模块 07 已审查，模块 08 待建设 | [模块 01/03 PR #33/#34](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2333+%2334)；[SAP 素材 PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[模块 02/04/05/06 PR #36–#39](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2336+%2337+%2338+%2339) | 后续批次 PR #40 及之后不在本次授权范围。 |
+| M4 64 篇正文与 8 个项目 | 进行中：01–06 已合并；07 独立审查 PASS、待所有者审阅；08 待 07 合并后建设 | [模块 01/03 PR #33/#34](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2333+%2334)；[SAP 素材 PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[模块 02/04/05/06 PR #36–#39](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2336+%2337+%2338+%2339) | 后续批次 PR #40 及之后不在本次授权范围。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后开展全量独立审查、修复和复验。 |
 | M6 导航、交付与复盘 | 未开始 | — | M5 完成并经批准后更新最终入口、进度和交接。 |
 
 ## 当前计数
 
 - 设计中的课程：64 / 64。
-- M4 已形成正文：56 / 64；独立内容审查通过：56 / 64；已合并并获所有者授权：48 / 64。
-- 模块项目设计：8 / 8；项目实操运行：0 / 8。
+- M4 已形成正文：56 / 64（48 课已合并，8 课 M07 已独立审查并等待 PR）；有可核验独立审查通过记录：56 / 64（含分支中的 M07）；当前 main 中已合并：48 / 64。M07 审查记录和缺陷修复已列入开放 PR #40。
+- M3 模块项目设计：8 / 8；M4 项目包：P01–P06 已合并、P07 设计包独立静态审查 PASS，待 PR #40 所有者审阅、P08 待建设；项目实操运行：0 / 8。
 - SAP 示例、abaplint、Python 向量、检索/embedding、自动化脚本、模型/GPU/多模态实操：未运行。SAP 项目另有一次 lock-only 依赖解析记录，不代表代码测试通过。
 - 最终术语表、能力报告、2027 路线图和独立质量报告：尚待后续阶段建设。
 
@@ -32,4 +32,4 @@
 
 ## 交接
 
-模块 01–06 的内容批次已按序合并；SAP 共用素材由 PR #35 合并。模块 07 已审查，模块 08 尚待建设。下一批 PR #40 及之后不在本次合并授权范围。跨窗口接手时，先读项目入口、批准记录、M3 执行计划、当前进度和 PR 实时状态。
+模块 01–06 内容与 SAP 共用素材已合并。此前 main 中的交接曾记模块 07 已审查，但初始核对未找到其课程或审查文件，因此修正了证据记录；本分支现已形成八课与 AM-P07，并由独立子代理复验 PASS。可核验通过数现为 56/64。[PR #40](https://github.com/VJ-VickWeijie/IdeaLab/pull/40) 已开放供所有者审阅。模块 08 仅在 PR #40 经所有者合并后继续。PR #40 及后续 PR 均无合并授权。跨窗口接手时，先读项目入口、批准记录、M3 执行计划、当前进度和 PR 实时状态。
