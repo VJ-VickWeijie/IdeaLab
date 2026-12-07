@@ -46,12 +46,9 @@ sources:
 数据分类应由所有者和组织政策定义。公开不等于无许可限制；个人/内部/敏感资料不能因脱敏而自动允许外发。真正合成素材须由教学作者虚构，不能只给真实数据改名。
 
 ## 3. 底层运作原理
-逐跳检查数据流：来源、处理位置、工具权限、输出/日志、保留方式。共享 SAP 素材存在三类不同验证：abaplint 静态检查、Python 参考实现/合成向量、获批 SAP 环境验证，任何一层均不替代其他层。
-
+数据经来源、处理、工具、输出和日志流动，每一跳都要核目的与许可。共享 SAP 素材三层证据为 abaplint 静态检查、Python参考实现/向量、获批 SAP 环境测试；不能互相推导。lock-only 也不是安装或测试。
 ## 4. 主流工具及技术方案比较
-真实样本相关性高但有数据边界风险，本任务禁止使用；合成材料安全可控但不能代表业务现实；脱敏材料仍可能重识别或保留敏感规则。
-比较限于官方规范和文件资料；本课没有运行性能比较。
-
+生产样本关联性高但本任务禁止；真正合成样本可控但不代表业务；脱敏资料仍可能重识别或暴露商业规则，未经许可不能用。
 ## 5. 贴合学习者需求的应用案例
 引用共享目录 ../../projects/sap-abap-synthetic/README.md。其 SYN-MAT 标识和教学点数均为虚构；日志明确 Python/abaplint 未运行，SAP 环境需平台验证。
 所有教学输入均为作者构造的合成材料；不含企业源码、真实客户数据或凭据。
@@ -71,10 +68,15 @@ sources:
 错误例：真实业务规则换名后上传（→重新独立构造）；Python 结果推成 ABAP 通过（→分层陈述）；旧日志覆盖 main 新状态（→重读实时文件）。
 - 未执行的练习不得从 not-run 改成 executed-pass；状态以证据日志为准。
 ## 9. 课后练习、参考答案与验收标准
-练习：填写证据矩阵。参考状态：abaplint not-run、Python vectors not-run、SAP needs-platform-validation；仅有 lock-only 元数据解析记录。
-参考答案要点：练习：填写证据矩阵。参考状态：abaplint not-run、Python vectors not-run、SAP needs-platform-validation；仅有 lock-only 元数据解析记录。  
-最低验收：产物包含明确输入、权限/边界、证据状态和限制；不得填写虚构实测结果。课程内容审查不改变实践证据状态。
+练习：用共享 README/run-log 填数据边界表和三层证据矩阵。
 
+<details><summary>展开参考答案</summary>
+
+答案：按当前 main 记录：abaplint not-run、Python vectors not-run、SAP needs-platform-validation；lock-only 仅依赖元数据解析。
+
+</details>
+
+**最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
 连接 AM-04-04 和 AM-08-06。真实 SAP release/行为需要获批平台验证。
 ## 11. 官方参考资料、版本及核实日期
