@@ -8,7 +8,7 @@ capability_tags: [RESOURCE, TASK]
 reading_minutes: 30
 practice_minutes: 45
 practice_environment: personal-windows
-content_status: draft
+content_status: reviewed
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
