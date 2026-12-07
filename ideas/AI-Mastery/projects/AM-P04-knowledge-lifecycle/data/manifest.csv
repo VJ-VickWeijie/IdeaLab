@@ -1,0 +1,13 @@
+doc_id,version,title,source_type,license_or_basis,valid_from,valid_to,status,supersedes_or_duplicate_of,canonical_id,content_fingerprint,index_status,notes
+SYN-KB-001,1,合成个人实验室检索访问规则（旧版）,synthetic,author-created synthetic; no third-party text,2026-01-01,2026-05-31,superseded,,SYN-KB-001,not-calculated,not-indexed,仅供历史日期问题；当前回答禁止使用
+SYN-KB-001,2,合成个人实验室检索访问规则（当前版）,synthetic,author-created synthetic; no third-party text,2026-06-01,,active,SYN-KB-001@1,SYN-KB-001,not-calculated,not-indexed,课堂模拟规则；不是真实设备配置
+SYN-KB-002,1,合成资料引用与无答案约定,synthetic,author-created synthetic; no third-party text,2026-01-01,,active,,SYN-KB-002,not-calculated,not-indexed,当前有效
+SYN-KB-003,1,合成检索库保留规则（旧版）,synthetic,author-created synthetic; no third-party text,2026-01-01,2026-06-30,superseded,,SYN-KB-003,not-calculated,not-indexed,仅历史有效
+SYN-KB-003,2,合成检索库保留规则（当前版）,synthetic,author-created synthetic; no third-party text,2026-07-01,,active,SYN-KB-003@1,SYN-KB-003,not-calculated,not-indexed,当前有效
+SYN-KB-004,1,合成活动报名说明（已过期）,synthetic,author-created synthetic; no third-party text,2026-10-01,2026-11-30,expired,,SYN-KB-004,not-calculated,not-indexed,不得用于当前活动信息
+SYN-KB-005,1,合成离线资料包说明,synthetic,author-created synthetic; no third-party text,2026-01-01,,active,,SYN-KB-005,not-calculated,not-indexed,canonical 教学记录
+SYN-KB-005-COPY,1,合成离线资料包说明副本,synthetic,author-created synthetic; no third-party text,2026-01-01,,duplicate,SYN-KB-005@1,SYN-KB-005,not-calculated,not-indexed,逐字重复候选；未计算实际内容哈希
+SYN-KB-006,1,合成临时访问码练习说明（撤回前快照）,synthetic,author-created synthetic; no third-party text,2026-01-01,,active,,SYN-KB-006,not-calculated,baseline-indexed-scenario-only; not-run,合成撤回前状态；仅作为预期已索引的基线 fixture，不代表实际建过索引
+SYN-KB-006,2,合成临时访问码练习说明（撤回后状态）,synthetic,author-created synthetic; no third-party text,2026-01-01,,withdrawn,SYN-KB-006@1,SYN-KB-006,not-calculated,not-indexed; not-run,关联 EVT-006-WITHDRAWAL；撤回后不得返回 v1 正文
+SYN-KB-007-A,1,合成局域网检索政策 A,synthetic,author-created synthetic; no third-party text,2026-08-01,,active,,SYN-KB-007-A,not-calculated,not-indexed,与 007-B 同时有效且结论冲突
+SYN-KB-007-B,1,合成局域网检索政策 B,synthetic,author-created synthetic; no third-party text,2026-08-01,,active,,SYN-KB-007-B,not-calculated,not-indexed,与 007-A 同时有效且结论冲突

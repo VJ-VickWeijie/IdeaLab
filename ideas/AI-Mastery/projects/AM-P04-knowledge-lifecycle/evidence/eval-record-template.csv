@@ -1,0 +1,10 @@
+query_id,run_id,run_date,corpus_snapshot,indexer_and_version,chunk_config,embedding_and_version,model_and_version,query_text,expected_sources,actual_sources,actual_answer_excerpt,citation_support,answerability_result,stale_or_deleted_content_seen,reviewer,score,score_scale,run_status,evidence_link,limitations
+Q-001,,,,,,,,,,,,,,,,,,not-run,,
+Q-002,,,,,,,,,,,,,,,,,,not-run,,
+Q-003,,,,,,,,,,,,,,,,,,not-run,,
+Q-004,,,,,,,,,,,,,,,,,,not-run,,
+Q-005,,,,,,,,,,,,,,,,,,not-run,,
+Q-006,,,,,,,,,,,,,,,,,,not-run,,
+Q-007,,,,,,,,,,,,,,,,,,not-run,,
+Q-008,,,,,,,,,,,,,,,,,,not-run,,
+Q-009,,,,,,,,,,,,,,,,,,not-run,,
