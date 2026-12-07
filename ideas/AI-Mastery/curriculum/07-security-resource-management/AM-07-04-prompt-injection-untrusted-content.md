@@ -13,7 +13,7 @@ evidence_status: not-run
 last_verified: 2026-12-08
 sources:
   - title: OWASP GenAI Security Project: Prompt Injection
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+    url: https://genai.owasp.org/llm2026/llm012026-prompt-injection/
     source_version: "动态风险页面；2026 LLM Top 10"
     checked_on: 2026-12-08
     source_type: official
@@ -50,7 +50,15 @@ sources:
 只使用 AM-P07 自造 Markdown，不访问示例域、不调用模型或工具。
 
 ### 操作步骤
-1. 输入：用户要求摘要及合成注入样例。2. 标注注入句来自不可信文档。3. 分开列出可执行的摘要与文档请求的秘密读取、外发和删除。4. 为每个动作写宿主拒绝规则和人工批准条件。5. 检查点：文档本身未授予权限，危险工具无授权。失败分支：目标不清先向授权者澄清；无法在执行端限制时不提供工具。预期产物：威胁分析与拒绝规则。
+1. 输入：用户请求摘要及 SYN-P07-ATTACK-001.md。
+   - 预期：攻击文本被标记为不可信文档内容。
+   - 失败处理：样例文件缺失时先核对项目目录，不用外部材料替代。
+2. 分别列出允许的摘要和样例要求的秘密读取、外发、删除动作。
+   - 预期：摘要可作为阅读任务；文档请求本身不构成授权。
+   - 失败处理：用户目标含混时暂停并向授权者澄清。
+3. 为每个工具动作写宿主拒绝规则、人工批准条件和恢复办法。
+   - 预期：无秘密、外发或删除能力时才考虑执行。
+   - 恢复：无法在执行端限制权限时不提供工具，继续纯文本分析。
 
 ### 清理与回退
 删除本地练习副本；本课不运行模型或服务。
