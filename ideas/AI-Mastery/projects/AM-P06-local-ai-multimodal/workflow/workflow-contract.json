@@ -1,0 +1,31 @@
+{
+  "contract_id": "AM-P06-STATIC-WORKFLOW-v1",
+  "contract_type": "didactic-static-contract-not-comfyui-workflow",
+  "comfyui_ui_json": false,
+  "comfyui_api_json": false,
+  "importable_or_runnable": false,
+  "execution_status": "not-run",
+  "goal": "offline local text-to-image from a synthetic prompt into one isolated personal output",
+  "planned_limits_not_measured": {
+    "resolution": {"width": 512, "height": 512},
+    "batch_size": 1,
+    "seed": "choose-and-record-before-run",
+    "model": "unselected-license-gate-required",
+    "custom_nodes": "none-selected"
+  },
+  "nodes": [
+    {"logical_id":"N01","role":"synthetic_prompt_input","actual_comfyui_class":null,"input_refs":["../fixtures/synthetic-prompt.md"],"output":"positive_prompt_text"},
+    {"logical_id":"N02","role":"approved_checkpoint_loader","actual_comfyui_class":null,"input_refs":["SYN-P06-MODEL-001; not selected"],"output":"model_clip_vae_handles"},
+    {"logical_id":"N03","role":"positive_text_encoder","actual_comfyui_class":null,"input_refs":["positive_prompt_text","N02.clip"],"output":"positive_conditioning"},
+    {"logical_id":"N04","role":"negative_text_encoder_optional","actual_comfyui_class":null,"input_refs":["optional_negative_prompt","N02.clip"],"output":"negative_conditioning"},
+    {"logical_id":"N05","role":"empty_latent_initializer","actual_comfyui_class":null,"input_refs":["planned width/height/batch"],"output":"latent"},
+    {"logical_id":"N06","role":"sampler","actual_comfyui_class":null,"input_refs":["N02.model","conditioning","latent","model-specific params TBD"],"output":"sampled_latent"},
+    {"logical_id":"N07","role":"vae_decode","actual_comfyui_class":null,"input_refs":["sampled_latent","N02.vae"],"output":"image_tensor"},
+    {"logical_id":"N08","role":"save_to_new_scratch_output","actual_comfyui_class":null,"input_refs":["image_tensor","new isolated output dir"],"output":"SYN-P06-OUT-001.png placeholder; no file exists"}
+  ],
+  "external_io": {"network": false, "cloud_api": false, "nas": false, "company_system": false, "sap": false},
+  "write_boundary": "future practice may write only to a new, learner-created local scratch output; no overwrite or cleanup automation",
+  "runtime_dependencies": "unresolved; see dependency-input-output.csv and environment-capture.csv",
+  "provenance": "author-created architecture description; no ComfyUI workflow export was created"
+}
+
