@@ -3,6 +3,7 @@
 ## 项目状态
 
 - **当前阶段：** M2 专业方案设计进行中；所有者已明确授权 M2。M2 交付评审后再由所有者决定是否进入 M3。
+- **M2 验收入口：** [PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30) 已开放，独立复验 PASS，等待项目所有者审阅 M2 交付及决定是否进入 M3。
 - **M0 基线：** [PR #29](https://github.com/VJ-VickWeijie/IdeaLab/pull/29) 于 2026-12-07 合并，merge commit `bd1ff353eb434d91fe8f3216b11954828470d89e`。
 - **M1：** 四个真实独立角色已完成评审；项目所有者于 2026-12-07 明确批准 M1 结论并授权进入 M2。见[评审记录](reviews/M1_REVIEW.md)和[审批日志](decisions/APPROVALS.md)。
 - **范围：** 8 个模块，每模块 8 课，共 64 课；以用户完整任务书为准。PR #29 的 64 课候选方案是历史规划输入，之后续版本固定范围。
