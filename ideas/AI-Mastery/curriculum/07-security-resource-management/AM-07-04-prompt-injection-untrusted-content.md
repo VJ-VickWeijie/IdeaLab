@@ -12,7 +12,7 @@ content_status: draft
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
-  - title: OWASP GenAI Security Project: Prompt Injection
+  - title: OWASP GenAI Security Project: LLM01:2026 Prompt Injection
     url: https://genai.owasp.org/llm2026/llm012026-prompt-injection/
     source_version: "动态风险页面；2026 LLM Top 10"
     checked_on: 2026-12-08
@@ -78,7 +78,7 @@ sources:
 ## 10. 知识延伸及跨领域应用
 连接 AM-04-03、AM-05-03、AM-08-05。过滤器不能保证阻断所有注入。
 ## 11. 官方参考资料、版本及核实日期
-- [OWASP GenAI Security Project: Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)；动态风险页面；2026 LLM Top 10。
+- [OWASP GenAI Security Project: LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/)；动态风险页面；2026 LLM Top 10。
 - [NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)；AI 600-1 (2024)。
 
 OWASP 2026 Prompt Injection 风险页面和 NIST AI 600-1 于 2026-12-08 核查；仅作为风险分类与治理来源，不声称测试通过。
