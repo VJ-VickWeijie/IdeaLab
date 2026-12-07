@@ -1,0 +1,9 @@
+{"case_id":"SYN-01","material_code":"SYN-MAT-001","amount_points":0,"urgent_flag":"","expected_action":"A","rationale":"合法最小值且无紧急标记，低于阈值"}
+{"case_id":"SYN-02","material_code":"SYN-MAT-002","amount_points":4999,"urgent_flag":"","expected_action":"A","rationale":"阈值前一整数点数"}
+{"case_id":"SYN-03","material_code":"SYN-MAT-003","amount_points":5000,"urgent_flag":"","expected_action":"R","rationale":"阈值包含等于"}
+{"case_id":"SYN-04","material_code":"SYN-MAT-004","amount_points":5001,"urgent_flag":"","expected_action":"R","rationale":"高于阈值"}
+{"case_id":"SYN-05","material_code":"SYN-MAT-005","amount_points":1,"urgent_flag":"U","expected_action":"R","rationale":"紧急标志使低点数行进入复核"}
+{"case_id":"SYN-06","material_code":"SYN-MAT-006","amount_points":5000,"urgent_flag":"U","expected_action":"R","rationale":"阈值与紧急标志同时满足"}
+{"case_id":"SYN-07","material_code":"SYN-MAT-007","amount_points":-1,"urgent_flag":"","expected_action":"I","rationale":"负点数无效"}
+{"case_id":"SYN-08","material_code":"SYN-MAT-008","amount_points":1,"urgent_flag":"X","expected_action":"I","rationale":"非许可紧急标记无效"}
+{"case_id":"SYN-09","material_code":"SYN-MAT-009","amount_points":true,"urgent_flag":"","expected_action":"I","rationale":"Python 边界拒绝 bool（虽为 int 子类）；仅用于 Python harness，不模拟 ABAP TYPE i 转换"}
