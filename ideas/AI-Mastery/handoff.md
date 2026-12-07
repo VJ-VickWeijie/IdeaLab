@@ -26,8 +26,7 @@
 
 ## 接手者下一步
 
-当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 开放、未合并。模块 03 八课与 AM-P03 已独立审查通过，1 项 S3 来源题名修正并复验；PR [#34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34) 开放、未合并。两批全部实操仍为 `not-run`。SAP 合成共享素材由技术作者起草，正在核对版本、配置与来源，未运行 lint 或向量。不得自动合并重要 PR。详见两个模块的批次验收及审查报告。
-
+当前 M4 已获授权。模块 01 八课和 AM-P01 已独立审查通过，PR #33 已合并。模块 03 八课和 AM-P03 已独立审查通过，PR #34 开放、未合并。两批实操均为 `not-run`。SAP 合成共享素材 PR #35 开放、未合并；独立审查 PASS，相关实验仍未运行。不得自动合并重要 PR。
 以下是 M3 阶段历史交接记录：
 
 1. 核对 `main` 与 ID-Label/AGENTS/GOVERNANCE/AI_WORKFLOW_INTEGRATION 是否变化；按项目入口确认 Direct 记录和历史 AI-Workflow SHA。
