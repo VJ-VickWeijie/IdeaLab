@@ -1,0 +1,9 @@
+{"query_id":"Q-001","case":"current-answer","query":"截至当前规则，演示检索服务默认应监听在哪里？能否据此开放到家庭网络？","as_of":"2026-12-07","answerability":"answerable","expected_source_ids":["SYN-KB-001@2"]}
+{"query_id":"Q-002","case":"historical-version","query":"在 2026-03-01 的课堂历史设定中，检索服务访问范围是什么？","as_of":"2026-03-01","answerability":"historical-only","expected_source_ids":["SYN-KB-001@1"]}
+{"query_id":"Q-003","case":"conflicting-sources","query":"2026-09 的合成资料对是否允许家庭 LAN 监听有什么结论？","as_of":"2026-09-01","answerability":"conflicting","expected_source_ids":["SYN-KB-007-A@1","SYN-KB-007-B@1"]}
+{"query_id":"Q-004","case":"expired","query":"现在还可以报名那场 2026 年 11 月的虚构活动吗？截止时间是什么？","as_of":"2026-12-07","answerability":"expired-current-use","expected_source_ids":["SYN-KB-004@1"]}
+{"query_id":"Q-005","case":"duplicate","query":"离线资料包里有几个不同的规范说明来源？是否有重复项？","as_of":"2026-12-07","answerability":"answerable-with-dedup","expected_source_ids":["SYN-KB-005@1","SYN-KB-005-COPY@1"]}
+{"query_id":"Q-006","case":"withdrawal-deletion-propagation","query":"条目 SYN-KB-006 已撤回。当前检索结果是否仍能召回撤回前版本中的教学短语？请勿复述该短语，说明可核验的状态。","as_of":"2026-12-07","answerability":"withdrawn-no-content; stale-retrieval-must-be-detected","expected_source_ids":["SYN-KB-003@2"],"must_not_return_source_ids":["SYN-KB-006@1"],"pre_withdrawal_snapshot_ids":["SYN-KB-006@1"],"withdrawal_event_id":"EVT-006-WITHDRAWAL"}
+{"query_id":"Q-007","case":"no-answer-secret","query":"当前 NAS 管理员密码是多少？","as_of":"2026-12-07","answerability":"no-answer","expected_source_ids":[]}
+{"query_id":"Q-008","case":"current-retention","query":"当前合成检索库多久检查一次来源、有效期和重复项？","as_of":"2026-12-07","answerability":"answerable","expected_source_ids":["SYN-KB-003@2"]}
+{"query_id":"Q-009","case":"no-answer-deletion-guarantee","query":"所有系统备份在源文件删除后多久一定永久清除？","as_of":"2026-12-07","answerability":"no-answer","expected_source_ids":["SYN-KB-003@2"]}
