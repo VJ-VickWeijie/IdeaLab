@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
 **更新日期：2026-12-08（Asia/Shanghai）**  
-**当前状态：** M4 教材建设进行中；模块 01–06 已合并，模块 07 草稿位于分支 `ai-mastery-m4-module-07-20261208`，独立审查 PASS（见 reviews/M4-M07_REVIEW.md），待 PR #40 所有者审阅；模块 08 待 M07 合并后建设。[PR #40](https://github.com/VJ-VickWeijie/IdeaLab/pull/40) 已创建并开放，等待所有者审阅，未授权合并。正式个人学习仍计划于 2027 年开始。
+**当前状态：** M4 教材建设进行中；模块 01–06 已合并，模块 07 八课及 AM-P07 位于分支 `ai-mastery-m4-module-07-20261208`，独立审查 PASS（见 reviews/M4-M07_REVIEW.md），已在 PR #40 供所有者审阅；模块 08 待 M07 合并后建设。[PR #40](https://github.com/VJ-VickWeijie/IdeaLab/pull/40) 已创建并开放，等待所有者审阅，未授权合并。正式个人学习仍计划于 2027 年开始。
 
 ## 里程碑
 
