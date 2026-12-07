@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "SYN-ITEM-001",
+      "label": "虚构连接器",
+      "quantity_points": 3,
+      "status": "training-only"
+    },
+    {
+      "id": "SYN-ITEM-002",
+      "label": "虚构传感器",
+      "quantity_points": 0,
+      "status": "training-only"
+    }
+  ]
+}
