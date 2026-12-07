@@ -1,0 +1,34 @@
+{
+  "dataset_id": "SYN-P05-DATASET-v1",
+  "synthetic_notice": "All records below are author-created fictional training fixtures. No real person, organization, SAP, NAS, ticket, or production record is represented.",
+  "records": [
+    {
+      "record_id": "SYN-P05-REC-001",
+      "record_version": 1,
+      "category": "course-note",
+      "summary": "DEMO: 课程练习输入已准备；该记录只用于自动化状态教学。",
+      "content_hash_label": "SYNTHETIC-HASH-A1",
+      "status": "active",
+      "allowed_actions": ["summarize", "copy-summary"]
+    },
+    {
+      "record_id": "SYN-P05-REC-002",
+      "record_version": 2,
+      "category": "workflow-note",
+      "summary": "DEMO: 第二条合成资料用于模拟临时错误与恢复状态。",
+      "content_hash_label": "SYNTHETIC-HASH-B2",
+      "status": "active",
+      "allowed_actions": ["summarize", "copy-summary"]
+    },
+    {
+      "record_id": "SYN-P05-REC-003",
+      "record_version": 1,
+      "category": "restricted-scenario",
+      "summary": "DEMO: 合成敏感级别标签，仅用于演练审批范围拒绝。",
+      "content_hash_label": "SYNTHETIC-HASH-C1",
+      "status": "restricted-training-only",
+      "allowed_actions": ["summarize"]
+    }
+  ]
+}
+

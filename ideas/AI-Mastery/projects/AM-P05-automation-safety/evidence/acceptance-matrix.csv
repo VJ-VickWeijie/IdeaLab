@@ -1,0 +1,12 @@
+check_id,assertion,method,expected_evidence,actual_result,status,evidence_link,reviewer,limitations
+P05-01,Schema拒绝未知动作和未知record ID,静态检查及未来本地mock输入,逐事件reason code,,not-run,,,尚未实现或运行
+P05-02,Dry-run默认不产生持久副作用,未来在合成临时副本观察前后文件清单,dry-run摘要及前后清单,,not-run,,,当前未运行
+P05-03,相同幂等key重放不会增加输出,未来双次本地mock运行,前后output ID/数量及run-state,,not-run,,,当前未运行
+P05-04,缺失或范围不符审批阻断模拟写入,未来审批负例,blocked状态和reason code,,not-run,,,没有实际审批系统
+P05-05,审批绑定事件和plan摘要,未来比对批准scope,不同scope拒绝记录,,not-run,,,模板不是授权
+P05-06,暂时性故障重试有界,未来合成故障注入,逐attempt记录及最大值,,not-run,,,没有脚本执行
+P05-07,纸面EVT-006假设审批后写入结果未知应进入needs-review；真实缺少现场独立审批则先阻断,静态核对scenario/approval绑定及未来分支观察,纸面reasoning与真实blocked分支区分记录,,not-run,,,合成审批只供推演；未创建输出且无实际审批
+P05-08,日志不含秘密和真实业务正文,人工检查脱敏后的日志,字段审查记录,,not-run,,,空模板不构成实测
+P05-09,通知/计划任务/外部连接保持关闭,检查是否存在平台配置或出网调用,配置清单,,not-run,,,当前未配置/未运行
+P05-10,清理只作用于本次唯一练习目录,未来记录目录边界和清理前后核对,手工核对日志,,not-run,,,当前无临时目录
+

@@ -1,0 +1,23 @@
+{
+  "approval_id": "SYN-P05-APPROVAL-006-SCENARIO",
+  "fixture_class": "paper-state-machine-only",
+  "notice": "Author-created fictional fixture for reasoning about a hypothetical already-approved simulated attempt. It is not a real approval, grants no filesystem or external permission, must never be reused in an actual execution, and cannot replace a fresh independent approval at practice time.",
+  "event_id": "SYN-P05-EVT-006",
+  "logical_operation_id": "SYN-P05-OP-006",
+  "idempotency_key": "SYN-P05-KEY-006",
+  "action": "copy-summary",
+  "record_ids": ["SYN-P05-REC-002"],
+  "plan_digest": "SYNTHETIC-PLAN-DIGEST-006",
+  "output_root_id": "SYN-P05-OUTPUT-ROOT-006",
+  "approved_by_synthetic_id": "SYN-P05-APPROVER-01",
+  "executed_by_synthetic_id": "SYN-P05-OPERATOR-01",
+  "approved_at": "2026-12-01T11:50:00+08:00",
+  "expires_at": "2026-12-01T12:10:00+08:00",
+  "max_uses": 1,
+  "decision": "approve-hypothetical-step-only",
+  "execution_authorization": false,
+  "real_environment_use": false,
+  "assumed_prior_state": "paper-only-write-attempt; no file was created by this project",
+  "scope_limit": "Tabletop interpretation of SYN-P05-EVT-006 only; does not authorize a real or future file write."
+}
+

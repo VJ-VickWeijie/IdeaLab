@@ -1,0 +1,18 @@
+{
+  "run_id": "",
+  "event_id": "",
+  "idempotency_key": "",
+  "state": "not-run",
+  "dry_run": true,
+  "plan_actions": [],
+  "attempts": 0,
+  "approval_ref": null,
+  "checkpoint": "",
+  "reason_code": "",
+  "started_at": "",
+  "finished_at": "",
+  "exit_code": null,
+  "evidence_refs": [],
+  "limitations": "Blank schema template only; not a run result. Do not record secrets, full business text, or absolute personal paths."
+}
+

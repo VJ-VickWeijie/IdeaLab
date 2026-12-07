@@ -1,0 +1,54 @@
+{
+  "workflow_id": "SYN-P05-LOCAL-WORKFLOW-v1",
+  "synthetic_notice": "Teaching contract only; no engine consumes this file in the current project.",
+  "trigger": {
+    "mode": "manual-only",
+    "scheduler_enabled": false,
+    "external_event_source_enabled": false
+  },
+  "input": {
+    "file": "../data/events.jsonl",
+    "schema_version": 1,
+    "allowed_event_types": ["summarize", "simulate-write", "simulate-failure"],
+    "allowed_actions": ["summarize", "copy-summary"],
+    "record_manifest": "../data/records.json"
+  },
+  "paper_state_machine_fixtures": {
+    "approval_fixture_dir": "../approvals/",
+    "fixture_refs_authorize_execution": false,
+    "paper_state_machine_evaluator_may_read_fixture": true,
+    "real_effect_executor_must_ignore_fixture": true,
+    "unknown_after_write_scenario_ref": "../approvals/SYN-P05-APPROVAL-006-SCENARIO.json",
+    "actual_execution_requires_fresh_independent_approval": true
+  },
+  "execution": {
+    "dry_run_default": true,
+    "explicit_write_switch_required": true,
+    "approval_required_for": ["copy-summary"],
+    "source_files_read_only": true,
+    "overwrite_existing": false,
+    "delete_enabled": false,
+    "network_enabled": false,
+    "notifications_enabled": false,
+    "max_retries": 2,
+    "retry_only_error_classes": ["transient-read"],
+    "unknown_outcome_policy": "stop-needs-review"
+  },
+  "approval_binding": [
+    "event_id",
+    "idempotency_key",
+    "action",
+    "record_ids",
+    "plan_digest",
+    "output_root_id",
+    "expires_at"
+  ],
+  "logging": {
+    "include_content_body": false,
+    "include_secrets": false,
+    "include_absolute_user_path": false,
+    "required_fields": ["run_id", "event_id", "idempotency_key", "state", "attempts", "reason_code"]
+  },
+  "evidence_status": "not-run"
+}
+
