@@ -54,7 +54,9 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
    - 预期：输入仅含合成文本。
    - 失败处理：目录内容或来源混杂时不映射任何文件。
 2. 在离线文本编辑器写 .wsb 配置：
-   <Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+   ~~~xml
+<Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+~~~
    若需映射目录，应将唯一合成目录设置为只读。
    - 预期：草案显式禁用默认开启的网络和剪贴板。
    - 失败处理：未知 XML/设备资格时不启动，保留纸面草案。
