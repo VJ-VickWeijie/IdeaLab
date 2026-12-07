@@ -2,7 +2,7 @@
 
 ## 项目状态
 
-- **当前阶段：** M4 教材建设进行中；模块 01–06 的 48 课与 SAP 合成素材已合并。模块 07 的 8 课和 AM-P07 正在独立复审修复后的草稿；未合并、未验收。可核实的独立审查通过数为 48/64；先前交接中的 56/64 将模块 07 计入，但 main 没有对应审查证据，本 PR 更正该当前计数。实操状态仍按日志为 not-run / needs-platform-validation。
+- **当前阶段：** M4 教材建设进行中；模块 01–06 的 48 课与 SAP 合成素材已合并。模块 07 的 8 课和 AM-P07 已在分支完成独立静态审查 PASS，等待 PR #40 所有者审阅；未合并、未验收。可核验独立内容审查通过数为 56/64，已合并进入 main 为 48/64。此前 main 中的 56/64 记录缺少 M07 审查文件，现以分支审查报告补齐证据。实操状态仍按日志为 not-run / needs-platform-validation。
 - **M2 验收：** [PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30) 已合并；独立复验 PASS，用户于 2026-12-07 批准 M2 验收并进入 M3。
 - **M3 规划入口：** [实施规划](planning/M3_EXECUTION_PLAN.md)、[任务拆分](planning/M3_TASK_BREAKDOWN.md)、[验收清单](planning/M3_ACCEPTANCE.md)。
 - **M3 所有者验收：** [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并，独立复验 PASS；用户已批准 M3 验收并进入 M4。
