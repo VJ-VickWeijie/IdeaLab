@@ -1,0 +1,23 @@
+{
+  "event_id": "EVT-006-WITHDRAWAL",
+  "event_type": "withdrawal",
+  "doc_id": "SYN-KB-006",
+  "previous_version": "SYN-KB-006@1",
+  "previous_status": "active",
+  "pre_withdrawal_index_state": "synthetic baseline scenario says indexed; not-run and not an actual index result",
+  "new_version": "SYN-KB-006@2",
+  "new_status": "withdrawn",
+  "event_date": "2026-12-01",
+  "source_type": "synthetic",
+  "authorization_or_basis": "Author-created fictional lifecycle exercise; no real request or credential",
+  "expected_current_retrieval_behavior": "Do not return chunks/content from SYN-KB-006@1; use only the withdrawal state and lifecycle policy to explain that content is unavailable",
+  "required_propagation_checks": [
+    "source record or quarantined source status",
+    "parsed text and chunks keyed to SYN-KB-006@1",
+    "search/vector index entries for SYN-KB-006@1",
+    "cache and export copies if the selected tool has them",
+    "backup/replica policy and any unknown retention layer"
+  ],
+  "event_execution_status": "not-run",
+  "evidence_note": "This event links two synthetic metadata snapshots. The pre-withdrawal indexed state is a test-design assumption only; no index, retrieval, deletion, or propagation step has been executed."
+}
