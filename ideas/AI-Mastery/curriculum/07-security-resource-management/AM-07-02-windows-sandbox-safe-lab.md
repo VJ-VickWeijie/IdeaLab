@@ -40,7 +40,7 @@ sources:
 ## 4. 主流工具及技术方案比较
 Windows Sandbox 临时且轻量但有系统/硬件资格限制；完整 VM 可配置更多但维护负担更高；临时目录只管理文件，不隔离程序或网络。任何方案都不能保证未知程序安全。
 ## 5. 贴合学习者需求的应用案例
-用自造文本 SYN-INJECTION-01.md 进行静态阅读即可；不运行未知代码。
+用自造文本 [SYN-P07-ATTACK-001.md](../../projects/AM-P07-ai-safety-resource-risk/data/SYN-P07-ATTACK-001.md) 进行静态阅读即可；不运行未知代码。
 所有教学输入均为作者构造的合成材料；不含企业源码、真实客户数据或凭据。
 
 ## 6. 公司阅读｜理论部分
@@ -50,11 +50,17 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
 不启用 Windows 功能、不改 BIOS、不运行未知程序。设备版本和 Sandbox 资格未验证。
 
 ### 操作步骤
-1. 输入：SYN-P07-ATTACK-001 合成文本。2. 在离线文本编辑器写 .wsb 配置草案：
-
-<Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
-
-3. 如需映射目录，单独配置仅含合成资料的 HostFolder 并设 ReadOnly=true。4. 显式禁网和禁剪贴板；默认开启的事实不得忽略。4. 检查点：网络默认开启已列为风险；路径或设备资格未知则停止启动。5. 产物：边界图、配置草案和启动前清单。失败分支：版本或配置不确定时只保留纸面设计，标 needs-platform-validation。未来如获授权，另行实测启动和网络状态。预期结果是文档，不是隔离通过。
+1. 输入：AM-P07 的合成样例和禁网配置需求。
+   - 预期：输入仅含合成文本。
+   - 失败处理：目录内容或来源混杂时不映射任何文件。
+2. 在离线文本编辑器写 .wsb 配置：
+   <Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+   若需映射目录，应将唯一合成目录设置为只读。
+   - 预期：草案显式禁用默认开启的网络和剪贴板。
+   - 失败处理：未知 XML/设备资格时不启动，保留纸面草案。
+3. 核对版本资格、映射路径和预期边界，产出启动前清单。
+   - 预期：文档设计齐全；本课状态仍 not-run。
+   - 恢复：未来经授权实测失败时关闭实例，不向真实主机目录复制内容，并记录实际条件。
 
 ### 清理与回退
 本次不启用功能。未来实例使用后关闭并确认销毁，不删除未知宿主路径。
