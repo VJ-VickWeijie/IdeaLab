@@ -1,0 +1,19 @@
+{
+  "approval_id": "",
+  "record_type": "illustrative-empty-template",
+  "event_id": "",
+  "idempotency_key": "",
+  "action": "",
+  "record_ids": [],
+  "plan_digest": "",
+  "output_root_id": "",
+  "approved_by_synthetic_id": "",
+  "executed_by_synthetic_id": "",
+  "approved_at": "",
+  "expires_at": "",
+  "max_uses": 1,
+  "decision": "pending",
+  "reason": "",
+  "notice": "This is a blank future practice template. It is not authorization, and no approver identity or approval is supplied."
+}
+
