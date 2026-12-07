@@ -57,30 +57,26 @@ sources:
 所有教学输入均为作者构造的合成材料；不含企业源码、真实客户数据或凭据。
 
 ## 6. 公司阅读｜理论部分
-只读素材 README、decision table 和 run-log；列出允许/禁止处理表；分别陈述三层可支持/不能支持的结论。本课不连接 SAP、不安装或运行程序。遇到企业材料停止并移除副本。
-本节只阅读理论，无需登录账号、使用公司数据或访问生产环境。
-
+沿数据流标记来源、分类、用途、处理位置、工具、日志与保留期限。共享 SAP 素材分为 abaplint 静态检查、Python 参考实现/向量、获批 SAP 平台验证三层；一层证据不推导另一层通过。lock-only 依赖解析不是安装、lint 或代码测试。
 ## 7. 回家实践｜实操步骤
 ### 环境和安全边界
-Python 参考运行不证明 ABAP 等价；lock-only 依赖解析不等于安装或测试；无 SAP 环境则保持 needs-platform-validation。
-本课提交的是练习设计，不会自动配置账户、安装工具、发起网络请求或连接 SAP。
+仅只读共享合成目录的 README、规则、向量和 run-log；不复制企业材料、不安装依赖、不运行工具、不连接 SAP。
+
+### 操作步骤
+1. 输入：共享素材 README、evidence/run-log.md、decision table 和 vectors。2. 填数据分类表并说明合成来源。3. 制作三层矩阵：当前状态、可支持结论、不能支持结论。4. 将 lock-only 解析单独列为依赖元数据结果。5. 检查点：状态与实时 main 的日志一致。失败分支：出现企业数据即停止并移除副本；无平台环境标 needs-platform-validation。预期产物：允许/禁止处理表及证据矩阵。
 
 ### 清理与回退
-删除本课临时合成笔记；不改动系统、仓库权限、账户或共享素材。若发现真实企业数据/凭据，立即停止相关步骤并安全报告。
-
+不改共享素材；删除私人笔记副本。
 ## 8. 常见错误及解决方案
-- 把真实规则改名（→重新设计虚构规则）；把 harness 结果说成 SAP 通过（→按层表述）；未授权的资料（→停止）。
-- 把教材状态误当运行结果：核对逐项日志；无执行证据则保持 not-run。
-- 超出任务范围或授权未知：停止相关步骤，记录具体阻断，不自行绕过。
-
+错误例：真实业务规则换名后上传（→重新独立构造）；Python 结果推成 ABAP 通过（→分层陈述）；旧日志覆盖 main 新状态（→重读实时文件）。
+- 未执行的练习不得从 not-run 改成 executed-pass；状态以证据日志为准。
 ## 9. 课后练习、参考答案与验收标准
 练习：填写证据矩阵。参考状态：abaplint not-run、Python vectors not-run、SAP needs-platform-validation；仅有 lock-only 元数据解析记录。
 参考答案要点：练习：填写证据矩阵。参考状态：abaplint not-run、Python vectors not-run、SAP needs-platform-validation；仅有 lock-only 元数据解析记录。  
 最低验收：产物包含明确输入、权限/边界、证据状态和限制；不得填写虚构实测结果。课程内容审查不改变实践证据状态。
 
 ## 10. 知识延伸及跨领域应用
-关联 AM-04-04、AM-08-06。任何真实 SAP 系统操作须另行明确授权。
-
+连接 AM-04-04 和 AM-08-06。真实 SAP release/行为需要获批平台验证。
 ## 11. 官方参考资料、版本及核实日期
 - [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), AI 100-1 (2023)；[NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), AI 600-1 (2024)。
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) 与 [OWASP GenAI Security Project](https://genai.owasp.org/)；动态网页，版本以页面当前发布为准。
