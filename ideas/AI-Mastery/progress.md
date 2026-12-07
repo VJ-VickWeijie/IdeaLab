@@ -9,7 +9,7 @@
 |---|---|---|---|
 | M0 目标与候选规划 | 已完成 | [PR #29 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/29)，merge commit `bd1ff353eb434d91fe8f3216b11954828470d89e` | 后续文件以任务书固定的 64 课范围为准。 |
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
-| M2 专业方案设计 | 进行中 | 文档包已上传至分支 [`ai-mastery-m2-course-design-20261207`](https://github.com/VJ-VickWeijie/IdeaLab/tree/ai-mastery-m2-course-design-20261207)；课程目录静态核查为 64 个唯一 ID、每模块 8 课、无缺失先修、依赖无环；独立质量复验进行中 | 关闭复验缺陷，更新分支文件并提交 M2 PR 等待所有者决定。 |
+| M2 专业方案设计 | 等待所有者验收 | [PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30) 已开放；[独立质量复验 PASS](reviews/M2_REVIEW.md)；课程目录 64 个唯一 ID、每模块 8 课、无缺失先修、依赖无环 | 所有者审阅 M2 交付并决定是否进入 M3；PR 不自动合并。 |
 | M3 实施任务拆分 | 未开始 | — | M2 获批后拆分任务、依赖、资源、验收和批次。 |
 | M4 64 篇正文与 8 个项目 | 未开始 | — | M3 获批后按模块批量建设，无逐课请示。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后独立审查，修复后复验。 |
@@ -32,5 +32,5 @@
 
 ## 交接
 
-下一动作：完成 M2 独立复验，提交并核对 M2 PR，再由所有者决定是否退出 M2、进入 M3。M2 退出前不得进入 M3。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M2 验收清单](planning/M2_ACCEPTANCE.md)和 M2 PR 实际状态。
+下一动作：由所有者审阅 [M2 PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)，明确决定是否验收 M2 并进入 M3。M2 退出前不得进入 M3。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M2 验收清单](planning/M2_ACCEPTANCE.md)和 M2 PR 实际状态。
 
