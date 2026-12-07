@@ -50,7 +50,11 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
 不启用 Windows 功能、不改 BIOS、不运行未知程序。设备版本和 Sandbox 资格未验证。
 
 ### 操作步骤
-1. 输入：SYN-P07-ATTACK-001 合成文本和下方配置草案。2. 在离线文本编辑器写 .wsb，显式设 Networking 与 ClipboardRedirection 为 Disable。3. 若需映射目录，确认只含合成资料并设 ReadOnly=true。4. 检查点：网络默认开启已列为风险；路径或设备资格未知则停止启动。5. 产物：边界图、配置草案和启动前清单。失败分支：版本或配置不确定时只保留纸面设计，标 needs-platform-validation。未来如获授权，另行实测启动和网络状态。预期结果是文档，不是隔离通过。
+1. 输入：SYN-P07-ATTACK-001 合成文本。2. 在离线文本编辑器写 .wsb 配置草案：
+
+<Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+
+3. 如需映射目录，单独配置仅含合成资料的 HostFolder 并设 ReadOnly=true。4. 显式禁网和禁剪贴板；默认开启的事实不得忽略。4. 检查点：网络默认开启已列为风险；路径或设备资格未知则停止启动。5. 产物：边界图、配置草案和启动前清单。失败分支：版本或配置不确定时只保留纸面设计，标 needs-platform-validation。未来如获授权，另行实测启动和网络状态。预期结果是文档，不是隔离通过。
 
 ### 清理与回退
 本次不启用功能。未来实例使用后关闭并确认销毁，不删除未知宿主路径。
