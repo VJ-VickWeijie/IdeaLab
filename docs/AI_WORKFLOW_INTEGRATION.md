@@ -1,6 +1,6 @@
 # AI-Workflow 接入规范（IdeaLab 侧）
 
-状态：AI-Workflow V1.1 已合并为正式版本，IdeaLab 接入规则也已合并。新项目默认使用 V1.1 固定提交。
+状态：AI-Workflow V1.1 已合并为正式版本，IdeaLab 接入规则也已合并。仅 Standard 项目必须接入，默认使用 V1.1 固定提交。Direct 和 Sandbox 不受本页流程门禁约束。
 
 ## 1. 仓库关系
 
@@ -9,9 +9,9 @@
 - 默认固定版本：[V1.1](https://github.com/VJ-VickWeijie/AI-Workflow/tree/939ec44036d89cd91622ab96b938be9f02479026)，完整提交 `939ec44036d89cd91622ab96b938be9f02479026`。
 - 业务代码、媒体资源可存放在项目链接的其他仓库，但项目入口和决策仍由 IdeaLab 维护。
 
-## 2. 每次接手的强制顺序
+## 2. Standard 项目每次接手的强制顺序
 
-`IdeaLab README + AGENTS → 目标项目资料 → AI-Workflow 固定版本 → 当前里程碑和授权 → 动态组队 → 阶段执行 → 审查 → 用户审批`。
+`IdeaLab README + AGENTS + ID-Label + 治理规范 → 确认 Standard → 目标项目资料 → AI-Workflow 固定版本 → 当前里程碑和授权 → 动态组队 → 阶段执行 → 审查 → 用户审批`。
 
 无论是新项目、继续项目、换工具、换会话还是开始新主要阶段，都需要重新检查相关文件是否已变化。
 
