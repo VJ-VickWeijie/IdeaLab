@@ -1,0 +1,3 @@
+run_id,date_timezone,environment_ref,gpu_exact_sku,vram_capacity_gib,driver_version,comfyui_ref,workflow_hash,model_hashes,precision_mode,resolution,batch_size,seed,peak_gpu_memory_gib,measurement_tool_and_sampling,duration_total_s,duration_sampling_s,ram_peak_gib,temperature_or_throttle_observation,oom_or_error,quality_reviewer_id,prompt_alignment_0_4,composition_0_4,artifacts_0_4,privacy_safety_0_4,task_usefulness_0_4,output_ref,limitations,status
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,not-run
+
