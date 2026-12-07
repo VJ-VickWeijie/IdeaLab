@@ -1,0 +1,8 @@
+asset_id,role,source_repository_or_URL,exact_revision_or_hash,model_or_asset_license,license_text_reviewed,permitted_use_checked,redistribution_checked,required_dependencies,download_status,notes,status
+SYN-P06-MODEL-001,checkpoint,,,,,,,,,not-downloaded,model not selected; no file downloaded,not-run
+SYN-P06-VAE-001,VAE,,,,,,,,,not-downloaded,may be separate or bundled; inspect target model docs,not-run
+SYN-P06-ENCODER-001,text-encoder/tokenizer,,,,,,,,,not-downloaded,exact architecture and license must match selected checkpoint,not-run
+SYN-P06-LORA-001,optional-adapter,,,,,,,,,not-applicable,optional and excluded from baseline until separately reviewed,not-run
+SYN-P06-NODE-001,optional-custom-node,,,,,,,,,not-installed,do not install node code before provenance/review and version pinning,not-run
+SYN-P06-FONT-001,optional-font,,,,,,,,,not-downloaded,baseline prompt must not require rendered text; any later font has separate license review,not-run
+
