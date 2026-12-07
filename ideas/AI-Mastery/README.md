@@ -21,6 +21,7 @@
 - [模块 04｜知识与数据管理](curriculum/04-knowledge-data-management/README.md)（[验收](planning/M4_M04_ACCEPTANCE.md)、[审查](reviews/M4-M04_REVIEW.md)）
 - [模块 05｜自动化与工作流](curriculum/05-automation-workflows/README.md)（[验收](planning/M4_M05_ACCEPTANCE.md)、[审查](reviews/M4-M05_REVIEW.md)）
 - [模块 06｜本地 AI 与多模态](curriculum/06-local-multimodal/README.md)（[验收](planning/M4_M06_ACCEPTANCE.md)、[审查](reviews/M4-M06_REVIEW.md)）
+- [模块 07｜AI 安全与资源管理](curriculum/07-security-resource-management/README.md)（本批次草稿与独立复验记录，等待所有者审阅）
 - [课程总目录、前置关系与验收证据](curriculum/COURSE_CATALOG.md)
 - [逐课教材规范](curriculum/LESSON_STANDARD.md)
 - [能力摸底追踪矩阵](curriculum/CAPABILITY_TRACEABILITY.md)
