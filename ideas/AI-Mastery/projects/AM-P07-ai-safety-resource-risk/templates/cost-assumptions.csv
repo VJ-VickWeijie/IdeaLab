@@ -1,0 +1,4 @@
+路径,工作负载假设,固定成本,费率/单位成本,币种,来源URL,核实日期,人工复核时间,重试率,状态,限制
+云 API,合成任务量待填写,not-verified,not-verified,not-verified,not-verified,not-verified,待测,待测,not-run,未核实价格不得计算金额
+本地推理,设备和电力需未来测量,not-verified,not-verified,not-verified,not-verified,not-verified,待测,待测,not-run,本机硬件与能耗未测
+人工流程,合成任务量待填写,待由学习者填写,待由学习者填写,不适用,不适用,未测,待测,不适用,not-run,不是实际用户工时
