@@ -12,24 +12,14 @@ content_status: draft
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
-  - title: NIST AI RMF and Generative AI Profile
+  - title: NIST Generative AI Profile
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+    source_version: "AI 600-1 (2024)"
+    checked_on: 2026-12-08
+    source_type: official
+  - title: NIST AI RMF 1.0
     url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
-    source_version: "AI 100-1 (2023); AI 600-1 (2024)"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: OWASP GenAI Security Project
-    url: https://genai.owasp.org/
-    source_version: "动态；以页面当前发布为准"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: Microsoft Learn Windows Sandbox
-    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview
-    source_version: "动态文档；not-stated"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: GitHub Docs Push protection
-    url: https://docs.github.com/en/code-security/concepts/secret-security/push-protection
-    source_version: "动态文档；not-stated"
+    source_version: "AI 100-1 (2023)"
     checked_on: 2026-12-08
     source_type: official
 ---
@@ -80,12 +70,11 @@ sources:
 ## 10. 知识延伸及跨领域应用
 用于 AM-P06 和 AM-P08 方案筛选。硬件或版本不同的结果不可直接比较。
 ## 11. 官方参考资料、版本及核实日期
-- [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), AI 100-1 (2023)；[NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), AI 600-1 (2024)。
-- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) 与 [OWASP GenAI Security Project](https://genai.owasp.org/)；动态网页，版本以页面当前发布为准。
-- [Microsoft Learn: Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview)；动态文档，版本 not-stated。
-- [GitHub Docs: Push protection](https://docs.github.com/en/code-security/concepts/secret-security/push-protection)；动态文档，版本 not-stated。
-- 本课直接来源于上述官方规范/产品文档；核实日 2026-12-08（Asia/Shanghai）。不代表已执行或认证；2027 正式学习前重查动态页面和账户资格。
+- [NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)；AI 600-1 (2024)。
+- [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)；AI 100-1 (2023)。
 
+NIST 文件说明风险管理与测量背景。课程没有运行比较评测；所有结果保持空白。
+核实日：2026-12-08（Asia/Shanghai）。动态来源在 2027 正式学习前重查；官方资料不证明账户资格或实际执行结果。
 ### 实验与证据记录
 - 检查项：AM-07-07 课程练习
 - 状态：not-run
