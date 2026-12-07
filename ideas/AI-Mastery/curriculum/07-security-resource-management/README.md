@@ -1,6 +1,6 @@
 # 模块 07｜AI 安全与资源管理
 
-课程 ID、目标、先修和练习证据以[总目录](../COURSE_CATALOG.md)为准；逐课结构按[教材规范](../LESSON_STANDARD.md)。内容状态当前为 draft，所有练习为 not-run。
+课程 ID、目标、先修和练习证据以[总目录](../COURSE_CATALOG.md)为准；逐课结构按[教材规范](../LESSON_STANDARD.md)。八课已完成独立静态内容审查，content_status 为 reviewed；所有练习仍为 not-run，等待所有者审阅。
 
 | 课程 | 标题 |
 |---|---|
