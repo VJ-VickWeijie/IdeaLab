@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
 **更新日期：2026-12-07（Asia/Shanghai）**  
-**当前状态：** M3 实施规划进行中。**正式个人学习未启动；计划于 2027 年开始。**
+**当前状态：** M4 教材建设进行中（模块 01）。PR #32 已合并，用户已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
 
 ## 里程碑
 
@@ -10,17 +10,17 @@
 | M0 目标与候选规划 | 已完成 | [PR #29 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/29)，merge commit `bd1ff353eb434d91fe8f3216b11954828470d89e` | 后续文件以任务书固定的 64 课范围为准。 |
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
 | M2 专业方案设计 | 已完成并获批准 | [PR #30 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)；[独立质量复验 PASS](reviews/M2_REVIEW.md)；用户已批准 M2 验收并进入 M3 | 无 |
-| M3 实施任务拆分 | 等待所有者验收 | [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已开放；[独立质量复验 PASS](reviews/M3_REVIEW.md)；64课依赖图核对无环且与 M2 目录一致 | 所有者审阅计划并决定是否接受 M3、授权进入 M4；PR 不自动合并。 |
-| M4 64 篇正文与 8 个项目 | 未开始 | — | M3 获批后按模块批量建设，无逐课请示。 |
+| M3 实施任务拆分 | 已完成并获批准 | [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
+| M4 64 篇正文与 8 个项目 | 进行中：模块 01/03 PR 待验收；SAP 共用素材独立审查通过，准备 PR | [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[SAP 素材验收](planning/M4_SAP_SYNTHETIC_ACCEPTANCE.md) | 由所有者审阅前两批；提交 SAP 共享素材 PR 后进入模块 02。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后独立审查，修复后复验。 |
 | M6 导航、交付与复盘 | 未开始 | — | M5 完成并经批准后创建最终入口、进度和交接，提交最终 PR。 |
 
 ## 当前计数
 
 - 设计中的课程：64 / 64。
-- 已写完整课程正文：0 / 64。
+- M4 已形成正文：16 / 64；独立审查通过：16 / 64；所有者接受：0 / 64。
 - 模块项目设计：8 / 8；项目实操运行：0 / 8。
-- SAP 示例或本地模型实验已运行：0；本项目未声称任何未运行实验通过。
+- SAP 示例/abaplint/Python 向量和本地模型实验：均未运行；仅完成 npm lock-only 依赖解析，不代表代码测试通过。
 - 最终术语表、能力报告、2027 路线图和独立质量报告：尚待后续阶段建设。
 
 ## 风险与未决项
@@ -32,5 +32,4 @@
 
 ## 交接
 
-下一动作：由所有者审阅 [M3 PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32)，明确决定是否验收 M3 并批准进入 M4。M4 正文和项目实施仍未开始。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 验收清单](planning/M3_ACCEPTANCE.md)、[交接文件](handoff.md)及当前 PR 状态。
-
+下一动作：所有者审阅 [PR #33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 和 [PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；SAP 合成共享素材已独立审查通过，接下来提交独立 PR，再进入模块 02。跨窗口接手时先读 [项目入口](README.md)、[批准记录](decisions/APPROVALS.md)、[M3 执行计划](planning/M3_EXECUTION_PLAN.md)、[交接文件](handoff.md)及当前 PR 状态。

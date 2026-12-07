@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schema.abaplint.org/schema.json",
+  "global": {
+    "files": "/src/**/*.abap"
+  },
+  "syntax": {
+    "version": {
+      "release": "v757",
+      "language": "Normal"
+    },
+    "errorNamespace": "^(Z|Y|LCL_|TY_)"
+  },
+  "rules": {
+    "check_syntax": true,
+    "parser_error": true,
+    "line_break_style": true,
+    "final_newline": true
+  }
+}

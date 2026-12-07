@@ -1,0 +1,16 @@
+{
+  "name": "ai-mastery-sap-abap-synthetic",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Synthetic ABAP static-analysis fixture for AI Mastery lessons; does not connect to SAP.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@abaplint/cli": "2.120.116"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "lint:abap": "abaplint"
+  }
+}
