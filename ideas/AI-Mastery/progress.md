@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
-**更新日期：2026-12-07（Asia/Shanghai）**  
-**当前状态：** M4 教材建设进行中（模块 01）。PR #32 已合并，用户已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
+**更新日期：2026-12-08（Asia/Shanghai）**  
+**当前状态：** M4 教材建设进行中（模块 01/03 已合并；SAP 共享素材由 PR #35 交付）。PR #32 已合并，用户已批准 M3 验收并进入 M4。**正式个人学习未启动；计划于 2027 年开始。**
 
 ## 里程碑
 
@@ -11,14 +11,14 @@
 | M1 多角色评审 | 已完成并获批准 | [M1 独立评审记录](reviews/M1_REVIEW.md)；用户于 2026-12-07 明确批准进入 M2 | 无 |
 | M2 专业方案设计 | 已完成并获批准 | [PR #30 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/30)；[独立质量复验 PASS](reviews/M2_REVIEW.md)；用户已批准 M2 验收并进入 M3 | 无 |
 | M3 实施任务拆分 | 已完成并获批准 | [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
-| M4 64 篇正文与 8 个项目 | 进行中：模块 01 已合并；模块 03 与 SAP 共用素材待验收 | [PR #33 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35) | 继续审阅 PR #34 和 #35，再按计划推进。 |
+| M4 64 篇正文与 8 个项目 | 进行中：模块 01/03 已合并；SAP 素材由 PR #35 交付；模块 02 PR #36 待验收 | [PR #33 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/33)；[PR #34 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/34)；[PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[PR #36](https://github.com/VJ-VickWeijie/IdeaLab/pull/36)；[SAP 素材验收](planning/M4_SAP_SYNTHETIC_ACCEPTANCE.md) | 按 M3 批次顺序推进模块 02，并继续验收后续批次。 |
 | M5 独立审查与复验 | 未开始 | — | 所有模块正文完成后独立审查，修复后复验。 |
 | M6 导航、交付与复盘 | 未开始 | — | M5 完成并经批准后创建最终入口、进度和交接，提交最终 PR。 |
 
 ## 当前计数
 
 - 设计中的课程：64 / 64。
-- M4 已形成正文：16 / 64；独立审查通过：16 / 64；所有者接受：8 / 64。 
+- M4 已形成正文：16 / 64；独立审查通过：16 / 64；所有者接受：16 / 64。 
 - 模块项目设计：8 / 8；项目实操运行：0 / 8。
 - SAP 示例或本地模型实验已运行：0；本项目未声称任何未运行实验通过。
 - 最终术语表、能力报告、2027 路线图和独立质量报告：尚待后续阶段建设。
@@ -32,4 +32,4 @@
 
 ## 交接
 
-下一步：模块 01 的 PR #33 已合并；模块 03 的教材已提交在 PR #34。SAP 合成共享素材 PR #35 已开放，等待所有者验收。之后按 M3 顺序推进模块 02。跨窗口接手时，先读项目入口、批准记录、M3 执行计划、当前进度和 PR 状态。不得自动合并重要 PR。
+下一步：按 M3 顺序推进模块 02（PR #36）。模块 01/03 已合并；SAP 合成共享素材及审查/验收材料由 PR #35 交付。跨窗口接手时，先读项目入口、批准记录、M3 执行计划、当前进度和 PR 状态。不得自动合并重要 PR。
