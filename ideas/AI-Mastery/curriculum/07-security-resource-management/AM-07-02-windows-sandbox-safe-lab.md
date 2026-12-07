@@ -12,24 +12,14 @@ content_status: draft
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
-  - title: NIST AI RMF and Generative AI Profile
-    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
-    source_version: "AI 100-1 (2023); AI 600-1 (2024)"
+  - title: Use and configure Windows Sandbox
+    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+    source_version: "动态 Microsoft Learn 文档，not-stated"
     checked_on: 2026-12-08
     source_type: official
-  - title: OWASP GenAI Security Project
-    url: https://genai.owasp.org/
-    source_version: "动态；以页面当前发布为准"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: Microsoft Learn Windows Sandbox
-    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview
-    source_version: "动态文档；not-stated"
-    checked_on: 2026-12-08
-    source_type: official
-  - title: GitHub Docs Push protection
-    url: https://docs.github.com/en/code-security/concepts/secret-security/push-protection
-    source_version: "动态文档；not-stated"
+  - title: Install Windows Sandbox
+    url: https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install
+    source_version: "动态 Microsoft Learn 文档，not-stated"
     checked_on: 2026-12-08
     source_type: official
 ---
@@ -84,12 +74,11 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
 ## 10. 知识延伸及跨领域应用
 迁移到本地测试和 AM-08 服务隔离。Sandbox 不能取代补丁、端点权限和恶意软件分析。
 ## 11. 官方参考资料、版本及核实日期
-- [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), AI 100-1 (2023)；[NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), AI 600-1 (2024)。
-- [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) 与 [OWASP GenAI Security Project](https://genai.owasp.org/)；动态网页，版本以页面当前发布为准。
-- [Microsoft Learn: Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview)；动态文档，版本 not-stated。
-- [GitHub Docs: Push protection](https://docs.github.com/en/code-security/concepts/secret-security/push-protection)；动态文档，版本 not-stated。
-- 本课直接来源于上述官方规范/产品文档；核实日 2026-12-08（Asia/Shanghai）。不代表已执行或认证；2027 正式学习前重查动态页面和账户资格。
+- [Use and configure Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file)；动态 Microsoft Learn 文档，not-stated。
+- [Install Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install)；动态 Microsoft Learn 文档，not-stated。
 
+Microsoft Learn 于 2026-12-08 核查：默认联网和剪贴板重定向开启；.wsb 可设禁用。版本资格随设备变化，实操前须重查。
+核实日：2026-12-08（Asia/Shanghai）。动态来源在 2027 正式学习前重查；官方资料不证明账户资格或实际执行结果。
 ### 实验与证据记录
 - 检查项：AM-07-02 课程练习
 - 状态：not-run
