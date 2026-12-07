@@ -26,7 +26,7 @@
 
 ## 接手者下一步
 
-当前 M4 已获授权。模块 01 八篇课程和 AM-P01 已完成独立审查，3 项初审缺陷修复并复验通过；所有实验仍为 `not-run`。下一步将模块批次提交为 PR 等待所有者验收，随后按 M3 批次持续推进，不逐课请示；不得自动合并重要 PR。详见 [M01 批次验收](planning/M4_M01_ACCEPTANCE.md) 和 [独立审查报告](reviews/M4-M01_REVIEW.md)。
+当前 M4 已获授权。模块 01 八篇课程和 AM-P01 已完成独立审查，3 项初审缺陷修复并复验通过；所有实验仍为 `not-run`。模块 PR [#33](https://github.com/VJ-VickWeijie/IdeaLab/pull/33) 已开放、未合并，等待所有者验收。模块 03 草稿正在编写；M4 按计划持续推进，不逐课请示。不得自动合并重要 PR。详见 [M01 批次验收](planning/M4_M01_ACCEPTANCE.md) 和 [独立审查报告](reviews/M4-M01_REVIEW.md)。
 
 以下是 M3 阶段历史交接记录：
 
