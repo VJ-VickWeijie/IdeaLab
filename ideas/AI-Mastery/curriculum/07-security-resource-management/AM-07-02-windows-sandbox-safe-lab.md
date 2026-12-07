@@ -55,8 +55,8 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
    - 失败处理：目录内容或来源混杂时不映射任何文件。
 2. 在离线文本编辑器写 .wsb 配置：
    ~~~xml
-<Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
-~~~
+   <Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
+   ~~~
    若需映射目录，应将唯一合成目录设置为只读。
    - 预期：草案显式禁用默认开启的网络和剪贴板。
    - 失败处理：未知 XML/设备资格时不启动，保留纸面草案。
@@ -67,12 +67,11 @@ Microsoft Learn 明确指出 Windows Sandbox 默认启用网络和剪贴板重�
 ### 清理与回退
 本次不启用功能。未来实例使用后关闭并确认销毁，不删除未知宿主路径。
 ## 8. 常见错误及解决方案
-配置草案：
-
-<Configuration><Networking>Disable</Networking><ClipboardRedirection>Disable</ClipboardRedirection></Configuration>
-
-错误例：默认启动后假定离网（→显式禁用并核实）；写权限映射（→只读）；设备不支持仍运行（→停止并转纸面方案）。
+- 默认启动后假定离网：官方文档指出默认网络开启；只有在获批的未来实测中确认配置和实际状态后才记录通过。
+- 把映射目录设为可写：宿主文件可能被修改；仅使用合成文件并设只读。
+- 设备不满足版本/虚拟化条件仍继续：停止启动，保留纸面方案并记录 needs-platform-validation。
 - 未执行的练习不得从 not-run 改成 executed-pass；状态以证据日志为准。
+
 ## 9. 课后练习、参考答案与验收标准
 练习：交付禁网 Sandbox 配置草案、边界图和启动前核对表。
 
