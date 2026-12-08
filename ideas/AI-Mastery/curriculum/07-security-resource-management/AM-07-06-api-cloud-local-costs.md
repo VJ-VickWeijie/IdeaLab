@@ -4,7 +4,7 @@ title: API、云端与本地资源成本
 module: "07"
 lesson: "06"
 prerequisites: [AM-01-07, AM-02-03, AM-06-01]
-capability_tags: [RESOURCE, SAFE]
+capability_tags: [RESOURCE]
 reading_minutes: 30
 practice_minutes: 45
 practice_environment: personal-windows
