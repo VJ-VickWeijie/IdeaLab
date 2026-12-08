@@ -18,8 +18,8 @@
 
 输出：
 - `id`：回显白名单 fixture ID。
-- `source_ref`：合成向量在仓库中的来源位置。
-- `text`：该合成记录内容或摘要；不添加外部数据。
+- 输出字段：`case_id`、`material_code`、`amount_points`、`urgent_flag`、`expected_action`、`rationale`，值逐字段来自白名单行，不作改写。
+- 来源：共享合成素材 `ideas/AI-Mastery/projects/sap-abap-synthetic/vectors.jsonl` 中匹配的 `case_id`。不返回其他行或外部数据。
 
 错误：
 - 未知 ID：`not_found`；无权限：`forbidden`；额外字段/无效输入：`invalid_argument`；读取异常：`unavailable`。
