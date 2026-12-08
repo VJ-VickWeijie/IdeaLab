@@ -13,7 +13,7 @@
 工具：`get_synthetic_vector(id)`
 
 输入：
-- JSON object；必填 `id`，枚举仅 `SYN-01`；`additionalProperties=false)。
+- JSON object；必填 `id`，枚举仅 `SYN-01`；`additionalProperties=false`。
 - 不接受任意路径、网址、shell 命令或其他文件标识。
 
 输出：
