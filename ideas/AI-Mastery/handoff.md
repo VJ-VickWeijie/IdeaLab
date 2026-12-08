@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜跨窗口交接
 
-**最后更新：** 2026-12-08（Asia/Shanghai）  
-**当前阶段：** M6 导航、交付与复盘；PR #41 已合并（merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`）；main 现有 64/64 课及 P01–P08。M5 独立审查 PASS；两项 S3 已修复并复验关闭，报告见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。M6 交付已完成并提交 [PR #42](https://github.com/VJ-VickWeijie/IdeaLab/pull/42)；PR open、尚未合并，等待所有者审阅。
+**最后更新：** 2026-12-09（Asia/Shanghai）  
+**当前阶段：** M6 导航、交付与复盘；PR #41 已合并（merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`）；main 现有 64/64 课及 P01–P08。M5 独立审查 PASS；两项 S3 已修复并复验关闭，报告见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。M6交付已由[PR #42](https://github.com/VJ-VickWeijie/IdeaLab/pull/42)合并；merge commit `31c16c5c187735b90d8ad60610bb83ff6990cc92`，main 为该提交。
 **当前授权：** M3 获批进入 M4；项目所有者于 2026-12-08 明确授权依次合并 PR #36、#37、#38、#39。用户在本对话明确授权合并PR #40并继续M08；随后确认PR #41已合并，明确授权依序启动M5全库独立审查与M6交付，并提交最终PR供验收。最终PR不得自动合并；未授权运行未执行的实验。  
 **AI-Workflow：** 项目选择保留 V1.1 固定 SHA `939ec44036d89cd91622ab96b938be9f02479026`。
 
@@ -18,7 +18,7 @@
 
 1. PR #41 已合并，main 包含 64/64 课和 P01–P08；PR #40/#41 的状态以 GitHub 实时记录为准。
 2. 模块级审查通过64/64；M5 全库审查已 PASS，报告见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。
-3. M6 已按用户授权推进；已建立[术语索引](glossary.md)、[能力摸底基线](capability-assessment.md)、[2027路线图](roadmap-2027.md)和[学习进度记录](learning-progress.md)。最终导航、质量报告与链接静态复验已完成；PR #42 等待所有者审阅，不自动合并。
+3. M6 已按用户授权推进；已建立[术语索引](glossary.md)、[能力摸底基线](capability-assessment.md)、[2027路线图](roadmap-2027.md)和[学习进度记录](learning-progress.md)。最终导航、质量报告与链接静态复验已完成；PR #42 已合并。PR #43 的状态同步由项目所有者在本对话明确授权提交并合并；授权仅限 PR #43。
 4. 课程与项目实操继续标 `not-run` / `needs-platform-validation`；不能将内容审查推断为运行通过。
 5. 保留64课、8项目、2027正式学习安排、SAP合成数据和所有无费用/无生产/无部署边界。
 
