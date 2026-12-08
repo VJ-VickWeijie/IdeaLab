@@ -8,7 +8,7 @@ capability_tags: [SYS, AUTO, SAFE]
 reading_minutes: 35
 practice_minutes: 50
 practice_environment: paper-design; future personal-Windows/trusted-LAN validation
-content_status: draft
+content_status: reviewed
 evidence_status: not-run
 last_verified: 2026-12-08
 sources:
