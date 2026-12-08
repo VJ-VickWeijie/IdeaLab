@@ -2,7 +2,7 @@
 
 ## 项目状态
 
-- **当前阶段：** M5 全库独立审查与修复；模块 01–07 的 56 课与 SAP 合成素材已合并（PR #40 于 2026-12-08 合并，merge commit `9aeb899f54ceb064e89f11a6ca42bd20dc787ea3`）。M07 独立静态审查 PASS。M08 八课与 AM-P08 已由未参与写作的独立上下文审查 PASS；[PR #41](https://github.com/VJ-VickWeijie/IdeaLab/pull/41) 于 2026-12-08 合并，main 现有 64/64 课与 P01–P08。M5 全库审查已启动；实操仍 not-run/needs-platform-validation。
+- **当前阶段：** M6 导航、交付与复盘；模块 01–07 的 56 课与 SAP 合成素材已合并（PR #40 于 2026-12-08 合并，merge commit `9aeb899f54ceb064e89f11a6ca42bd20dc787ea3`）。M07 独立静态审查 PASS。M08 八课与 AM-P08 已由未参与写作的独立上下文审查 PASS；[PR #41](https://github.com/VJ-VickWeijie/IdeaLab/pull/41) 于 2026-12-08 合并，main 现有 64/64 课与 P01–P08。M5 全库独立审查 PASS，记录见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。M6 交付资料正在建设；实操仍 not-run/needs-platform-validation。
 - **M2 验收：** [PR #30](https://github.com/VJ-VickWeijie/IdeaLab/pull/30) 已合并；独立复验 PASS，用户于 2026-12-07 批准 M2 验收并进入 M3。
 - **M3 规划入口：** [实施规划](planning/M3_EXECUTION_PLAN.md)、[任务拆分](planning/M3_TASK_BREAKDOWN.md)、[验收清单](planning/M3_ACCEPTANCE.md)。
 - **M3 所有者验收：** [PR #32](https://github.com/VJ-VickWeijie/IdeaLab/pull/32) 已合并，独立复验 PASS；用户已批准 M3 验收并进入 M4。
@@ -41,7 +41,7 @@
 - [跨窗口交接](handoff.md)
 - [原始 PR #29 候选规划](2027-CURRICULUM-V0.1.md)
 
-目录和课程文件的状态以 GitHub 实际文件为准。M4 的 64 课和 8 项目均已进入 main；M5 正对全库开展独立审查、缺陷修复和复验。M6 在 M5 完成后启动，负责最终导航与交付。未执行的实验不得标记为通过。
+目录和课程文件的状态以 GitHub 实际文件为准。M4 的 64 课和 8 项目均已进入 main；M5 全库独立审查、缺陷修复与复验已完成并 PASS。M6 正在建设最终导航与交付资料。未执行的实验不得标记为通过。未执行的实验不得标记为通过。
 
 ## 协作与交接
 
