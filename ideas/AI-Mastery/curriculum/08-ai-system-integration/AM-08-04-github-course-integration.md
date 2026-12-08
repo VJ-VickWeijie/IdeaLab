@@ -26,7 +26,7 @@ sources:
 
 # AM-08-04｜GitHub 仓库与课程内容集成
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, KNOW, SAFE。前置：AM-04-01, AM-04-02, AM-07-03。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, KNOW, SAFE。前置：[AM-04-01](../04-knowledge-data-management/AM-04-01-project-files-markdown-navigation.md), [AM-04-02](../04-knowledge-data-management/AM-04-02-git-commit-diff.md), [AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)。
 
 ## 1. 学习目标与前置知识
 通过分支/PR集成课程内容，维护相对链接、review与敏感信息证据。

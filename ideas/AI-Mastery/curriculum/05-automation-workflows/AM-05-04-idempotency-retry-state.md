@@ -32,7 +32,7 @@ sources:
 # AM-05-04｜幂等、重试与持久状态
 
 > 适用对象：需要让定时任务、批处理或 AI 工作流在超时、重启后安全继续的学习者　理论阅读：约 35 分钟　个人实操：约 60 分钟（未运行）
-> 能力映射：AUTO、SAFE　前置课程：AM-05-03、AM-03-08
+> 能力映射：AUTO、SAFE　前置课程：[AM-05-03](AM-05-03-workflow-orchestration-state.md)、[AM-03-08](../03-tasks-agents/AM-03-08-retry-recovery.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 区分可重试的暂时故障、需要人工处理的永久故障和结果未知的超时，并设计有限次数退避。
 4. 用前后状态对比说明重跑为何不会产生重复副作用，并保留恢复记录。
 
-前置知识：AM-05-03 的工作流状态传递、AM-03-08 的暂停/交接。只需个人 Windows 与文本编辑器/PowerShell；无需 GitHub 凭据、API、NAS、SAP 或网络。最低验收：提交一份合成任务状态机、幂等键规则、两次相同输入的预期状态对照，以及“写入后回执丢失”的恢复方案。
+前置知识：[AM-05-03](AM-05-03-workflow-orchestration-state.md) 的工作流状态传递、[AM-03-08](../03-tasks-agents/AM-03-08-retry-recovery.md) 的暂停/交接。只需个人 Windows 与文本编辑器/PowerShell；无需 GitHub 凭据、API、NAS、SAP 或网络。最低验收：提交一份合成任务状态机、幂等键规则、两次相同输入的预期状态对照，以及“写入后回执丢失”的恢复方案。
 
 ## 2. 基本概念与专业术语
 
@@ -170,7 +170,7 @@ AI-Workflow 多角色协作时，run_id 记录一次工作流，task_id 记录�
 
 ## 10. 知识延伸及跨领域应用
 
-接 AM-05-05 的时间触发和 AM-05-08 的人工审批；后续 AM-08-07 可把检查点用于备份恢复。SAP 教学可用合成订单 ID 检验“重复导入不重复创建”的纯逻辑，但 Python/abaplint 只能验证其执行范围，不能替代 SAP ABAP Unit 或真实事务验证。ComfyUI 批量生成也可用输入 hash 防重复排队，但结果文件和 GPU 占用仍需核对实际工作流状态。
+接 [AM-05-05](AM-05-05-scheduling-runtime.md) 的时间触发和 [AM-05-08](AM-05-08-approval-rollback-recovery.md) 的人工审批；后续 [AM-08-07](../08-ai-system-integration/AM-08-07-monitoring-backup-recovery.md) 可把检查点用于备份恢复。SAP 教学可用合成订单 ID 检验“重复导入不重复创建”的纯逻辑，但 Python/abaplint 只能验证其执行范围，不能替代 SAP ABAP Unit 或真实事务验证。ComfyUI 批量生成也可用输入 hash 防重复排队，但结果文件和 GPU 占用仍需核对实际工作流状态。
 
 ## 11. 官方参考资料、版本及核实日期
 

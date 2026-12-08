@@ -32,7 +32,7 @@ sources:
 # AM-05-01｜事件、条件与触发器
 
 > 适用对象：准备把重复的个人 AI / GitHub 工作整理成可控自动化的学习者　理论阅读：约 35 分钟　个人实操：约 50 分钟  
-> 能力映射：AUTO、TASK　前置课程：AM-03-04、AM-07-01
+> 能力映射：AUTO、TASK　前置课程：[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 为 GitHub 课程仓库或本地合成文件流程列出误触发、漏触发和重复触发路径。
 4. 识别触发并不等于获得权限，也不等于工作已成功完成。
 
-**前置知识：** 能写出验收断言和失败条件（AM-03-04），理解权限边界与最小权限（AM-07-01）。无需 AI 账户、SAP、GPU、NAS、API 或付费服务。
+**前置知识：** 能写出验收断言和失败条件（[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)），理解权限边界与最小权限（[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)）。无需 AI 账户、SAP、GPU、NAS、API 或付费服务。
 
 **最低验收：** 为一个合成任务交付一张触发表，列清事件来源、条件、去重键、动作、副作用、误触发、漏触发、重试/停止条件和需要人工批准的步骤；至少覆盖一次重复事件与一次不满足条件的事件。
 
@@ -199,8 +199,8 @@ sources:
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-05-02 将触发后的动作封装成参数受限的本地脚本；AM-05-03 继续设计状态流转。
-- GitHub Actions 可基于仓库事件触发文档检查，参见 AM-05-07；真实 workflow 需要单独评估权限和 fork/PR 风险。
+- [AM-05-02](AM-05-02-local-scripts-controlled-tools.md) 将触发后的动作封装成参数受限的本地脚本；[AM-05-03](AM-05-03-workflow-orchestration-state.md) 继续设计状态流转。
+- GitHub Actions 可基于仓库事件触发文档检查，参见 [AM-05-07](AM-05-07-automated-checks-regression.md)；真实 workflow 需要单独评估权限和 fork/PR 风险。
 - SAP 练习可用人工合成 ABAP 文件事件触发静态检查计划，但不得连接生产 SAP、自动传输代码或读取公司源文件。
 - ComfyUI 批处理也可以被文件事件或人工按钮触发；模型加载、显存占用和覆盖输出需放在独立权限与恢复设计中。
 

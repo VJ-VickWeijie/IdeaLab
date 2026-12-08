@@ -31,11 +31,11 @@ sources:
 
 # AM-07-05｜企业数据边界与 SAP 合成案例
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, ABAP, KNOW。前置：AM-07-01, AM-07-03, AM-07-04。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, ABAP, KNOW。前置：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-07-03](AM-07-03-secrets-tokens-authentication.md), [AM-07-04](AM-07-04-prompt-injection-untrusted-content.md)。
 
 ## 1. 学习目标与前置知识
 按来源/敏感性/用途分级，解释共享 SAP 样例中静态 lint、参考向量和目标平台验证的证据边界。
-前置知识：AM-07-01, AM-07-03, AM-07-04。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-07-03](AM-07-03-secrets-tokens-authentication.md), [AM-07-04](AM-07-04-prompt-injection-untrusted-content.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 数据分类应由所有者和组织政策定义。公开不等于无许可限制；个人/内部/敏感资料不能因脱敏而自动允许外发。真正合成素材须由教学作者虚构，不能只给真实数据改名。
@@ -81,7 +81,7 @@ sources:
 
 **最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
-连接 AM-04-04 和 AM-08-06。真实 SAP release/行为需要获批平台验证。
+连接 [AM-04-04](../04-knowledge-data-management/AM-04-04-knowledge-metadata-source-version.md) 和 [AM-08-06](../08-ai-system-integration/AM-08-06-end-to-end-workflow.md)。真实 SAP release/行为需要获批平台验证。
 ## 11. 官方参考资料、版本及核实日期
 - [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)；AI 100-1 (2023)。
 - [SAP synthetic shared README](https://github.com/VJ-VickWeijie/IdeaLab/blob/main/ideas/AI-Mastery/projects/sap-abap-synthetic/README.md)；IdeaLab main 实时文件。

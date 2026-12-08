@@ -26,7 +26,7 @@ sources:
 
 # AM-08-03｜网络、身份与服务认证
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：AM-02-04, AM-07-02, AM-07-03, AM-08-02。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：[AM-02-04](../02-tools-operations/AM-02-04-json-schema-auth.md), [AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md), [AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md), [AM-08-02](AM-08-02-windows-pc-nas-roles.md)。
 
 ## 1. 学习目标与前置知识
 本机/可信LAN拓扑、服务allowlist、身份与关闭条件；公网默认关闭。
@@ -77,7 +77,7 @@ PC至NAS只设计LAN共享；本地模型只绑定loopback候选；internet至NA
 最低验收：来源、权限、停止点、未知项清楚，仅用合成/公开资料，未执行项无通过声明。
 
 ## 10. 知识延伸及跨领域应用
-结合AM-07-01最小权限。Microsoft建议盘点SMB端点和方向、减少不必要访问。
+结合[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)最小权限。Microsoft建议盘点SMB端点和方向、减少不必要访问。
 M6统一复核全库跨模块导航。
 
 ## 11. 官方参考资料、版本及核实日期

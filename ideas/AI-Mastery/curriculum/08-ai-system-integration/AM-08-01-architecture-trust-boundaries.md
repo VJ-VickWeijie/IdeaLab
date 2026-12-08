@@ -26,7 +26,7 @@ sources:
 
 # AM-08-01｜AI 系统架构与信任边界
 
-> 阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：AM-02-07、AM-03-04、AM-07-01。
+> 阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：[AM-02-07](../02-tools-operations/AM-02-07-mcp-host-client-server.md)、[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)。
 
 ## 1. 学习目标与前置知识
 画出模型、客户端、工具、存储、外部服务和人工批准点，交付架构图、数据流表和接口清单。前置知识如上；本次只做纸面设计，无需登录或设备。

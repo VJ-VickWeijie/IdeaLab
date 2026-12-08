@@ -52,7 +52,7 @@ sources:
 # AM-05-02｜本地脚本与可控工具
 
 > 适用对象：希望把重复检查变成可重复、有限权限的 Windows 脚本的学习者　理论阅读：约 40 分钟　个人实操：约 70 分钟  
-> 能力映射：AUTO、TOOLS、EXT、SAFE　前置课程：AM-02-02、AM-02-04、AM-07-02
+> 能力映射：AUTO、TOOLS、EXT、SAFE　前置课程：[AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md)、[AM-02-04](../02-tools-operations/AM-02-04-json-schema-auth.md)、[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)
 
 ## 1. 学习目标与前置知识
 
@@ -63,7 +63,7 @@ sources:
 3. 用错误处理和清理步骤让脚本在失败后停止于可理解状态。
 4. 审查 AI 生成的脚本是否超出文件范围、写入范围或授权边界。
 
-**前置知识：** Windows CLI 的工作目录、参数和退出码（AM-02-02），JSON/schema 与虚构认证样例（AM-02-04），本地临时环境和最小权限（AM-07-02）。实操需要 Windows 10/11 和 PowerShell 7；不需要管理员权限、网络、SAP、GPU、NAS、API 密钥或 GitHub 写权限。可先阅读，不必安装 PowerShell。
+**前置知识：** Windows CLI 的工作目录、参数和退出码（[AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md)），JSON/schema 与虚构认证样例（[AM-02-04](../02-tools-operations/AM-02-04-json-schema-auth.md)），本地临时环境和最小权限（[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)）。实操需要 Windows 10/11 和 PowerShell 7；不需要管理员权限、网络、SAP、GPU、NAS、API 密钥或 GitHub 写权限。可先阅读，不必安装 PowerShell。
 
 **最低验收：** 提交一个读取合成 JSON 的脚本，包含必填参数校验、允许根目录约束、JSON 结构/原始 token 类型/字段验证、可预测退出码和一组成功/失败案例。此练习采用代码内的明确契约检查，不声称使用 JSON Schema。脚本不得删除、覆盖、上传或修改数据；执行状态只能由真实个人运行日志决定。
 
@@ -434,8 +434,8 @@ PowerShell 的 `try/catch/finally` 可处理终止错误并在结束时释放临
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-05-01 定义何时启动，AM-05-03 将脚本作为工作流中的一步传递显式状态。
-- AM-05-04 学习重复运行下的幂等和重试；涉及写文件前先为旧值/新值建立回退策略。
+- [AM-05-01](AM-05-01-event-conditions-triggers.md) 定义何时启动，[AM-05-03](AM-05-03-workflow-orchestration-state.md) 将脚本作为工作流中的一步传递显式状态。
+- [AM-05-04](AM-05-04-idempotency-retry-state.md) 学习重复运行下的幂等和重试；涉及写文件前先为旧值/新值建立回退策略。
 - SAP 脱离环境的代码检查可使用合成 ABAP 输入、`abaplint` 规则和 Python 纯逻辑参考测试；三者证明范围不同，不能互相替代。
 - 使用 Codex/Skills 调用脚本时，Skill 说明不是执行授权；由宿主提供的工具权限、参数验证、确认步骤和实际执行日志分别核实。
 

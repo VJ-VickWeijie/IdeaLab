@@ -27,7 +27,7 @@ sources:
 # AM-02-01｜AI 工具调用与函数接口
 
 > 适用对象：希望理解模型如何请求外部能力，以及调用结果由谁执行、授权和校验的学习者　理论阅读：约 35 分钟　个人实操：约 50 分钟
-> 能力映射：TOOLS、EXT、SAFE　前置课程：AM-01-02、AM-03-04、AM-07-01
+> 能力映射：TOOLS、EXT、SAFE　前置课程：[AM-01-02](../01-foundations/AM-01-02-tokens-probability.md)、[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)
 
 ## 1. 学习目标与前置知识
 
@@ -38,7 +38,7 @@ sources:
 3. 绘制一条只读调用序列，标出执行主体、传递数据、权限边界和副作用。
 4. 为工具输入、授权、错误和结果编写最基本的检查点。
 
-先修 AM-01-02（Token、概率与输出约束）、AM-03-04（验收断言与证据设计）、AM-07-01（最小权限与能力清单）。若这些先修课程的文件尚未合并，本课仍用稳定 ID 指向，不要求打开未发布文件。理论可离线阅读；第7节仅需个人 Windows 和 Markdown 编辑器，不需 API 账号、密钥、SAP 或网络。
+先修 [AM-01-02](../01-foundations/AM-01-02-tokens-probability.md)（Token、概率与输出约束）、[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)（验收断言与证据设计）、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)（最小权限与能力清单）。若这些先修课程的文件尚未合并，本课仍用稳定 ID 指向，不要求打开未发布文件。理论可离线阅读；第7节仅需个人 Windows 和 Markdown 编辑器，不需 API 账号、密钥、SAP 或网络。
 
 ## 2. 基本概念与专业术语
 
@@ -168,7 +168,7 @@ sources:
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-02-03 学 HTTP/REST 与重试；AM-02-04 学 JSON schema 与认证；AM-02-07 学 MCP 主机、客户端和服务器。
+- [AM-02-03](AM-02-03-http-rest-api-lifecycle.md) 学 HTTP/REST 与重试；[AM-02-04](AM-02-04-json-schema-auth.md) 学 JSON schema 与认证；[AM-02-07](AM-02-07-mcp-host-client-server.md) 学 MCP 主机、客户端和服务器。
 - 在 SAP 场景中，模型提议 ABAP 检查函数调用不等于 ATC/ABAP Unit 已运行。可先对合成数据做纯逻辑测试设计，再按权限申请实际平台验证。
 - GitHub 自动评论、创建 issue、推送补丁属于有远端副作用的调用；必须明确仓库、分支、操作内容、授权人、预览差异和失败回退。
 

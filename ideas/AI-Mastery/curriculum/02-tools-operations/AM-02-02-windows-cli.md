@@ -32,7 +32,7 @@ sources:
 # AM-02-02｜Windows CLI 与终端操作
 
 > 适用对象：需要安全检查 Windows 文件、运行开发命令并能解释结果的学习者　理论阅读：约 35 分钟　个人实操：约 45 分钟
-> 能力映射：TOOLS、EXT、SAFE　前置课程：AM-07-01
+> 能力映射：TOOLS、EXT、SAFE　前置课程：[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 在临时目录进行只读盘点，并记录命令、输出和状态结果。
 4. 在运行命令前识别工作目录、引号、通配符和副作用风险。
 
-先修 AM-07-01（最小权限与能力清单）。只需个人 Windows 电脑及系统自带 PowerShell；不要在公司设备或真实仓库执行练习。父任务阶段只撰写可复现步骤，作者没有运行这些命令；正文证据状态为 not-run。
+先修 [AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)（最小权限与能力清单）。只需个人 Windows 电脑及系统自带 PowerShell；不要在公司设备或真实仓库执行练习。父任务阶段只撰写可复现步骤，作者没有运行这些命令；正文证据状态为 not-run。
 
 ## 2. 基本概念与专业术语
 
@@ -186,7 +186,7 @@ SAP 静态教学资料可以在纯文本合成仓库中保存，但文件名、�
 
 ## 10. 知识延伸及跨领域应用
 
-- 下一步 AM-02-03 学 HTTP/API；AM-07-02 学 Windows 沙盒，AM-07-03 学密钥保护。
+- 下一步 [AM-02-03](AM-02-03-http-rest-api-lifecycle.md) 学 HTTP/API；[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md) 学 Windows 沙盒，[AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md) 学密钥保护。
 - Git 工作流会使用状态、差异和退出码；先看工作目录和仓库范围，再运行只读 status/diff，之后课程再讨论写操作与回退。
 - 对本地 AI/ComfyUI，模型下载、启动脚本、监听端口、显存和输出路径都涉及资源或权限。命令可显示状态，但不能代替来源核验、恶意代码检查和网络暴露评估。
 

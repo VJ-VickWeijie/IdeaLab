@@ -26,11 +26,11 @@ sources:
 
 # AM-07-06｜API、云端与本地资源成本
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：RESOURCE, SAFE。前置：AM-01-07, AM-02-03, AM-06-01。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：RESOURCE, SAFE。前置：[AM-01-07](../01-foundations/AM-01-07-model-selection.md), [AM-02-03](../02-tools-operations/AM-02-03-http-rest-api-lifecycle.md), [AM-06-01](../06-local-multimodal/AM-06-01.md)。
 
 ## 1. 学习目标与前置知识
 建立含云调用、本地硬件、维护和人工复核的透明成本模型；缺少当前来源时保留变量而不造价格。
-前置知识：AM-01-07, AM-02-03, AM-06-01。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-01-07](../01-foundations/AM-01-07-model-selection.md), [AM-02-03](../02-tools-operations/AM-02-03-http-rest-api-lifecycle.md), [AM-06-01](../06-local-multimodal/AM-06-01.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 总拥有成本（TCO）包含固定成本、按量费用、失败重试、维护、许可、电力和人工。必须注明时间范围、单位、币种和排除项。
@@ -76,7 +76,7 @@ sources:
 
 **最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
-连接 AM-06-01 和 AM-07-07。2027 正式学习前需重查当前官方价格、地区和账户额度。
+连接 [AM-06-01](../06-local-multimodal/AM-06-01.md) 和 [AM-07-07](AM-07-07-quality-speed-cost-evaluation.md)。2027 正式学习前需重查当前官方价格、地区和账户额度。
 ## 11. 官方参考资料、版本及核实日期
 - [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing)；动态官方价目页面，not-stated。
 - [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)；AI 100-1 (2023)。

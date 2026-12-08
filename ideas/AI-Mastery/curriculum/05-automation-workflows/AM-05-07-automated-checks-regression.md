@@ -32,7 +32,7 @@ sources:
 # AM-05-07｜自动检查与回归验证
 
 > 适用对象：需要把验收条件变成稳定重复检查，同时知道自动化的边界的学习者　理论阅读：约 40 分钟　个人实操：约 65 分钟  
-> 能力映射：AUTO、ABAP、TASK　前置课程：AM-03-04、AM-05-03
+> 能力映射：AUTO、ABAP、TASK　前置课程：[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)、[AM-05-03](AM-05-03-workflow-orchestration-state.md)
 
 ## 1. 学习目标与前置知识
 
@@ -182,7 +182,7 @@ sources:
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-05-08 将测试结果、审批与恢复步骤接入安全流程；AM-04-07 将同一思路用于检索/答案/引用三层评测。
+- [AM-05-08](AM-05-08-approval-rollback-recovery.md) 将测试结果、审批与恢复步骤接入安全流程；[AM-04-07](../04-knowledge-data-management/AM-04-07-citation-checking-retrieval-evaluation.md) 将同一思路用于检索/答案/引用三层评测。
 - ABAP 开发可先用 abaplint 做离线静态检查，用 Python 对纯逻辑输入输出写参考测试；实际 ABAP Unit/ATC/SAP 集成分别需要适用环境证据。
 - ComfyUI workflow 可做节点连通、输入维度和输出文件数量检查；图像质量仍须人工评估并记录模型/checkpoint/节点版本。
 - GitHub 课程仓库可在 PR 上运行只读链接/格式检查；禁止不可信 PR 文本控制有写权限的 workflow。

@@ -37,13 +37,13 @@ sources:
 # AM-06-07｜语音、视频与生成媒体流程
 
 > 适用对象：想把录音、字幕、生成和剪辑拆成可追踪步骤的学习者　理论阅读：约 40 分钟　个人实操：约 70 分钟（未运行）
-> 能力映射：MULTI、LOCAL　前置课程：AM-06-05、AM-07-05
+> 能力映射：MULTI、LOCAL　前置课程：[AM-06-05](AM-06-05-comfyui-workflows-nodes-resources.md)、[AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md)
 
 ## 1. 学习目标与前置知识
 
 完成本课后你应能将媒体任务拆成素材授权、转码/抽帧、ASR（Automatic Speech Recognition）、人工校正、字幕、配音/生成、剪辑合成与质量检查；为每一步记录输入输出格式、工具/模型、处理位置和失败回退；为 RTX 4060 8GB 制定资源核验清单，不预言可运行；检查字幕同步、音画、响度和生成内容标识。
 
-先修 AM-06-05 ComfyUI 工作流及 AM-07-05 内容/素材权利边界。练习只使用虚构文字脚本，无须录音、摄像头、付费 API 或新软件。最低验收：提交非敏感样例流程图和质检单，指出转录、字幕、生成和导出哪些步骤尚未执行。不得用用户/员工/客户/第三方未授权的声音或影像。
+先修 [AM-06-05](AM-06-05-comfyui-workflows-nodes-resources.md) ComfyUI 工作流及 [AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md) 内容/素材权利边界。练习只使用虚构文字脚本，无须录音、摄像头、付费 API 或新软件。最低验收：提交非敏感样例流程图和质检单，指出转录、字幕、生成和导出哪些步骤尚未执行。不得用用户/员工/客户/第三方未授权的声音或影像。
 
 ## 2. 基本概念与专业术语
 
@@ -146,7 +146,7 @@ OpenAI 音频文档当前把 file transcription、live transcription、TTS 等�
 
 ## 10. 知识延伸及跨领域应用
 
-衔接 AM-06-05 ComfyUI 依赖与 AM-06-08 本地/云路由。多角色 AI-Workflow 的媒体任务也需明确输入权限、文件版本、审核人和最终发布责任。SAP 培训素材只用合成界面与 ABAP 示例，不录制公司屏幕/会议。
+衔接 [AM-06-05](AM-06-05-comfyui-workflows-nodes-resources.md) ComfyUI 依赖与 [AM-06-08](AM-06-08-local-cloud-hybrid-multimodal.md) 本地/云路由。多角色 AI-Workflow 的媒体任务也需明确输入权限、文件版本、审核人和最终发布责任。SAP 培训素材只用合成界面与 ABAP 示例，不录制公司屏幕/会议。
 
 ## 11. 官方参考资料、版本及核实日期
 

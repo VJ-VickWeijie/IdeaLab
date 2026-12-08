@@ -1,7 +1,7 @@
 # AI Mastery V1.0｜建设进度
 
 **更新日期：2026-12-08（Asia/Shanghai）**  
-**当前状态：** M5 已 PASS；M6 导航与交付正在进行；模块 01–07 的 56 课和 SAP 合成素材已合并；PR #40 于 2026-12-08 合并，merge commit `9aeb899f54ceb064e89f11a6ca42bd20dc787ea3`。模块08八课与AM-P08独立静态审查PASS；[PR #41](https://github.com/VJ-VickWeijie/IdeaLab/pull/41)已合并，main现含64课和P01–P08。M5全库审查已启动。正式个人学习仍计划于 2027 年开始。
+**当前状态：** M5 全库独立审查 PASS；两项 S3 已修复并由独立上下文复验关闭。M6 正在完成导航、学习进度、术语索引、能力摸底基线、2027 路线、质量报告和跨窗口交接。main 已有 64/64 课、P01–P08 与 SAP 合成共享素材。正式个人学习计划于 2027 年开始，日期和节奏待用户决定。
 
 ## 里程碑
 
@@ -13,7 +13,7 @@
 | M3 实施任务拆分 | 已完成并获批准 | [PR #32 已合并](https://github.com/VJ-VickWeijie/IdeaLab/pull/32)；[独立质量复验 PASS](reviews/M3_REVIEW.md)；用户已批准 M3 验收并进入 M4 | 无 |
 | M4 64 篇正文与 8 个项目 | 完成：01–08与P01–P08均已合并，模块级审查PASS | [模块 01/03 PR #33/#34](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2333+%2334)；[SAP 素材 PR #35](https://github.com/VJ-VickWeijie/IdeaLab/pull/35)；[模块 02/04/05/06 PR #36–#39](https://github.com/VJ-VickWeijie/IdeaLab/pulls?q=is%3Apr+is%3Amerged+%2336+%2337+%2338+%2339) | PR #40/#41 均已合并；PR #41 merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`。 |
 | M5 独立审查与复验 | 已完成：PASS；2项S3已修复并独立复验 | [M5 全库报告](reviews/M5_REVIEW.md) | 无；审查为静态文档复核，不表示实操通过。 |
-| M6 导航、交付与复盘 | 进行中 | 用户已授权 M5 完成后启动 | 完成最终导航、学习进度、术语索引、能力摸底、2027路线、质量报告与交接，提交最终 PR。 |
+| M6 导航、交付与复盘 | 交付文件与链接静态核对进行中 | [术语索引](glossary.md)；[能力摸底基线](capability-assessment.md)；[2027路线图](roadmap-2027.md)；[学习进度记录](learning-progress.md)；[M5报告](reviews/M5_REVIEW.md) | 完成跨链接复验、质量报告与交接后提交最终 PR 供所有者验收。 |
 
 ## 当前计数
 
@@ -21,7 +21,7 @@
 - M4已形成正文：64/64；main已合并64/64。M07/M08八课均已独立审查并合并。模块级独立审查通过64/64。M5 全库审查 PASS；两项 S3 已修复并复验关闭。
 - M3 模块项目设计：8 / 8；M4 项目包：P01–P07 已合并；P08独立静态审查 PASS并已合并；项目实操运行：0 / 8。
 - SAP 示例、abaplint、Python 向量、检索/embedding、自动化脚本、模型/GPU/多模态实操：未运行。SAP 项目另有一次 lock-only 依赖解析记录，不代表代码测试通过。
-- 最终术语表、能力报告、2027 路线图和独立质量报告：尚待后续阶段建设。
+- M6交付：术语索引、能力摸底基线、2027路线图及学习进度记录已建立；课程导航与质量报告正在做静态复核。
 
 ## 风险与未决项
 
@@ -32,4 +32,4 @@
 
 ## 交接
 
-模块01–08及SAP共享素材已进入main（64/64课，P01–P08）。PR #40/#41均已合并；PR #41 merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`。M5全库审查PASS，两项S3已独立复验关闭。M6导航和交付正在建设。跨窗口接手时，先读项目入口、批准记录、M3 执行计划、当前进度和 PR 实时状态。
+模块01–08及SAP共享素材已进入main（64/64课，P01–P08）。PR #40/#41均已合并；PR #41 merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`。M5全库审查PASS，两项S3已独立复验关闭。M6已建立术语索引、能力摸底基线、2027路线图与学习进度表；最终导航、质量报告及链接静态复验完成后提交最终 PR，待所有者审阅。跨窗口接手时先读项目入口、批准记录、M3 执行计划、本进度和 PR 实时状态。

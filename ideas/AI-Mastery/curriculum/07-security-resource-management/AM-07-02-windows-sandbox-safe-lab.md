@@ -26,11 +26,11 @@ sources:
 
 # AM-07-02｜Windows 沙盒与安全实验区
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, TOOLS。前置：AM-07-01, AM-02-02。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, TOOLS。前置：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md)。
 
 ## 1. 学习目标与前置知识
 设计一次性、最少共享通道的实验区，并说明宿主、文件映射、剪贴板和网络的隔离边界。
-前置知识：AM-07-01, AM-02-02。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 沙盒是隔离执行环境；虚拟机提供独立操作系统边界；临时目录本身不隔离进程、权限或网络。隔离只能降低风险，不能证明未知程序安全。

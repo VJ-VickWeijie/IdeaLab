@@ -31,7 +31,7 @@ sources:
 
 # AM-08-08｜综合项目：受控的个人 AI 工作系统
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TASK, COLLAB, SAFE。前置：AM-08-01, AM-08-02, AM-08-03, AM-08-04, AM-08-05, AM-08-06, AM-08-07。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TASK, COLLAB, SAFE。前置：[AM-08-01](AM-08-01-architecture-trust-boundaries.md), [AM-08-02](AM-08-02-windows-pc-nas-roles.md), [AM-08-03](AM-08-03-network-identity-auth.md), [AM-08-04](AM-08-04-github-course-integration.md), [AM-08-05](AM-08-05-tool-service-mcp.md), [AM-08-06](AM-08-06-end-to-end-workflow.md), [AM-08-07](AM-08-07-monitoring-backup-recovery.md)。
 
 ## 1. 学习目标与前置知识
 整合PC、DXP4800 NAS、GitHub、AI与人工审批，提交可审查纸面原型和恢复交接。

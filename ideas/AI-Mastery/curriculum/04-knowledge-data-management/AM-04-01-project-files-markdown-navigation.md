@@ -27,7 +27,7 @@ sources:
 # AM-04-01｜项目文件组织与 Markdown 导航
 
 > 适用对象：需要让自己和 AI 在 GitHub 项目中快速定位材料、区分事实和状态的学习者　理论阅读：约 30 分钟　个人实操：约 45 分钟  
-> 能力映射：KNOW、CTX　前置课程：AM-03-03
+> 能力映射：KNOW、CTX　前置课程：[AM-03-03](../03-tasks-agents/AM-03-03-task-packages-handoff.md)
 
 ## 1. 学习目标与前置知识
 
@@ -38,7 +38,7 @@ sources:
 3. 检查 Markdown 标题、列表、表格、链接和图片在 GitHub 手机与桌面阅读中的基本可读性。
 4. 识别重复副本、过时入口、断链和将“计划/审查/实测”混写的维护风险。
 
-**先修知识：** AM-03-03 的任务包、输入/输出与交接概念。无需登录 GitHub、安装编辑器或使用 AI 账户即可阅读。实操只在个人临时目录中编辑合成课程信息，不要整理或复制公司项目。
+**先修知识：** [AM-03-03](../03-tasks-agents/AM-03-03-task-packages-handoff.md) 的任务包、输入/输出与交接概念。无需登录 GitHub、安装编辑器或使用 AI 账户即可阅读。实操只在个人临时目录中编辑合成课程信息，不要整理或复制公司项目。
 
 **最低验收：** 为一个 4 课合成项目交付目录树、根 README、模块 README 和至少 4 个可解析的相对链接；读者仅凭入口能找到课程、练习、来源和进度，且能分辨教材审查状态与实验状态。
 
@@ -169,12 +169,12 @@ AI-Practice-Lab/
 用于学习 GitHub 课程文件组织的合成练习仓库。
 
 ## 课程
-- [课程总目录](curriculum/COURSE_CATALOG.md)
-- [模块 04｜知识与数据](curriculum/module-04/README.md)
+- [课程总目录](../COURSE_CATALOG.md)
+- [模块 04｜知识与数据](README.md)
 
 ## 项目与进度
-- [P04 综合练习](projects/P04-synthetic-search/README.md)
-- [学习进度](progress.md)
+- [P04 综合练习](../../projects/AM-P04-knowledge-lifecycle/README.md)
+- [学习进度](../../learning-progress.md)
 ```
 
 模块 README 用 `AM-X-01` 到 `AM-X-04` 分行链接。`AM-X-05` 写成“待创建，目标文件尚不存在”，不使用可点击坏链；完成目标文件后再加链接。
@@ -183,7 +183,7 @@ AI-Practice-Lab/
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-04-02 衔接 Git 的版本记录；AM-04-04 衔接稳定 ID、来源和版本元数据；AM-08-04 再做 GitHub 仓库内容集成。
+- [AM-04-02](AM-04-02-git-commit-diff.md) 衔接 Git 的版本记录；[AM-04-04](AM-04-04-knowledge-metadata-source-version.md) 衔接稳定 ID、来源和版本元数据；[AM-08-04](../08-ai-system-integration/AM-08-04-github-course-integration.md) 再做 GitHub 仓库内容集成。
 - 对个人 NAS 资料，可使用相同“入口→主题→单份正文→索引”的结构；文件链接和访问权限由 NAS 的真实共享配置决定，Markdown 导航不会设置权限。
 - 在 RAG 语料中保留标题层级、来源文件和相对位置，可让检索片段回溯到原文；目录不能替代来源引用和数据权限检查。
 - GitHub 的相对链接自动跟随当前分支方便 PR 审阅，但默认分支、PR 分支和历史 commit 的文件集合可能不同；发布入口时应核对具体分支。

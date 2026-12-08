@@ -42,7 +42,7 @@ sources:
 # AM-02-04｜JSON、Schema 与认证
 
 > 适用对象：要让 AI 工具、脚本和 API 交换可检查数据的学习者　理论阅读：约 35 分钟　个人实操：约 55 分钟
-> 能力映射：TOOLS、SAFE、EXT　前置课程：AM-02-03、AM-07-03
+> 能力映射：TOOLS、SAFE、EXT　前置课程：[AM-02-03](AM-02-03-http-rest-api-lifecycle.md)、[AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)
 
 ## 1. 学习目标与前置知识
 
@@ -53,7 +53,7 @@ sources:
 3. 说明 Bearer token 如何随请求使用、为什么持有者凭据必须保密，以及 401/403 应如何区分排查。
 4. 用虚构令牌和本机模拟接口验证成功、格式错误、缺少字段和认证拒绝；证据不含真实密钥。
 
-先修 AM-02-03（HTTP 生命周期）和 AM-07-03（安全凭据/权限基础）。需要 Windows 10/11、PowerShell、Python 3 标准库；不需第三方 Schema 包、API 账号或真实 token。第 7 节步骤尚未运行。
+先修 [AM-02-03](AM-02-03-http-rest-api-lifecycle.md)（HTTP 生命周期）和 [AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)（安全凭据/权限基础）。需要 Windows 10/11、PowerShell、Python 3 标准库；不需第三方 Schema 包、API 账号或真实 token。第 7 节步骤尚未运行。
 
 ## 2. 基本概念与专业术语
 

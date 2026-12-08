@@ -32,7 +32,7 @@ sources:
 # AM-03-02｜提示词结构与任务上下文
 
 > 适用对象：需要让 AI 收到足够任务信息、清楚边界并产出易验收结果的学习者　理论阅读：约 35 分钟　个人实操：约 50 分钟
-> 能力映射：TASK、CTX　前置课程：AM-03-01、AM-01-03
+> 能力映射：TASK、CTX　前置课程：[AM-03-01](AM-03-01-requirements-clarification.md)、[AM-01-03](../01-foundations/AM-01-03-context-window-attention.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 制作一条失败输入，预测失效原因，再按一次只改一类因素的原则修订请求。
 4. 解释提示词改善的是信息传达与输出约束，不会自动给模型新增事实、权限或验证能力。
 
-先修 AM-03-01、AM-01-03。只需个人 Windows 和文本编辑器；不需要账号或联网。可选个人 Work/Codex 测试仅限合成材料，实际产品支持与界面动态，实践前须核对官方说明。
+先修 [AM-03-01](AM-03-01-requirements-clarification.md)、[AM-01-03](../01-foundations/AM-01-03-context-window-attention.md)。只需个人 Windows 和文本编辑器；不需要账号或联网。可选个人 Work/Codex 测试仅限合成材料，实际产品支持与界面动态，实践前须核对官方说明。
 
 ## 2. 基本概念与专业术语
 
@@ -159,7 +159,7 @@ Prompt 的结构与工具执行权限是两层。系统级权限不能靠提示�
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-03-03 把单一任务组织成多工作包；AM-04-03 学项目指令和来源优先级；AM-02-06 再讨论可复用 Skill。
+- [AM-03-03](AM-03-03-task-packages-handoff.md) 把单一任务组织成多工作包；[AM-04-03](../04-knowledge-data-management/AM-04-03-agents-instructions-priority.md) 学项目指令和来源优先级；[AM-02-06](../02-tools-operations/AM-02-06-reusable-skill.md) 再讨论可复用 Skill。
 - 对 ABAP 静态检查，提示词可生成候选规则说明和测试向量，但 abaplint、Python逻辑测试、ABAP Unit各自证据边界不同。
 - 对图像生成，把画面目标、禁用元素、尺寸/输出、参考图来源和许可证条件写为结构化请求；不能把自然语言描述视为精确像素约束。
 

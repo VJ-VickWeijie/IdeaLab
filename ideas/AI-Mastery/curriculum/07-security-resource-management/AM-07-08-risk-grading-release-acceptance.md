@@ -31,11 +31,11 @@ sources:
 
 # AM-07-08｜风险分级与发布验收
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, RESOURCE, TASK。前置：AM-07-01, AM-07-02, AM-07-03, AM-07-04, AM-07-05, AM-07-06, AM-07-07。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, RESOURCE, TASK。前置：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-07-02](AM-07-02-windows-sandbox-safe-lab.md), [AM-07-03](AM-07-03-secrets-tokens-authentication.md), [AM-07-04](AM-07-04-prompt-injection-untrusted-content.md), [AM-07-05](AM-07-05-data-boundaries-sap-synthetic.md), [AM-07-06](AM-07-06-api-cloud-local-costs.md), [AM-07-07](AM-07-07-quality-speed-cost-evaluation.md)。
 
 ## 1. 学习目标与前置知识
 按影响、可逆性和证据强度为模拟变更分级，定义人审、阻断、回滚与复验条件。
-前置知识：AM-07-01, AM-07-02, AM-07-03, AM-07-04, AM-07-05, AM-07-06, AM-07-07。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-07-02](AM-07-02-windows-sandbox-safe-lab.md), [AM-07-03](AM-07-03-secrets-tokens-authentication.md), [AM-07-04](AM-07-04-prompt-injection-untrusted-content.md), [AM-07-05](AM-07-05-data-boundaries-sap-synthetic.md), [AM-07-06](AM-07-06-api-cloud-local-costs.md), [AM-07-07](AM-07-07-quality-speed-cost-evaluation.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 风险等级用于优先排序，并非精确概率。验收标准须连接可观察证据和未覆盖风险。
@@ -83,7 +83,7 @@ sources:
 
 **最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
-为 AM-08-08 提供风险验收框架。实际部署、生产操作和公网暴露不在授权内。
+为 [AM-08-08](../08-ai-system-integration/AM-08-08-personal-ai-system-capstone.md) 提供风险验收框架。实际部署、生产操作和公网暴露不在授权内。
 ## 11. 官方参考资料、版本及核实日期
 - [Microsoft threat modeling tools](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool)；动态 Microsoft Learn 文档，not-stated。
 - [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)；AI 100-1 (2023)。

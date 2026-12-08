@@ -47,7 +47,7 @@ sources:
 # AM-02-07｜MCP 主机、客户端与服务器
 
 > 适用对象：计划把 AI 应用与本地/远程工具安全连接的学习者　理论阅读：约 35 分钟　个人实操：约 45 分钟
-> 能力映射：TOOLS、EXT、SAFE　前置课程：AM-02-01、AM-02-03、AM-02-04、AM-07-01
+> 能力映射：TOOLS、EXT、SAFE　前置课程：[AM-02-01](AM-02-01-tool-calling.md)、[AM-02-03](AM-02-03-http-rest-api-lifecycle.md)、[AM-02-04](AM-02-04-json-schema-auth.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)
 
 ## 1. 学习目标与前置知识
 
@@ -58,7 +58,7 @@ sources:
 3. 比较本地 `stdio` 与远程 `Streamable HTTP` transport，理解消息语义、认证适用范围和信任边界。
 4. 针对一个本地合成服务器画出连接图，并列出工具、资源、潜在副作用和最小权限；不将角色模拟称为实际 MCP 连接。
 
-先修课程：AM-02-01（工具调用基础）、AM-02-03（HTTP/API）、AM-02-04（JSON/认证）、AM-07-01（最小权限）。本课理论不要求安装 SDK 或登录产品。实际客户端能否添加 MCP server、可用 transport、账号资格、审批 UI 均依具体产品 build/账户/工作区政策，需当时复核；不得从 ChatGPT Plus 推断可用。
+先修课程：[AM-02-01](AM-02-01-tool-calling.md)（工具调用基础）、[AM-02-03](AM-02-03-http-rest-api-lifecycle.md)（HTTP/API）、[AM-02-04](AM-02-04-json-schema-auth.md)（JSON/认证）、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)（最小权限）。本课理论不要求安装 SDK 或登录产品。实际客户端能否添加 MCP server、可用 transport、账号资格、审批 UI 均依具体产品 build/账户/工作区政策，需当时复核；不得从 ChatGPT Plus 推断可用。
 
 ## 2. 基本概念与专业术语
 
@@ -227,11 +227,11 @@ MCP 是集成协议，不是对比性能或安全的产品等级。是否选 MCP
 
 </details>
 
-**验收标准：** 图中角色与单 client→单 server 关系准确；列出 tools/resources/prompts；权限和 transport 风险明确；至少两个失败路径含停止/回退；协议版本固定、客户端支持待验证；无任何运行通过声明。仅有“AI连接MCP”概念图或将角色提示词标成 MCP，不通过。目录所需证据为连接图与清单；实际联通验证属于后续 AM-02-08。
+**验收标准：** 图中角色与单 client→单 server 关系准确；列出 tools/resources/prompts；权限和 transport 风险明确；至少两个失败路径含停止/回退；协议版本固定、客户端支持待验证；无任何运行通过声明。仅有“AI连接MCP”概念图或将角色提示词标成 MCP，不通过。目录所需证据为连接图与清单；实际联通验证属于后续 [AM-02-08](AM-02-08-minimal-mcp-tool.md)。
 
 ## 10. 知识延伸及跨领域应用
 
-下一课 AM-02-08 才进行最小 MCP 服务实验；开始前重查 SDK 与目标 Host 的协议版本和权限行为。MCP 架构可迁移到只读 GitHub 课程检索、SAP 合成数据工具、ComfyUI 本地资产元数据或 NAS 目录查询，但每种资源要单独确定网络边界、访问身份、读写能力、数据分类和审批流程。MCP 协议通用不代表 ChatGPT、Codex、Work 或 NAS 管理界面都实现相同能力。
+下一课 [AM-02-08](AM-02-08-minimal-mcp-tool.md) 才进行最小 MCP 服务实验；开始前重查 SDK 与目标 Host 的协议版本和权限行为。MCP 架构可迁移到只读 GitHub 课程检索、SAP 合成数据工具、ComfyUI 本地资产元数据或 NAS 目录查询，但每种资源要单独确定网络边界、访问身份、读写能力、数据分类和审批流程。MCP 协议通用不代表 ChatGPT、Codex、Work 或 NAS 管理界面都实现相同能力。
 
 ## 11. 官方参考资料、版本及核实日期
 
