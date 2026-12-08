@@ -1,0 +1,7 @@
+source,destination,protocol,port,service,direction,reason,identity,approval,status
+PC,localhost,not-verified,not-verified,optional local inference,loopback,optional local inference,local user,owner approval before setup,deny-until-verified
+PC,trusted LAN NAS,not-verified,not-verified,SMB service TBD,PC to NAS,synthetic backup,named least privilege,device/network approval,deny-until-verified
+NAS,internet,not-applicable,not-applicable,deny,any,not required,none,not approved,blocked-by-scope
+internet,NAS,not-applicable,not-applicable,deny,any,no public exposure,none,not approved,blocked-by-scope
+PC,external AI/API,not-applicable,not-applicable,deny,any,no fee/data transfer,none,not approved,blocked-by-scope
+PC,GitHub,not-applicable,not-applicable,manual browser access only,user initiated,course PR,user account,repo authorization,blocked-by-scope
