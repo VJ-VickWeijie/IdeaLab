@@ -6,14 +6,14 @@
 
 | 模块 | 课程范围 | 建设状态 |
 |---|---|---|
-| 01 AI 基础与运作原理 | 生成、Token、上下文、记忆、证据和模型选择 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 02 AI 工具与操作技术 | 工具调用、Windows CLI、API、认证、Skills 和 MCP | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 03 AI 任务与代理协作 | 需求、任务书、验收、Work/Codex 和代理协作 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 04 AI 知识与数据管理 | Git、项目指令、元数据、检索、RAG 和更新 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 05 AI 自动化与工作流 | 触发器、脚本、状态、幂等、日志、回退 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 06 本地 AI 与多模态应用 | RTX 4060 8GB、本地推理、ComfyUI、图片/PDF/语音/视频 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 07 AI 安全与资源管理 | 最小权限、沙盒、密钥、注入、成本和风险验收 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
-| 08 AI 系统整合与实战 | PC/NAS、网络、GitHub、服务化、端到端和恢复 | M4 正文已进入 main；M5 PASS；M6已提交PR #42待审 |
+| 01 AI 基础与运作原理 | 生成、Token、上下文、记忆、证据和模型选择 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 02 AI 工具与操作技术 | 工具调用、Windows CLI、API、认证、Skills 和 MCP | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 03 AI 任务与代理协作 | 需求、任务书、验收、Work/Codex 和代理协作 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 04 AI 知识与数据管理 | Git、项目指令、元数据、检索、RAG 和更新 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 05 AI 自动化与工作流 | 触发器、脚本、状态、幂等、日志、回退 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 06 本地 AI 与多模态应用 | RTX 4060 8GB、本地推理、ComfyUI、图片/PDF/语音/视频 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 07 AI 安全与资源管理 | 最小权限、沙盒、密钥、注入、成本和风险验收 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
+| 08 AI 系统整合与实战 | PC/NAS、网络、GitHub、服务化、端到端和恢复 | M4 正文已进入 main；M5 PASS；M6交付已由PR #42合并 |
 
 
 ## 全部 64 课直达
