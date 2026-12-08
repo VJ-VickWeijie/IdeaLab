@@ -36,7 +36,7 @@ MCP定义host/client/server协议交互；Resources供读取上下文，Tools代
 缩写：NAS=网络附加存储；ACL=访问控制列表；LAN=局域网；MCP=Model Context Protocol；RPO/RTO=恢复点/恢复时间目标。
 
 ## 3. 底层运作原理
-MCP host 建立 client/server 协议会话；server 声明 resources 与 tools，host 在用户授权范围内呈现或调用。资源读取和有副作用的 tool 风险不同。server 端身份校验、参数 schema、资源白名单、授权和审计共同构成边界；模型提出参数不构成授权，超时也不表示操作状态。
+本课按 2026-07-28 MCP 规范设计：host 中的 client 通过所选 transport 向 server 发送自描述的无状态 request/response；每个请求携带协议版本与 client 元数据，不使用旧版 initialize/initialized 握手或 Mcp-Session-Id。若需跨调用状态，显式传递受控句柄，而非依赖隐藏协议会话。stdio 进程生命周期仍由 host 管理；HTTP 每个请求独立传输。Resources 读取与有副作用的 Tools 风险不同，server 仍须校验身份、schema、资源范围和授权；模型提出参数不构成授权，超时也不表示操作状态。
 
 ## 4. 主流工具及技术方案比较
 stdio适于本机宿主启动且网络暴露少；HTTP便于远程但需额外认证/网络设计。当前不装SDK、不监听端口。
@@ -55,8 +55,8 @@ stdio适于本机宿主启动且网络暴露少；HTTP便于远程但需额外�
 只使用合成样例与仓库纸面材料；本次不登录 NAS、路由器或云服务，不改网络/权限，不启动服务，不连接 SAP 或生产系统，不购买服务，不部署。设备级验证需另行批准并现场核对完整 SKU、系统版本和回退条件。本次实操状态保持 `not-run`。
 
 ### 操作步骤
-1. 为纸面只读 `list_inventory` 写输入输出 schema、资源范围和责任人。若允许任意路径，收紧为资源 ID 枚举。
-2. 用合成输入推演合法请求和非法路径，记录 host 提示、server 拒绝与审计字段。若仅依赖模型自律，补 server 校验；不启动服务。
+1. 对照 AM-P08 `service-contract.md` 为唯一工具 `get_synthetic_vector(id)` 写输入/输出 schema、白名单范围和责任人；唯一允许 ID 为合成 fixture `SYN-01`。若合同或流程出现别的工具名/ID，先统一文档，不设计实现。
+2. 推演 `id=SYN-01` 的合成读取、未知 ID `not_found` 和额外路径字段 `invalid_argument`，记录 host 展示、server 拒绝与审计结果。若只依赖 host 或模型自律，补 server 校验；不启动服务。
 3. 为超时、重复请求、权限撤销画状态流程；unknown 状态先查审计/幂等键，不盲目重试。无可核状态则人工接管。
 4. 列未来运行前提为隔离环境、合成数据、只读权限和另行批准。若需付费 API、生产 token 或公网，移除依赖并暂停。
 
