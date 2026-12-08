@@ -1,8 +1,8 @@
 # AI Mastery V1.0｜跨窗口交接
 
 **最后更新：** 2026-12-08（Asia/Shanghai）  
-**当前阶段：** M4 教材建设；模块01–07的56课与SAP素材已合并；PR #40 于2026-12-08按所有者明确授权合并，merge commit `9aeb899f54ceb064e89f11a6ca42bd20dc787ea3`。M08八课/AM-P08位于 `ai-mastery-m4-module-08-20261208`，独立静态审查 PASS；PR #41 等待所有者审阅，未合并。
-**当前授权：** M3 获批进入 M4；项目所有者于 2026-12-08 明确授权依次合并 PR #36、#37、#38、#39。用户在本对话明确授权合并PR #40并继续M08；该授权不涵盖M08 PR合并，也未授权运行未执行的实验。  
+**当前阶段：** M6 导航、交付与复盘；PR #41 已合并（merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`）；main 现有 64/64 课及 P01–P08。M5 独立审查 PASS；两项 S3 已修复并复验关闭，报告见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。M6 交付已完成并提交 [PR #42](https://github.com/VJ-VickWeijie/IdeaLab/pull/42)；PR open、尚未合并，等待所有者审阅。
+**当前授权：** M3 获批进入 M4；项目所有者于 2026-12-08 明确授权依次合并 PR #36、#37、#38、#39。用户在本对话明确授权合并PR #40并继续M08；随后确认PR #41已合并，明确授权依序启动M5全库独立审查与M6交付，并提交最终PR供验收。最终PR不得自动合并；未授权运行未执行的实验。  
 **AI-Workflow：** 项目选择保留 V1.1 固定 SHA `939ec44036d89cd91622ab96b938be9f02479026`。
 
 ## 当前状态
@@ -16,11 +16,11 @@
 
 ## 当前纠正与接手者下一步
 
-1. PR #40 已按所有者明确授权合并；main 已包含模块 07、AM-P07 和 SAP 合成共享资料，main 课程为 56/64。
-2. M08 八课与 AM-P08 已完成独立静态审查 PASS，记录见 [M4-M08_REVIEW.md](reviews/M4-M08_REVIEW.md)。
-3. [PR #41](https://github.com/VJ-VickWeijie/IdeaLab/pull/41) 已创建并保持 open，等待所有者审阅/验收；未授权合并，不得自动合并。
-4. M08 教材状态为 reviewed，实操为 `not-run`；设备、网络、MCP、监控、备份与恢复等仍需未来平台验证。
-5. 只有 M08 进入 main 后，才具备启动 M5 全库独立审查的前置条件；M5 完成后再启动 M6。保留 64 课、8 项目、2027 正式学习计划和所有安全边界。
+1. PR #41 已合并，main 包含 64/64 课和 P01–P08；PR #40/#41 的状态以 GitHub 实时记录为准。
+2. 模块级审查通过64/64；M5 全库审查已 PASS，报告见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。
+3. M6 已按用户授权推进；已建立[术语索引](glossary.md)、[能力摸底基线](capability-assessment.md)、[2027路线图](roadmap-2027.md)和[学习进度记录](learning-progress.md)。最终导航、质量报告与链接静态复验已完成；PR #42 等待所有者审阅，不自动合并。
+4. 课程与项目实操继续标 `not-run` / `needs-platform-validation`；不能将内容审查推断为运行通过。
+5. 保留64课、8项目、2027正式学习安排、SAP合成数据和所有无费用/无生产/无部署边界。
 
 ## 关键入口
 
@@ -32,14 +32,17 @@
 - [M3 验收清单](planning/M3_ACCEPTANCE.md)
 - [进度](progress.md)
 - [原始课程目录](curriculum/COURSE_CATALOG.md)
+- [课程直达目录](curriculum/README.md)
+- [术语索引](glossary.md)、[能力摸底基线](capability-assessment.md)、[2027路线图](roadmap-2027.md)、[学习进度](learning-progress.md)
+- [M5 独立审查](reviews/M5_REVIEW.md)
 
 ## 当前状态与接手者下一步
 
-- main 已包含模块 01–07 的 56/64 课、AM-P01–P07 与 SAP 合成共享素材；PR #40 merge commit 为 `9aeb899f54ceb064e89f11a6ca42bd20dc787ea3`。
-- 分支 `ai-mastery-m4-module-08-20261208` 现包含模块 08 八课、AM-P08、独立审查记录与批次验收。
-- 独立审查通过 64/64 课（M08 在候审分支）；M4 已形成正文 64/64；进入 main 仍为 56/64。
-- [PR #41](https://github.com/VJ-VickWeijie/IdeaLab/pull/41) 为 open、未合并，等待所有者决定。所有设备/服务/备份恢复等实操仍是 `not-run` / `needs-platform-validation`。
-- M5 尚未开始，必须等待所有模块进入 main；M6 必须等待 M5 完成。严守 SAP 合成数据、无费用、无生产/敏感数据、无自动部署边界。
+- main：64/64 课、P01–P08 和 SAP 合成共享素材均已进入 main；PR #41 merge commit 为 `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`。
+- M4：完成；八模块课程和项目均已合并，模块级独立审查 PASS。
+- M5：全库独立审查 PASS；初审的两项 S3 已由作者修复并由原独立审查上下文复验关闭，见 [M5_REVIEW.md](reviews/M5_REVIEW.md)。
+- M6：交付已完成；导航、学习进度、术语索引、能力摸底、2027路线、质量报告和交接已提交PR #42，等待所有者验收。
+- 所有实际运行证据仍为 `not-run` / `needs-platform-validation`；不运行设备/平台实验，不购买服务、不使用企业敏感信息、不访问生产、不部署。
 
 以下是 M3 阶段历史交接记录：
 

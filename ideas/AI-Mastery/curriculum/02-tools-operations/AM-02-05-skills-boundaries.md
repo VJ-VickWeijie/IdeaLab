@@ -37,7 +37,7 @@ sources:
 # AM-02-05｜Skills 规范、发现与执行边界
 
 > 适用对象：希望把重复任务说明整理成可复用工作流，并清楚区分指令、工具与权限的学习者　理论阅读：约 40 分钟　个人实操：约 55 分钟
-> 能力映射：TOOLS、SAFE、KNOW　前置课程：AM-02-02、AM-07-01、AM-07-04
+> 能力映射：TOOLS、SAFE、KNOW　前置课程：[AM-02-02](AM-02-02-windows-cli.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)、[AM-07-04](../07-security-resource-management/AM-07-04-prompt-injection-untrusted-content.md)
 
 ## 1. 学习目标与前置知识
 
@@ -48,7 +48,7 @@ sources:
 3. 审查一个合成 Skill，列出其能力、依赖、数据范围、副作用和拒绝条件。
 4. 按目录要求核实 ChatGPT Plus/Work/Codex 是否支持当前 Skill 使用方式；不可用时选择普通提示/本地模板，并如实记录没有自动 Skill 支持。
 
-先修 AM-02-02（Windows CLI 与终端操作）、AM-07-01（最小权限与能力清单）、AM-07-04（不可信内容与提示注入）。若前置课程尚未合并，课程 ID 保持稳定，不要求打开断链。需要个人 Windows 与文本编辑器；不需真实平台账号即可完成纸面审核。实际账户资格和 Codex 支持方式需按操作日官方资料及界面复核。
+先修 [AM-02-02](AM-02-02-windows-cli.md)（Windows CLI 与终端操作）、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)（最小权限与能力清单）、[AM-07-04](../07-security-resource-management/AM-07-04-prompt-injection-untrusted-content.md)（不可信内容与提示注入）。若前置课程尚未合并，课程 ID 保持稳定，不要求打开断链。需要个人 Windows 与文本编辑器；不需真实平台账号即可完成纸面审核。实际账户资格和 Codex 支持方式需按操作日官方资料及界面复核。
 
 ## 2. 基本概念与专业术语
 
@@ -181,7 +181,7 @@ IdeaLab/GitHub 里的 Skill 文件如果放入 Codex 可发现范围，也只是
 
 ## 10. 知识延伸及跨领域应用
 
-- 下一课 AM-02-06 学构建可复用 Skill，将本课审查转成正式目录结构和失败用例；AM-02-07 学 MCP 能力和授权；AM-04-03 学项目级指令和优先级。
+- 下一课 [AM-02-06](AM-02-06-reusable-skill.md) 学构建可复用 Skill，将本课审查转成正式目录结构和失败用例；[AM-02-07](AM-02-07-mcp-host-client-server.md) 学 MCP 能力和授权；[AM-04-03](../04-knowledge-data-management/AM-04-03-agents-instructions-priority.md) 学项目级指令和优先级。
 - 可将 Skill 用于个人 Codex 教材审阅或合成 ABAP 测试设计；涉及文件写入时先改为建议补丁、查看 diff、人工批准，再按权限执行。
 - ComfyUI 工作流可由 Skill 说明参数核验与输出命名；实际生成脚本、模型下载和资源占用应分开授权和验证，不能从 Skill 描述推定 GPU/网络访问。
 

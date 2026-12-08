@@ -168,7 +168,7 @@ ENDIF.
 
 ## 10. 知识延伸及跨领域应用
 
-- 下一步 AM-01-02 学习 token 与采样；AM-01-06 学习证据和不确定性。
+- 下一步 [AM-01-02](AM-01-02-tokens-probability.md) 学习 token 与采样；[AM-01-06](AM-01-06-hallucination-evidence.md) 学习证据和不确定性。
 - 在 SAP 逻辑审阅、GitHub PR、ComfyUI 工作流说明中均可用“候选建议 → 独立验证”模式。若任务涉及实际账户权限、客户数据或生产动作，应改用获批流程并设置人工审批。
 - 延伸阅读 Transformer 原论文可帮助理解 self-attention 与序列建模；它不描述所有当代产品内部结构。
 

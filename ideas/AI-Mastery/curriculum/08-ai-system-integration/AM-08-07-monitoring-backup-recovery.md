@@ -26,7 +26,7 @@ sources:
 
 # AM-08-07｜系统监控、备份与故障恢复
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, AUTO, SAFE。前置：AM-05-06, AM-05-08, AM-08-06。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, AUTO, SAFE。前置：[AM-05-06](../05-automation-workflows/AM-05-06-logs-notifications-observability.md), [AM-05-08](../05-automation-workflows/AM-05-08-approval-rollback-recovery.md), [AM-08-06](AM-08-06-end-to-end-workflow.md)。
 
 ## 1. 学习目标与前置知识
 准备监控信号、备份职责、模拟故障与恢复验收模板，区分文件/系统设置/服务恢复。

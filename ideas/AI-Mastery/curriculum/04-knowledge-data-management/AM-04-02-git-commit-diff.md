@@ -37,7 +37,7 @@ sources:
 # AM-04-02｜Git、提交与版本差异
 
 > 适用对象：希望能追溯、审阅并安全恢复个人项目变更的 Windows/GitHub 使用者　理论阅读：约 35 分钟　个人实操：约 55 分钟  
-> 能力映射：KNOW、TOOLS、SAFE　前置课程：AM-02-02、AM-07-02
+> 能力映射：KNOW、TOOLS、SAFE　前置课程：[AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md)、[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)
 
 ## 1. 学习目标与前置知识
 
@@ -49,7 +49,7 @@ sources:
 4. 在提交前发现凭据、企业源码或无关文件，决定停止、隔离或安全撤回。
 5. 区分本地提交、推送到远程和创建 GitHub PR；Git 操作完成不代表审查或合并完成。
 
-**先修：** AM-02-02 的 Windows CLI 基础、AM-07-02 的隔离环境与最小权限。练习需要 Git for Windows；没有安装时先阅读理论、按课程外官方安装步骤核验来源与许可。不要在真实 SAP 项目或公司仓库里学习危险的 restore/reset 命令。
+**先修：** [AM-02-02](../02-tools-operations/AM-02-02-windows-cli.md) 的 Windows CLI 基础、[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md) 的隔离环境与最小权限。练习需要 Git for Windows；没有安装时先阅读理论、按课程外官方安装步骤核验来源与许可。不要在真实 SAP 项目或公司仓库里学习危险的 restore/reset 命令。
 
 **最低验收：** 在独立临时仓库完成两次提交，分别观察 unstaged/staged/committed 状态，保存 `git status`、`git diff` 和 `git log` 摘要，并解释如何回退而不碰真实项目。
 
@@ -197,7 +197,7 @@ git diff -- notes.md
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-04-01 的项目导航应与文件历史一起更新；AM-04-03 需要版本化仓库指令；AM-08-04 会将提交、审阅和 GitHub 导航合并为可控发布流程。
+- [AM-04-01](AM-04-01-project-files-markdown-navigation.md) 的项目导航应与文件历史一起更新；[AM-04-03](AM-04-03-agents-instructions-priority.md) 需要版本化仓库指令；[AM-08-04](../08-ai-system-integration/AM-08-04-github-course-integration.md) 会将提交、审阅和 GitHub 导航合并为可控发布流程。
 - 对教学 ABAP 可比较两版合成代码，读 diff 找到条件边界变化；纯逻辑测试需另写输入/期望向量并实际执行。Git diff 本身不运行代码。
 - Git 也是知识资产的更新轨迹：课程来源、模型版本和索引参数若变化，应提交可审阅的 metadata 差异；向量索引需同步重建时，在提交日志说明。
 - GitHub PR 的审查、状态检查与 merge 权限属于仓库治理层；本地 commit 的存在不代表 PR 已被批准或合并。

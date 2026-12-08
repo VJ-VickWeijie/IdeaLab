@@ -32,7 +32,7 @@ sources:
 # AM-02-03｜HTTP、REST 与 API 生命周期
 
 > 适用对象：需要理解应用如何安全调用服务的 AI 工具使用者　理论阅读：约 30 分钟　个人实操：约 50 分钟
-> 能力映射：TOOLS、EXT、SAFE　前置课程：AM-02-02、AM-07-01
+> 能力映射：TOOLS、EXT、SAFE　前置课程：[AM-02-02](AM-02-02-windows-cli.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 对 transient error 设计有上限、遵循 `Retry-After` 的重试策略，并说明为什么不能盲目重发非幂等 POST。
 4. 使用 Windows 本机 mock endpoint 描述一次 GET 和一次 POST，不访问企业或公网端点。
 
-前置课程为 AM-02-02（CLI 与命令边界）和 AM-07-01（最小权限）。需要 Windows 10/11、PowerShell 5.1+ 或 PowerShell 7、Python 3（标准库即可）；不需 API 账号、密钥、安装依赖或公网连接。若不熟悉 HTTP，可先阅读第 2 节术语。
+前置课程为 [AM-02-02](AM-02-02-windows-cli.md)（CLI 与命令边界）和 [AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)（最小权限）。需要 Windows 10/11、PowerShell 5.1+ 或 PowerShell 7、Python 3（标准库即可）；不需 API 账号、密钥、安装依赖或公网连接。若不熟悉 HTTP，可先阅读第 2 节术语。
 
 ## 2. 基本概念与专业术语
 
@@ -264,7 +264,7 @@ Accept: application/json
 
 ## 10. 知识延伸及跨领域应用
 
-下一步可学习 AM-02-04 的 JSON Schema/认证，再进入 AM-02-08 的本地 MCP 最小实验。相同生命周期可迁移到 GitHub API、SAP 集成或 ComfyUI 本地 API：先用合成输入及 mock 描述契约，再在有授权环境中核实真实接口。迁移时重查版本、身份权限、幂等语义、额度和数据分类；本文的本地服务代码不能直接用于生产。
+下一步可学习 [AM-02-04](AM-02-04-json-schema-auth.md) 的 JSON Schema/认证，再进入 [AM-02-08](AM-02-08-minimal-mcp-tool.md) 的本地 MCP 最小实验。相同生命周期可迁移到 GitHub API、SAP 集成或 ComfyUI 本地 API：先用合成输入及 mock 描述契约，再在有授权环境中核实真实接口。迁移时重查版本、身份权限、幂等语义、额度和数据分类；本文的本地服务代码不能直接用于生产。
 
 ## 11. 官方参考资料、版本及核实日期
 

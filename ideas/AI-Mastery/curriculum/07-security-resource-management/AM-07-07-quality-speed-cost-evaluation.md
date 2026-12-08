@@ -26,11 +26,11 @@ sources:
 
 # AM-07-07｜质量、速度与成本对照评测
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：RESOURCE, TASK。前置：AM-01-08, AM-03-04, AM-07-06。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：RESOURCE, TASK。前置：[AM-01-08](../01-foundations/AM-01-08-context-organization-experiment.md), [AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md), [AM-07-06](AM-07-06-api-cloud-local-costs.md)。
 
 ## 1. 学习目标与前置知识
 设计公平、可复现且不过度外推的评测协议，预先定义数据、版本、指标、失败类型和停止条件。
-前置知识：AM-01-08, AM-03-04, AM-07-06。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-01-08](../01-foundations/AM-01-08-context-organization-experiment.md), [AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md), [AM-07-06](AM-07-06-api-cloud-local-costs.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 基准评测在固定设置下比较表现；离线评测不等于真实用户效果。质量、时延、成本、隐私是不同维度，不应被单一综合分数掩盖。

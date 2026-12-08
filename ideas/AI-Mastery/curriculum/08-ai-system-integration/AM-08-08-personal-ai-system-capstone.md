@@ -31,7 +31,7 @@ sources:
 
 # AM-08-08｜综合项目：受控的个人 AI 工作系统
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TASK, COLLAB, SAFE。前置：AM-08-01, AM-08-02, AM-08-03, AM-08-04, AM-08-05, AM-08-06, AM-08-07。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TASK, COLLAB, SAFE。前置：[AM-08-01](AM-08-01-architecture-trust-boundaries.md), [AM-08-02](AM-08-02-windows-pc-nas-roles.md), [AM-08-03](AM-08-03-network-identity-auth.md), [AM-08-04](AM-08-04-github-course-integration.md), [AM-08-05](AM-08-05-tool-service-mcp.md), [AM-08-06](AM-08-06-end-to-end-workflow.md), [AM-08-07](AM-08-07-monitoring-backup-recovery.md)。
 
 ## 1. 学习目标与前置知识
 整合PC、DXP4800 NAS、GitHub、AI与人工审批，提交可审查纸面原型和恢复交接。
@@ -77,7 +77,7 @@ sources:
 ## 9. 课后练习、参考答案与验收标准
 填完AM-P08文件，请审查者只读复述现状、限制、未决项和下一安全动作。
 <details><summary>展开参考答案</summary>
-说明仅设计；无NAS、MCP、恢复、SAP或部署证据。PR待所有者审阅，合并需明确授权。
+说明仅设计；无NAS、MCP、恢复、SAP或部署证据。PR #41 已于 2026-12-08 合并（main merge commit `8df9ed47e44189c43a8b7ffc026e52ebc15f9ca8`）；课程与项目审查状态见 M4/M5 记录。实操仍为 not-run，不能推断部署通过。
 </details>
 最低验收：来源、权限、停止点、未知项清楚，仅用合成/公开资料，未执行项无通过声明。
 

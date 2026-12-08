@@ -32,7 +32,7 @@ sources:
 # AM-05-03｜工作流编排与状态传递
 
 > 适用对象：要把多个工具步骤串成可审阅流程，并在失败后安全恢复的学习者　理论阅读：约 40 分钟　个人实操：约 60 分钟  
-> 能力映射：AUTO、TASK　前置课程：AM-05-01、AM-05-02、AM-03-08
+> 能力映射：AUTO、TASK　前置课程：[AM-05-01](AM-05-01-event-conditions-triggers.md)、[AM-05-02](AM-05-02-local-scripts-controlled-tools.md)、[AM-03-08](../03-tasks-agents/AM-03-08-retry-recovery.md)
 
 ## 1. 学习目标与前置知识
 
@@ -43,7 +43,7 @@ sources:
 3. 区分工作流级状态、单步结果和人工批准状态。
 4. 用合成案例演练正常、拒绝、失败、重试和恢复分支。
 
-**前置知识：** 触发/条件和本地受控脚本（AM-05-01/02）、失败/重试/恢复分类（AM-03-08）。无需真实 API、GitHub Actions、SAP 或付费平台。
+**前置知识：** 触发/条件和本地受控脚本（AM-05-01/02）、失败/重试/恢复分类（[AM-03-08](../03-tasks-agents/AM-03-08-retry-recovery.md)）。无需真实 API、GitHub Actions、SAP 或付费平台。
 
 **最低验收：** 提交一张流程图或编号流程、状态 schema、至少 4 个合法状态转移、2 个拒绝/失败路径和分支验收用例；所有副作用节点明确授权/审批条件。
 
@@ -57,7 +57,7 @@ sources:
 - **Dependency（依赖）：** 一个步骤必须等待另一步完成并取得输出。
 - **Artifact（制品）：** 某步骤产生并供后续使用的文件/数据；需注明来源、版本和保留范围。
 - **Human-in-the-loop (HITL)（人工参与）：** 在关键判断或高影响动作前暂停流程，等真实人员做决定。
-- **Idempotency key（幂等键）：** 将重复执行关联到同一业务操作的标识；详见 AM-05-04。
+- **Idempotency key（幂等键）：** 将重复执行关联到同一业务操作的标识；详见 [AM-05-04](AM-05-04-idempotency-retry-state.md)。
 - **Orphaned / stale state（孤立/过期状态）：** 状态记录缺少当前执行或长期未更新，不能盲目继续。
 - **Fail-closed（失败时拒绝）：** 状态、权限或输入不明时默认停止动作，而非假设安全。
 
@@ -154,7 +154,7 @@ GitHub Actions 以 workflow 文件表达事件、jobs、steps、依赖和输出�
 1. 在 Markdown 中画出第 5 节流程，写明每一步 owner、输入、输出、状态和错误转移。**预期：** 所有路径最终到 `verified`、`stopped` 或 `blocked` 等终态；若路径悬空，补充恢复边。
 2. 定义 JSON 状态对象，至少有 schema version、run ID、状态、输入引用、审批状态、尝试次数和更新时间。**预期：** 状态中不包含真实内容/令牌；若无法判断哪个来源更新该字段，新增 source/evidence reference。
 3. 写合法转移表，包含 `received → validated`、`validated → awaiting-approval`、批准/拒绝/超时、失败和恢复分支。**预期：** 未批准不得进入外部写入态；若动作已发生但状态未保存，进入 `needs-review` 而非盲目重跑。
-4. 逐一推演以下输入：有效事件、错误仓库、缺少 run ID、人工拒绝、执行器超时、响应已成功但日志尚未保存。记录每例的允许下一状态和理由。**预期：** 信息不足时 fail-closed；重复/不确定执行由 AM-05-04 规则处理。
+4. 逐一推演以下输入：有效事件、错误仓库、缺少 run ID、人工拒绝、执行器超时、响应已成功但日志尚未保存。记录每例的允许下一状态和理由。**预期：** 信息不足时 fail-closed；重复/不确定执行由 [AM-05-04](AM-05-04-idempotency-retry-state.md) 规则处理。
 5. 根据 GitHub Actions 官方文档，为一个不运行的 `workflow_dispatch` 设计草图。只列事件、job 依赖和只读输出，不添加 `permissions: write` 或外部 action。**预期：** 明确写“设计，不运行”；若误用真实仓库，停止并删除凭据/事件绑定前先检查状态。
 
 ### 清理与回退
@@ -195,7 +195,7 @@ GitHub Actions 以 workflow 文件表达事件、jobs、steps、依赖和输出�
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-05-04 细化重复运行、重试和持久状态；AM-05-06 细化执行日志和通知边界；AM-05-08 细化审批、回退及中断恢复。
+- [AM-05-04](AM-05-04-idempotency-retry-state.md) 细化重复运行、重试和持久状态；[AM-05-06](AM-05-06-logs-notifications-observability.md) 细化执行日志和通知边界；[AM-05-08](AM-05-08-approval-rollback-recovery.md) 细化审批、回退及中断恢复。
 - AI-Workflow 的多角色任务可以作为更大工作流的子任务；真实子代理需有独立上下文证据，角色模拟不可标成独立执行。
 - SAP ABAP 课程可将本地 lint、Python 逻辑参考测试、人工代码审查和 SAP 平台验收分成不同节点与状态，不混成单一“通过”。
 - ComfyUI 生成批次可以用 `queued/running/failed/needs-human-review/accepted` 状态管理；模型/节点版本和 GPU 日志需作为输入元数据保存，不推断画质结论。

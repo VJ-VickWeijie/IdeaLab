@@ -42,7 +42,7 @@ sources:
 # AM-01-02｜Token、概率与输出约束
 
 > 适用对象：需要控制 AI 输出结构、长度和可核验性的学习者　理论阅读：约 30 分钟　个人实操：约 45 分钟
-> 能力映射：CTX、TASK　前置课程：AM-01-01
+> 能力映射：CTX、TASK　前置课程：[AM-01-01](AM-01-01-language-models.md)
 
 ## 1. 学习目标与前置知识
 
@@ -53,7 +53,7 @@ sources:
 3. 通过同一合成任务比较自由文本约束与字段/格式约束，分析差异来自哪里。
 4. 识别格式正确与内容真实是两种不同的质量条件。
 
-先修 AM-01-01。练习只需个人 Windows 和文本编辑器；在线 Tokenizer 可选且不是必要条件。无需 GPU、SAP 或 API 密钥。若查看云端工具，确认当前隐私策略并仅粘贴合成文本。
+先修 [AM-01-01](AM-01-01-language-models.md)。练习只需个人 Windows 和文本编辑器；在线 Tokenizer 可选且不是必要条件。无需 GPU、SAP 或 API 密钥。若查看云端工具，确认当前隐私策略并仅粘贴合成文本。
 
 ## 2. 基本概念与专业术语
 
@@ -168,7 +168,7 @@ OpenAI 官方 Tokenizer 页面可用于理解其支持的模型族；`tiktoken` 
 
 ## 10. 知识延伸及跨领域应用
 
-- AM-01-03 学上下文窗口与截断；AM-02-04 学结构化提示与输出校验；AM-07-04 学密钥与 API 安全。
+- [AM-01-03](AM-01-03-context-window-attention.md) 学上下文窗口与截断；[AM-02-04](../02-tools-operations/AM-02-04-json-schema-auth.md) 学结构化提示与输出校验；[AM-07-04](../07-security-resource-management/AM-07-04-prompt-injection-untrusted-content.md) 学密钥与 API 安全。
 - 对 GitHub issue/PR 可先生成结构化候选，再做程序校验与人工审阅；对 ComfyUI 文本工作流可把参数字段与自然语言描述分开。图像、音频 token 化与文本编码不同，不能直接套用本课计数直觉。
 - 对受监管或高后果任务，除 schema 外应建立允许值、来源追踪、拒绝策略和人工签核。
 

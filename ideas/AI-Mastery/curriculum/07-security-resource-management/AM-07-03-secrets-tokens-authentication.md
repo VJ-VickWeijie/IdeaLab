@@ -26,11 +26,11 @@ sources:
 
 # AM-07-03｜密钥、令牌与认证材料
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, TOOLS。前置：AM-07-01, AM-02-03。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, TOOLS。前置：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-02-03](../02-tools-operations/AM-02-03-http-rest-api-lifecycle.md)。
 
 ## 1. 学习目标与前置知识
 区分认证、授权、令牌与密钥，设计假凭据、日志脱敏、撤销和泄露应对流程。
-前置知识：AM-07-01, AM-02-03。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-07-01](AM-07-01-least-privilege-capability-inventory.md), [AM-02-03](../02-tools-operations/AM-02-03-http-rest-api-lifecycle.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 凭据用于证明身份/授权；密钥是密码学材料；令牌常是持有者可用的秘密。环境变量避免把值写入源文件，但仍可能进入子进程、诊断或日志，不等于秘密保险箱。
@@ -76,7 +76,7 @@ sources:
 
 **最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
-连接 AM-02-04 与 AM-08-03。产品资格及秘密存储策略要在实际账户/平台复核。
+连接 [AM-02-04](../02-tools-operations/AM-02-04-json-schema-auth.md) 与 [AM-08-03](../08-ai-system-integration/AM-08-03-network-identity-auth.md)。产品资格及秘密存储策略要在实际账户/平台复核。
 ## 11. 官方参考资料、版本及核实日期
 - [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)；动态页面，not-stated。
 - [GitHub secret scanning detection scope](https://docs.github.com/en/code-security/reference/secret-security/secret-scanning-scope)；动态 GitHub Docs，not-stated。

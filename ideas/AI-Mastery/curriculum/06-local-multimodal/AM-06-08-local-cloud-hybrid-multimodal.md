@@ -47,13 +47,13 @@ sources:
 # AM-06-08｜本地与云端混合多模态流程
 
 > 适用对象：需要在 Windows、家庭存储、ChatGPT/Codex 或 API 之间安排图片、PDF、语音和视频处理的学习者　理论阅读：约 45 分钟　个人实操：约 75 分钟（未运行）
-> 能力映射：MULTI、RESOURCE、SAFE、SYS　前置课程：AM-06-04、AM-06-06、AM-06-07、AM-07-05
+> 能力映射：MULTI、RESOURCE、SAFE、SYS　前置课程：[AM-06-04](AM-06-04.md)、[AM-06-06](AM-06-06-image-pdf-structured-processing.md)、[AM-06-07](AM-06-07-speech-video-generative-media-workflows.md)、[AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md)
 
 ## 1. 学习目标与前置知识
 
 完成本课后应能依据敏感度、质量、延迟、费用、硬件和留存要求，决定各步骤在本地、家庭 NAS 或云端运行；设计本地预处理、最小上传、云端分析、本地校验/归档的分段架构；逐阶段记录工具、版本、输入输出、失败回退。
 
-先修 AM-06-04、AM-06-06、AM-06-07 和 AM-07-05。阅读无需账号。练习用人工合成数据，禁止企业/SAP/NAS 私密资料。最低验收：提交路线决策表与合成端到端记录，明确 not-run 步骤；不得把 ChatGPT Plus/Work、Codex 和 API 的账户资格或数据规则混为一谈。
+先修 [AM-06-04](AM-06-04.md)、[AM-06-06](AM-06-06-image-pdf-structured-processing.md)、[AM-06-07](AM-06-07-speech-video-generative-media-workflows.md) 和 [AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md)。阅读无需账号。练习用人工合成数据，禁止企业/SAP/NAS 私密资料。最低验收：提交路线决策表与合成端到端记录，明确 not-run 步骤；不得把 ChatGPT Plus/Work、Codex 和 API 的账户资格或数据规则混为一谈。
 
 ## 2. 基本概念与专业术语
 
@@ -162,7 +162,7 @@ SAP 案例不上传真实 ABAP 或业务数据，改用人工构造源码。RTX 
 
 ## 10. 知识延伸及跨领域应用
 
-此课把 AM-06-05 workflow manifest、AM-06-06 字段复核、AM-06-07 媒体检查放到一个端到端架构。AM-08-06 可再组合个人 PC、NAS 和本地服务；AM-07-06 需另行核算资源/成本。SAP 只用人工合成源码和数据做离线纯逻辑检查，不用个人云账户上传企业代码。Skills、CLI、API、MCP 各自核实执行位置与数据出口。
+此课把 [AM-06-05](AM-06-05-comfyui-workflows-nodes-resources.md) workflow manifest、[AM-06-06](AM-06-06-image-pdf-structured-processing.md) 字段复核、[AM-06-07](AM-06-07-speech-video-generative-media-workflows.md) 媒体检查放到一个端到端架构。[AM-08-06](../08-ai-system-integration/AM-08-06-end-to-end-workflow.md) 可再组合个人 PC、NAS 和本地服务；[AM-07-06](../07-security-resource-management/AM-07-06-api-cloud-local-costs.md) 需另行核算资源/成本。SAP 只用人工合成源码和数据做离线纯逻辑检查，不用个人云账户上传企业代码。Skills、CLI、API、MCP 各自核实执行位置与数据出口。
 
 ## 11. 官方参考资料、版本及核实日期
 

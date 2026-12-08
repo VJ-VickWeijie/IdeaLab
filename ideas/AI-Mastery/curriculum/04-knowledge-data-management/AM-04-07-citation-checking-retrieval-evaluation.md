@@ -47,13 +47,13 @@ sources:
 # AM-04-07｜引用核查与检索评测
 
 > 适用对象：需要判断 RAG “搜对没有、答对没有、引对没有”的学习者　理论阅读：约 35 分钟　个人实操：约 60 分钟
-> 能力映射：KNOW、TASK　前置课程：AM-04-06、AM-03-04
+> 能力映射：KNOW、TASK　前置课程：[AM-04-06](AM-04-06-rag-flow-answer-generation.md)、[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)
 
 ## 1. 学习目标与前置知识
 
 完成本课后，你应能用小型合成评测集为每个问题标注期望 evidence ID；计算 Precision@K/Recall@K 等基础检索指标；逐条核对引用是否直接支持 claim；把检索失效、引用失配、答案事实错误和答案表达问题分开定位。
 
-先修 AM-04-06（RAG 生成）与 AM-03-04（任务拆解/验收）。需要 Windows 和文本编辑器/电子表格；不需模型 API、向量数据库或依赖安装。本课程练习为手工评分，后续真实系统评测需由实际查询/输出日志支撑，不能把示例数字冒充运行结果。
+先修 [AM-04-06](AM-04-06-rag-flow-answer-generation.md)（RAG 生成）与 [AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md)（任务拆解/验收）。需要 Windows 和文本编辑器/电子表格；不需模型 API、向量数据库或依赖安装。本课程练习为手工评分，后续真实系统评测需由实际查询/输出日志支撑，不能把示例数字冒充运行结果。
 
 最低验收：提交一份至少三条问题的合成评测表，包含 query、gold evidence、retrieved evidence、retrieval judgment、answer claim、citation judgment、failure stage 和理由；未运行的系统结果留空或标 `not-run`。
 
@@ -209,7 +209,7 @@ top-3 retrieved = [SYN-KM-01, SYN-KM-02, SYN-KM-03]
 
 ## 10. 知识延伸及跨领域应用
 
-AM-04-08 学习知识库更新、过期和删除，可把同一评测集作为回归测试，在版本变化后重新对比；AM-03-04 的任务验收思想可用于规定每个指标的证据格式。相同方法适用于 SAP 合成 ABAP 规范检索、ComfyUI 节点官方说明、GitHub 课程导航。跨领域使用时重新建立 gold labels 和适用日期，不能把一个语料上的分数迁移为另一语料的质量保证。
+[AM-04-08](AM-04-08-knowledge-lifecycle.md) 学习知识库更新、过期和删除，可把同一评测集作为回归测试，在版本变化后重新对比；[AM-03-04](../03-tasks-agents/AM-03-04-acceptance-evidence.md) 的任务验收思想可用于规定每个指标的证据格式。相同方法适用于 SAP 合成 ABAP 规范检索、ComfyUI 节点官方说明、GitHub 课程导航。跨领域使用时重新建立 gold labels 和适用日期，不能把一个语料上的分数迁移为另一语料的质量保证。
 
 ## 11. 官方参考资料、版本及核实日期
 

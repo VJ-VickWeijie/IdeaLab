@@ -67,7 +67,7 @@ sources:
 # AM-02-08｜最小 MCP 工具实验
 
 > 适用对象：准备构建并审阅一个只读、本地、合成数据 MCP 服务的学习者。　理论阅读：约 35 分钟　个人实操：约 70 分钟（本稿步骤尚未运行）  
-> 能力映射：TOOLS, EXT, SAFE　前置课程：AM-02-07, AM-07-02, AM-07-03
+> 能力映射：TOOLS, EXT, SAFE　前置课程：[AM-02-07](AM-02-07-mcp-host-client-server.md), [AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md), [AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)
 
 ## 1. 学习目标与前置知识
 
@@ -79,7 +79,7 @@ sources:
 4. 按步骤设计安装、配置、调用正常/异常输入、检查日志、停止服务和清理流程。
 5. 分开记录“设计审阅”“静态代码检查”“真实服务连接/调用”。本课阶段全部实验是 `not-run`；只有实际运行后才可给对应项的执行状态。
 
-**先修：** AM-02-07（理解 MCP 角色/传输/授权）、AM-07-02（权限和凭据边界）、AM-07-03（威胁建模与安全检查）。
+**先修：** [AM-02-07](AM-02-07-mcp-host-client-server.md)（理解 MCP 角色/传输/授权）、[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)（权限和凭据边界）、[AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)（威胁建模与安全检查）。
 
 **最低验收：** 交付连接图、工具定义/输入 schema、合成测试向量、预期调用/错误行为、权限表、关闭步骤和逐项实验日志；说明当前宿主是否兼容及其验证证据。没有真正启动服务时，证据不可写“调用成功”。
 
@@ -319,7 +319,7 @@ if __name__ == "__main__":
 - **IdeaLab/GitHub：** 只读 MCP 查询可以帮助检索项目材料；PR 评论、合并和仓库写操作需独立权限、确认与项目审批流程。
 - **SAP ABAP：** 可将合成逻辑案例查询暴露为只读教学工具；脱离 SAP 的静态检查和 Python 参考测试只能核对特定教学规则，不证明 ABAP 运行行为。
 - **Windows/NAS：** 本课服务限定内存数据。若未来访问 NAS，应单独定义只读账户、路径白名单、网络隔离、日志脱敏和断开方法；不能把 NAS 映射盘无边界开放给模型。
-- **故障恢复：** 与 AM-03-08 的重试/恢复原则衔接：区分可重试与不可重试错误，避免未知状态下重复有副作用的工具调用。本服务只读，风险较低但仍应限制重试频率。
+- **故障恢复：** 与 [AM-03-08](../03-tasks-agents/AM-03-08-retry-recovery.md) 的重试/恢复原则衔接：区分可重试与不可重试错误，避免未知状态下重复有副作用的工具调用。本服务只读，风险较低但仍应限制重试频率。
 
 ## 11. 官方参考资料、版本及核实日期
 

@@ -37,13 +37,13 @@ sources:
 # AM-06-06｜图片与 PDF 的结构化处理
 
 > 适用对象：需要从图片、扫描件或 PDF 提取可核对字段的学习者　理论阅读：约 40 分钟　个人实操：约 65 分钟（未运行）
-> 能力映射：MULTI、KNOW、SAFE　前置课程：AM-04-04、AM-06-04、AM-07-05
+> 能力映射：MULTI、KNOW、SAFE　前置课程：[AM-04-04](../04-knowledge-data-management/AM-04-04-knowledge-metadata-source-version.md)、[AM-06-04](AM-06-04.md)、[AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md)
 
 ## 1. 学习目标与前置知识
 
 完成本课后你应能判断 PDF 是可搜索文本、扫描图像还是混合页面；选择本地文本提取、OCR（Optical Character Recognition）或视觉语言模型路线；把候选输出限制在 schema 并校验类型、范围、缺失/歧义；设计人工复核表和字段证据定位。
 
-先修 AM-04-04 来源元数据、AM-06-04 本地 API/服务网络边界、AM-07-05 隐私/注入风险。无需上传任何材料。练习只用人工构造的合成票据/表单，不扫描真实收据、SAP 文件、身份证件或公司 PDF。最低验收：交付三项合成文档的结构化结果、页码/位置证据、字段校验、人工复核结论和数据处理位置。
+先修 [AM-04-04](../04-knowledge-data-management/AM-04-04-knowledge-metadata-source-version.md) 来源元数据、[AM-06-04](AM-06-04.md) 本地 API/服务网络边界、[AM-07-05](../07-security-resource-management/AM-07-05-data-boundaries-sap-synthetic.md) 隐私/注入风险。无需上传任何材料。练习只用人工构造的合成票据/表单，不扫描真实收据、SAP 文件、身份证件或公司 PDF。最低验收：交付三项合成文档的结构化结果、页码/位置证据、字段校验、人工复核结论和数据处理位置。
 
 ## 2. 基本概念与专业术语
 
@@ -148,7 +148,7 @@ SAP 教学可用假发票字段测试日期格式、金额范围和小数精度�
 
 ## 10. 知识延伸及跨领域应用
 
-接 AM-06-08 本地/云端分工和 AM-04-07 来源评测。可用于 SAP 教学合成发票或 ComfyUI 生成的虚构表单，但须重新建立字段金标准、来源和许可边界。企业财务、SAP 导出、合同、证件和录音都不是个人练习数据。
+接 [AM-06-08](AM-06-08-local-cloud-hybrid-multimodal.md) 本地/云端分工和 [AM-04-07](../04-knowledge-data-management/AM-04-07-citation-checking-retrieval-evaluation.md) 来源评测。可用于 SAP 教学合成发票或 ComfyUI 生成的虚构表单，但须重新建立字段金标准、来源和许可边界。企业财务、SAP 导出、合同、证件和录音都不是个人练习数据。
 
 ## 11. 官方参考资料、版本及核实日期
 

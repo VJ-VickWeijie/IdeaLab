@@ -37,7 +37,7 @@ sources:
 # AM-05-08｜审批、回退与中断恢复
 
 > 适用对象：将 AI 草稿或自动化结果转成写操作前，需要明确谁批准、失败如何停止和恢复的学习者　理论阅读：约 40 分钟　个人实操：约 70 分钟（未运行）
-> 能力映射：AUTO、SAFE、TASK　前置课程：AM-05-04、AM-05-06、AM-07-01、AM-07-02
+> 能力映射：AUTO、SAFE、TASK　前置课程：[AM-05-04](AM-05-04-idempotency-retry-state.md)、[AM-05-06](AM-05-06-logs-notifications-observability.md)、[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)、[AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)
 
 ## 1. 学习目标与前置知识
 
@@ -48,7 +48,7 @@ sources:
 3. 区分取消、重试、回滚、补偿和灾难恢复，并说明各自能否恢复副作用。
 4. 用本地合成案例模拟“未批准时阻断”和“执行一半时停止/恢复”，留下可审查事件记录。
 
-先修 AM-05-04 幂等/状态、AM-05-06 日志，以及 AM-07-01/02 权限与威胁边界。练习只用个人 Windows 临时目录和虚构数据，不做生产部署、SAP 写入、NAS 配置变更或 GitHub 自动合并。最低验收：审批对象可唯一核对；无批准时无写入；中断后先查状态再续作；恢复方案不夸大为“所有副作用已撤销”。
+先修 [AM-05-04](AM-05-04-idempotency-retry-state.md) 幂等/状态、[AM-05-06](AM-05-06-logs-notifications-observability.md) 日志，以及 AM-07-01/02 权限与威胁边界。练习只用个人 Windows 临时目录和虚构数据，不做生产部署、SAP 写入、NAS 配置变更或 GitHub 自动合并。最低验收：审批对象可唯一核对；无批准时无写入；中断后先查状态再续作；恢复方案不夸大为“所有副作用已撤销”。
 
 ## 2. 基本概念与专业术语
 

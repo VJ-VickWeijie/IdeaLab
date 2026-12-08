@@ -26,7 +26,7 @@ sources:
 
 # AM-08-02｜Windows PC 与 DXP4800 NAS 分工
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：AM-04-02, AM-07-01, AM-07-02。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, SAFE。前置：[AM-04-02](../04-knowledge-data-management/AM-04-02-git-commit-diff.md), [AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md), [AM-07-02](../07-security-resource-management/AM-07-02-windows-sandbox-safe-lab.md)。
 
 ## 1. 学习目标与前置知识
 目录职责、文件服务角色、权限矩阵和设备核验清单。

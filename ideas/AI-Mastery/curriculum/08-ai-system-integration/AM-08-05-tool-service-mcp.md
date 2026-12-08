@@ -26,7 +26,7 @@ sources:
 
 # AM-08-05｜工具服务化与 MCP 集成
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TOOLS, EXT, SAFE。前置：AM-02-08, AM-05-02, AM-08-03。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, TOOLS, EXT, SAFE。前置：[AM-02-08](../02-tools-operations/AM-02-08-minimal-mcp-tool.md), [AM-05-02](../05-automation-workflows/AM-05-02-local-scripts-controlled-tools.md), [AM-08-03](AM-08-03-network-identity-auth.md)。
 
 ## 1. 学习目标与前置知识
 设计本地只读合成工具接口、schema、授权、错误与关闭步骤；不启动服务。
@@ -77,7 +77,7 @@ stdio适于本机宿主启动且网络暴露少；HTTP便于远程但需额外�
 最低验收：来源、权限、停止点、未知项清楚，仅用合成/公开资料，未执行项无通过声明。
 
 ## 10. 知识延伸及跨领域应用
-结合AM-07-01权限矩阵及AM-07-03凭据管理；协议/SDK到2027实践前重查。
+结合[AM-07-01](../07-security-resource-management/AM-07-01-least-privilege-capability-inventory.md)权限矩阵及[AM-07-03](../07-security-resource-management/AM-07-03-secrets-tokens-authentication.md)凭据管理；协议/SDK到2027实践前重查。
 M6统一复核全库跨模块导航。
 
 ## 11. 官方参考资料、版本及核实日期

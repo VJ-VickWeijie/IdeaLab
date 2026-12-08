@@ -26,7 +26,7 @@ sources:
 
 # AM-08-06｜PC、NAS、GitHub 与 AI 端到端流程
 
-> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, KNOW, AUTO, MULTI。前置：AM-04-08, AM-05-08, AM-06-08, AM-08-04, AM-08-05。
+> 理论阅读约35分钟；个人实践约50分钟。能力：SYS, KNOW, AUTO, MULTI。前置：[AM-04-08](../04-knowledge-data-management/AM-04-08-knowledge-lifecycle.md), [AM-05-08](../05-automation-workflows/AM-05-08-approval-rollback-recovery.md), [AM-06-08](../06-local-multimodal/AM-06-08-local-cloud-hybrid-multimodal.md), [AM-08-04](AM-08-04-github-course-integration.md), [AM-08-05](AM-08-05-tool-service-mcp.md)。
 
 ## 1. 学习目标与前置知识
 绘制合成资料流程、阶段账本和每一步的证据状态。

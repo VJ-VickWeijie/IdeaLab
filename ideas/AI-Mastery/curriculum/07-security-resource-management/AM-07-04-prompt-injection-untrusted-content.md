@@ -26,11 +26,11 @@ sources:
 
 # AM-07-04｜提示注入与不可信内容防护
 
-> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, KNOW。前置：AM-01-06, AM-07-01。
+> 理论阅读约 30 分钟；个人实操约 45 分钟。能力映射：SAFE, KNOW。前置：[AM-01-06](../01-foundations/AM-01-06-hallucination-evidence.md), [AM-07-01](AM-07-01-least-privilege-capability-inventory.md)。
 
 ## 1. 学习目标与前置知识
 识别直接/间接提示注入，设计来源隔离、最小工具权限、输出验证和人工检查。
-前置知识：AM-01-06, AM-07-01。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
+前置知识：[AM-01-06](../01-foundations/AM-01-06-hallucination-evidence.md), [AM-07-01](AM-07-01-least-privilege-capability-inventory.md)。无需额外账户；Windows Sandbox 或外部服务仅作来源说明，实际资格需后续核对。
 
 ## 2. 基本概念与专业术语
 提示注入是输入内容试图改变模型行为或越过预期边界；间接注入可隐藏于网页、文档、邮件或工具返回。引号/不可信标签有助说明边界，但不是可靠安全机制。
@@ -76,7 +76,7 @@ sources:
 
 **最低验收：** 产物可复核、来源和状态明确，不得填写未运行结果。
 ## 10. 知识延伸及跨领域应用
-连接 AM-04-03、AM-05-03、AM-08-05。过滤器不能保证阻断所有注入。
+连接 [AM-04-03](../04-knowledge-data-management/AM-04-03-agents-instructions-priority.md)、[AM-05-03](../05-automation-workflows/AM-05-03-workflow-orchestration-state.md)、[AM-08-05](../08-ai-system-integration/AM-08-05-tool-service-mcp.md)。过滤器不能保证阻断所有注入。
 ## 11. 官方参考资料、版本及核实日期
 - [OWASP GenAI Security Project: LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/)；动态风险页面；2026 LLM Top 10。
 - [NIST Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)；AI 600-1 (2024)。
