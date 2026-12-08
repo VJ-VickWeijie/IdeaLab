@@ -56,7 +56,7 @@ stdio适于本机宿主启动且网络暴露少；HTTP便于远程但需额外�
 
 ### 操作步骤
 1. 对照 AM-P08 `service-contract.md` 为唯一工具 `get_synthetic_vector(id)` 写输入/输出 schema、白名单范围和责任人；唯一允许 ID 为合成 fixture `SYN-01`。若合同或流程出现别的工具名/ID，先统一文档，不设计实现。
-2. 推演 `id=SYN-01` 的合成读取、未知 ID `not_found` 和额外路径字段 `invalid_argument`，记录 host 展示、server 拒绝与审计结果。若只依赖 host 或模型自律，补 server 校验；不启动服务。
+2. 推演 `id=SYN-01` 只返回共享 `vectors.jsonl` 中该行六个字段的读取、未知 ID `not_found` 和额外路径字段 `invalid_argument`，记录 host 展示、server 拒绝与审计结果。若只依赖 host 或模型自律，补 server 校验；不启动服务。
 3. 为超时、重复请求、权限撤销画状态流程；unknown 状态先查审计/幂等键，不盲目重试。无可核状态则人工接管。
 4. 列未来运行前提为隔离环境、合成数据、只读权限和另行批准。若需付费 API、生产 token 或公网，移除依赖并暂停。
 
