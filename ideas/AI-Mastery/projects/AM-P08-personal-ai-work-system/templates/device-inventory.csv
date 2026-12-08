@@ -1,0 +1,5 @@
+component,exact_model_or_service,os_firmware_version,role,zone,verification_date,evidence,status,notes
+Windows PC,not-verified,not-verified,compute/local workspace,local,not-run,none,not-verified,Do not expose private paths
+UGREEN NAS,DXP4800 family exact SKU not-verified,UGOS Pro not-verified,synthetic backup candidate,trusted LAN,not-run,none,needs-platform-validation,No serial numbers in public repo
+GitHub,IdeaLab,web current state,course PR,Internet via user,2026-12-08,main 9aeb899f54ceb064e89f11a6ca42bd20dc787ea3,static-reference,No secret scan claim
+AI model,local candidate,not-verified,synthetic text only,loopback planned,not-run,none,not-verified,No external API
