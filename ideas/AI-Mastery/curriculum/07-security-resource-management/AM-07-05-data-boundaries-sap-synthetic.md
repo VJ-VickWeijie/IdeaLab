@@ -4,7 +4,7 @@ title: 企业数据边界与 SAP 合成案例
 module: "07"
 lesson: "05"
 prerequisites: [AM-07-01, AM-07-03, AM-07-04]
-capability_tags: [SAFE, ABAP, KNOW]
+capability_tags: [SAFE, ABAP]
 reading_minutes: 30
 practice_minutes: 45
 practice_environment: personal-windows
