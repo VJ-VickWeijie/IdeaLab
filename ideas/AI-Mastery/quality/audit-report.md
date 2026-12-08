@@ -31,4 +31,4 @@ M5 审查者为未参与相应内容撰写的独立上下文；复验结论和�
 
 ## 结论
 
-M5 独立全库审查为 PASS；本轮 M6 文档导航静态核对在修正模块 04 的四条相对链接后通过；最终交付已提交 [PR #42](https://github.com/VJ-VickWeijie/IdeaLab/pull/42)，当前 open、等待项目所有者审阅，不自动合并。
+M5 独立全库审查为 PASS；本轮 M6 文档导航静态核对在修正模块 04 的四条相对链接后通过；最终交付由 [PR #42](https://github.com/VJ-VickWeijie/IdeaLab/pull/42) 于 2026-12-09（Asia/Shanghai）合并，merge commit `31c16c5c187735b90d8ad60610bb83ff6990cc92`。该静态核对不表示课程或项目实操已运行。
