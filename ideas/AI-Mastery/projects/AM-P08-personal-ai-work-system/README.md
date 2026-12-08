@@ -12,7 +12,8 @@
 - design/service-contract.md：MCP只读合同。
 - design/workflow-runbook.md：合成资料流程。
 - design/backup-recovery-plan.md、templates/failure-cards.md：恢复计划。
-- templates/monitoring-signals.md：监控信号、阈值、责任人和告警处置的纸面设计。\n- evidence/run-log.md、handoff.md：证据与交接。
+- templates/monitoring-signals.md：监控信号、阈值、责任人和告警处置的纸面设计。
+- evidence/run-log.md、handoff.md：证据与交接。
 
 ## 数据与安全边界
 只用仓库的[SAP合成素材](../sap-abap-synthetic/README.md)与虚构输入，不连接SAP。精确DXP4800 SKU、UGOS版本、磁盘和家庭网络未核实；功能以具体设备和版本为准。默认仅本机/可信LAN，不开放公网，不用企业资料或凭据，不购买服务、不请求收费API、不访问生产、不部署。
