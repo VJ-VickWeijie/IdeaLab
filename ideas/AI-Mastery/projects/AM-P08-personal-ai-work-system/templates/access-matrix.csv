@@ -1,0 +1,7 @@
+principal,resource,actions,scope,network,approval,revocation,status
+learner,synthetic-workspace,read/write temporary,one task,local,manual before output,delete temporary copy,not-run
+learner,NAS approved synthetic share,read,one share,trusted LAN only,owner approval before setup,remove named account,needs-platform-validation
+backup identity,NAS target,versioned write,one target,LAN only,owner approval first,disable task/revoke credential,not-run
+AI model,supplied synthetic text,read/propose,one request,loopback planned,learner reviews output,close session,not-run
+MCP reader,synthetic fixture,read one allowlisted ID,fixture only,stdio planned,host policy,stop host/remove config,not-run
+GitHub user,course files,branch/PR author,IdeaLab paths,user session,owner merge decision,account controls,not-run
