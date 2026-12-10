@@ -17,14 +17,14 @@
 | ID-011 | Marble | Standard | [目录](ideas/Marble/README.md) |
 | ID-012 | OpenMausBot | Standard | [目录](ideas/OpenMausBot/README.md) |
 | ID-013 | 家有灵犀 | Direct | [目录](ideas/家有灵犀/README.md) |
-| ID-014 | 手机远程接手 AI 任务 | Sandbox | [实验记录](#实验记录) |
+| ID-014 | 手机远程接手 AI 任务 | Sandbox | [实验记录](#实验记录) · [安全初查](ideas/sandbox/ID-014-agents-anywhere/2026-12-10-self-hosting-risk-review.md) |
 | ID-015 | 家庭 Wi-Fi 分流 | Sandbox | [实验记录](#实验记录) |
 
 未明确重新分类的既有项目保留 Standard；家有灵犀按 NAS/家庭应用类归 Direct。项目状态以实际项目资料为准，不凭本表推断进度。
 
 ## 实验记录
 
-- **ID-014｜手机远程接手 AI 任务。** 研究：核对 [Agents Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) 自托管、客户端权限与外连依赖。解决：在私有网络内，仅用个人 Windows 隔离账号和测试项目验证手机接手；不公开终端或管理入口。
+- **ID-014｜手机远程接手 AI 任务。** 研究：核对 [Agents Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) 自托管、客户端权限与外连依赖；[2026-12-10 安全初查](ideas/sandbox/ID-014-agents-anywhere/2026-12-10-self-hosting-risk-review.md)。解决：在私有网络内，仅用个人 Windows 隔离账号和测试项目验证手机接手；不公开终端或管理入口。
 - **ID-015｜家庭 Wi-Fi 分流。** 研究：核对路由器完整型号、硬件版和固件，确认兼容性。解决：先在单台设备验证和回退，不改主路由。
 - **ID-004 子项｜MoviePilot 对照验证（Sandbox 实验，不改变主项目模式）。** 研究：核实 [MoviePilot](https://github.com/jxxghp/MoviePilot) 的站点兼容性与手动工作流。解决：保留现有工具，在隔离环境只验证查询；不开启自动下载或整理，确认适合再决定是否替换。
 
