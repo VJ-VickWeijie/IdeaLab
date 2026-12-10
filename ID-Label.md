@@ -26,6 +26,6 @@
 
 - **ID-014｜手机远程接手 AI 任务。** 研究：核对 [Agents Anywhere](https://github.com/anywhere-labs/Agents-Anywhere) 自托管、客户端权限与外连依赖；[2026-12-10 安全初查](ideas/sandbox/ID-014-agents-anywhere/2026-12-10-self-hosting-risk-review.md)。解决：在私有网络内，仅用个人 Windows 隔离账号和测试项目验证手机接手；不公开终端或管理入口。
 - **ID-015｜家庭 Wi-Fi 分流。** 研究：核对路由器完整型号、硬件版和固件，确认兼容性。解决：先在单台设备验证和回退，不改主路由。
-- **ID-004 子项｜MoviePilot 对照验证（Sandbox 实验，不改变主项目模式）。** 研究：核实 [MoviePilot](https://github.com/jxxghp/MoviePilot) 的站点兼容性与手动工作流。解决：保留现有工具，在隔离环境只验证查询；不开启自动下载或整理，确认适合再决定是否替换。
+- **ID-004 子项｜MoviePilot 对照验证（Sandbox 实验，不改变主项目模式）。** 研究：官方 [MoviePilot V3 站点文档](https://github.com/jxxghp/MoviePilot-Wiki/blob/main/site.md) 列出 NovaHD；仍须在实例内核实。站点列名不证明可导出完整影视资源目录。解决：保留现有工具，在隔离环境只验证查询；不开启自动下载或整理，确认适合再决定是否替换。
 
 以上实验不纳入例行汇报；未授权部署、不记录私有域名、凭据或设备地址。
