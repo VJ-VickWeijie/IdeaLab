@@ -19,6 +19,7 @@
 | ID-013 | 家有灵犀 | Direct | [目录](ideas/家有灵犀/README.md) |
 | ID-014 | 手机远程接手 AI 任务 | Sandbox | [实验记录](#实验记录) · [安全初查](ideas/sandbox/ID-014-agents-anywhere/2026-12-10-self-hosting-risk-review.md) |
 | ID-015 | 家庭 Wi-Fi 分流 | Sandbox | [实验记录](#实验记录) |
+| ID-016 | Windows 自动剪片助手 | Sandbox | [目录](ideas/sandbox/ID-016-windows-video-assistant/README.md) |
 
 未明确重新分类的既有项目保留 Standard；家有灵犀按 NAS/家庭应用类归 Direct。项目状态以实际项目资料为准，不凭本表推断进度。
 
